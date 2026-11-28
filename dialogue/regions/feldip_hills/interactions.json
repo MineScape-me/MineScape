@@ -1,0 +1,307 @@
+{
+  "id": "bd81b8ea-c00a-49c8-87a1-da406ccc9d86",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "a5a0e092-5fa5-465b-87e6-c9901dc88dd5",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "6c1d7c26-3320-4054-8fa0-0c2c3e740af7": {
+          "id": "6c1d7c26-3320-4054-8fa0-0c2c3e740af7",
+          "type": "default",
+          "selected": false,
+          "source": "c1876094-107d-475d-b4bd-e7f1071a74d1",
+          "sourcePort": "3f030baf-29ac-4874-a0e1-feba095003e0",
+          "target": "e2397a1a-78d2-4ef4-9507-b9ef6f1271cc",
+          "targetPort": "e8cba9b3-32a4-4044-a0e3-39759b38daeb",
+          "points": [
+            {
+              "id": "04937f29-9acf-463d-9b25-50b1c3eb3548",
+              "type": "point",
+              "x": 480,
+              "y": 191
+            },
+            {
+              "id": "fe4cf5a1-0722-45cf-a8a6-c0844ca7ac1b",
+              "type": "point",
+              "x": 557,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "77633cf8-6920-4063-8444-57f58479704a": {
+          "id": "77633cf8-6920-4063-8444-57f58479704a",
+          "type": "default",
+          "selected": false,
+          "source": "16423299-3d7b-42d4-a8be-c68f28186f60",
+          "sourcePort": "0d9662c1-3246-4f22-9d03-1d5e459d000e",
+          "target": "8bb92973-c049-4e2b-82f4-e7d76b8531b1",
+          "targetPort": "595c773c-d803-48c8-816e-be642493431b",
+          "points": [
+            {
+              "id": "0d9f1fca-67ea-46a8-98d7-68233809ea9f",
+              "type": "point",
+              "x": 480,
+              "y": 331
+            },
+            {
+              "id": "0721eddc-a861-406d-a7f9-22659eacfd65",
+              "type": "point",
+              "x": 557,
+              "y": 331
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "472eb754-6410-433b-9a31-b896dc1a1939",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "3c79137f-6df7-4055-9c23-80b8a8b335fc": {
+          "id": "3c79137f-6df7-4055-9c23-80b8a8b335fc",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "3ba06560-46ad-4900-8635-142a9c61cda6",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1795812797819",
+              "alignment": "right",
+              "parentNode": "3c79137f-6df7-4055-9c23-80b8a8b335fc",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "3ba06560-46ad-4900-8635-142a9c61cda6"
+          ]
+        },
+        "c1876094-107d-475d-b4bd-e7f1071a74d1": {
+          "id": "c1876094-107d-475d-b4bd-e7f1071a74d1",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "3f030baf-29ac-4874-a0e1-feba095003e0",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1795812797632",
+              "alignment": "right",
+              "parentNode": "c1876094-107d-475d-b4bd-e7f1071a74d1",
+              "links": [
+                "6c1d7c26-3320-4054-8fa0-0c2c3e740af7"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "3f030baf-29ac-4874-a0e1-feba095003e0"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1339, 73, 767, 0, 0",
+            "-1338, 74, 768, 0, 0"
+          ],
+          "notes": "FELDIP_HILLS_ISLAND_LADDER",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "e2397a1a-78d2-4ef4-9507-b9ef6f1271cc": {
+          "id": "e2397a1a-78d2-4ef4-9507-b9ef6f1271cc",
+          "type": "action",
+          "selected": false,
+          "x": 570,
+          "y": 160,
+          "ports": [
+            {
+              "id": "e8cba9b3-32a4-4044-a0e3-39759b38daeb",
+              "type": "default",
+              "x": 557,
+              "y": 191,
+              "name": "in-1795812797634 ",
+              "alignment": "left",
+              "parentNode": "e2397a1a-78d2-4ef4-9507-b9ef6f1271cc",
+              "links": [
+                "6c1d7c26-3320-4054-8fa0-0c2c3e740af7"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "ca8e9628-74b9-43d6-966f-fa42f7bad476",
+              "type": "default",
+              "x": 950,
+              "y": 191,
+              "name": "out-1795812797634",
+              "alignment": "right",
+              "parentNode": "e2397a1a-78d2-4ef4-9507-b9ef6f1271cc",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "e8cba9b3-32a4-4044-a0e3-39759b38daeb"
+          ],
+          "portsOutOrder": [
+            "ca8e9628-74b9-43d6-966f-fa42f7bad476"
+          ],
+          "actions": {
+            "actions": [
+              "teleport"
+            ],
+            "args": [
+              [
+                "FELDIP_HILLS_MAINLAND_LADDER"
+              ]
+            ]
+          }
+        },
+        "16423299-3d7b-42d4-a8be-c68f28186f60": {
+          "id": "16423299-3d7b-42d4-a8be-c68f28186f60",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 300,
+          "ports": [
+            {
+              "id": "0d9662c1-3246-4f22-9d03-1d5e459d000e",
+              "type": "default",
+              "x": 480,
+              "y": 331,
+              "name": "out-1795812797635",
+              "alignment": "right",
+              "parentNode": "16423299-3d7b-42d4-a8be-c68f28186f60",
+              "links": [
+                "77633cf8-6920-4063-8444-57f58479704a"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "0d9662c1-3246-4f22-9d03-1d5e459d000e"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1568, 65, 886, 0, 0",
+            "-1566, 65, 888, 0, 0"
+          ],
+          "notes": "FELDIP_HILLS_MAINLAND_LADDER",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "8bb92973-c049-4e2b-82f4-e7d76b8531b1": {
+          "id": "8bb92973-c049-4e2b-82f4-e7d76b8531b1",
+          "type": "action",
+          "selected": false,
+          "x": 570,
+          "y": 300,
+          "ports": [
+            {
+              "id": "595c773c-d803-48c8-816e-be642493431b",
+              "type": "default",
+              "x": 557,
+              "y": 331,
+              "name": "in-1795812797637 ",
+              "alignment": "left",
+              "parentNode": "8bb92973-c049-4e2b-82f4-e7d76b8531b1",
+              "links": [
+                "77633cf8-6920-4063-8444-57f58479704a"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "42b9e79d-211e-42e1-9564-9042bf91657f",
+              "type": "default",
+              "x": 950,
+              "y": 331,
+              "name": "out-1795812797637",
+              "alignment": "right",
+              "parentNode": "8bb92973-c049-4e2b-82f4-e7d76b8531b1",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "595c773c-d803-48c8-816e-be642493431b"
+          ],
+          "portsOutOrder": [
+            "42b9e79d-211e-42e1-9564-9042bf91657f"
+          ],
+          "actions": {
+            "actions": [
+              "teleport"
+            ],
+            "args": [
+              [
+                "FELDIP_HILLS_ISLAND_LADDER"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

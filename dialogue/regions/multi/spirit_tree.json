@@ -1186,6 +1186,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "4d20b7df-d7bb-4b37-a5a7-0a19c95ff3d1": {
+          "id": "4d20b7df-d7bb-4b37-a5a7-0a19c95ff3d1",
+          "type": "default",
+          "selected": false,
+          "source": "4cdd8122-11de-40ac-893e-623b4fcc4d57",
+          "sourcePort": "6849cc74-6af1-46d6-b029-f7c80626129c",
+          "target": "2d596c9b-c335-426b-aec8-9d6f71750b7a",
+          "targetPort": "ac3f3aa8-957f-4c68-9c10-d7b160033de3",
+          "points": [
+            {
+              "id": "3b2f992f-5a0e-4c64-9dd9-5db25519d43f",
+              "type": "point",
+              "x": -2.4999946098329247,
+              "y": 103.91721662144211
+            },
+            {
+              "id": "506c3e4e-c50e-404e-94a2-02348bdd36c6",
+              "type": "point",
+              "x": 74.50009766151008,
+              "y": -59.07811110543898
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -2362,7 +2390,8 @@
               "alignment": "left",
               "parentNode": "2d596c9b-c335-426b-aec8-9d6f71750b7a",
               "links": [
-                "0843b30e-a04d-4716-a2c0-d4e941cd3bad"
+                "0843b30e-a04d-4716-a2c0-d4e941cd3bad",
+                "4d20b7df-d7bb-4b37-a5a7-0a19c95ff3d1"
               ],
               "in": true,
               "label": "❯"
@@ -3947,6 +3976,53 @@
           },
           "entityType": "ARMOR_STAND",
           "equipment": {}
+        },
+        "4cdd8122-11de-40ac-893e-623b4fcc4d57": {
+          "id": "4cdd8122-11de-40ac-893e-623b4fcc4d57",
+          "type": "location",
+          "selected": false,
+          "x": -382.4999946098329,
+          "y": 72.91721662144211,
+          "ports": [
+            {
+              "id": "6849cc74-6af1-46d6-b029-f7c80626129c",
+              "type": "default",
+              "x": -2.4999946098329247,
+              "y": 103.91721662144211,
+              "name": "out-1795818678821",
+              "alignment": "right",
+              "parentNode": "4cdd8122-11de-40ac-893e-623b4fcc4d57",
+              "links": [
+                "4d20b7df-d7bb-4b37-a5a7-0a19c95ff3d1"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "6849cc74-6af1-46d6-b029-f7c80626129c"
+          ],
+          "locationType": "area",
+          "locations": [
+            "497, 66, -686, 0, 0",
+            "507, 76, -678, 0, 0"
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "notes": "Grand Exchange spirit tree (the tree itself, not only its spirit)"
         }
       }
     }

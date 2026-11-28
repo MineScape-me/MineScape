@@ -1,0 +1,364 @@
+{
+  "id": "164c49a8-1f44-41e4-a7b2-e5f7c326e641",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "01ea7fa9-7560-4da7-9eea-2d697cac1b29",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "fa6aa87e-3030-419d-bfed-d69156694220": {
+          "id": "fa6aa87e-3030-419d-bfed-d69156694220",
+          "type": "default",
+          "selected": false,
+          "source": "df1f56fc-2817-4d74-9daf-593aaf21c796",
+          "sourcePort": "eec18ced-0761-405e-993b-82ee9f240a2f",
+          "target": "afccd063-86a4-4d54-86f2-a1381bd4b71c",
+          "targetPort": "d404c7e3-a744-43d6-ab40-788b315c4d8e",
+          "points": [
+            {
+              "id": "9d45c59c-4e4b-434e-83ef-5be84b470f62",
+              "type": "point",
+              "x": 480,
+              "y": 191
+            },
+            {
+              "id": "aaa54b2d-fdab-4d4c-bec2-951cab525301",
+              "type": "point",
+              "x": 557,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "87f32db4-d552-47d9-bd07-11f15015d655": {
+          "id": "87f32db4-d552-47d9-bd07-11f15015d655",
+          "type": "default",
+          "selected": false,
+          "source": "afccd063-86a4-4d54-86f2-a1381bd4b71c",
+          "sourcePort": "50c1cf0f-6e5e-4f7b-a252-6e7de84d8aa6",
+          "target": "3001cbc9-97c2-4732-8b9a-595aa476ecd5",
+          "targetPort": "568482a2-6ea4-41b7-87fe-4ec18b7d9553",
+          "points": [
+            {
+              "id": "b689d9fd-03d5-489b-ab81-c2c43fd279e2",
+              "type": "point",
+              "x": 950,
+              "y": 191
+            },
+            {
+              "id": "dbf9fb16-734e-4050-aa5c-3f581d50f9ea",
+              "type": "point",
+              "x": 1027,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "ce7ad81e-7823-4385-9a9d-6d1e0d8172e1": {
+          "id": "ce7ad81e-7823-4385-9a9d-6d1e0d8172e1",
+          "type": "default",
+          "selected": false,
+          "source": "afccd063-86a4-4d54-86f2-a1381bd4b71c",
+          "sourcePort": "02b62396-6bf6-45eb-b8bd-f4d191c2e888",
+          "target": "71990543-4c56-4a41-8c02-96bfd88ed697",
+          "targetPort": "0090df6a-dc8f-4f1a-8d7e-a3c0e0d482fa",
+          "points": [
+            {
+              "id": "cee83b4b-a4d0-4566-934a-00f0f60025db",
+              "type": "point",
+              "x": 950,
+              "y": 208
+            },
+            {
+              "id": "1ade0e3d-9015-471b-8315-d59d54f38e72",
+              "type": "point",
+              "x": 1027,
+              "y": 301
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "393c258e-6ee6-4ef5-9768-aab51eb0949a",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "b6810501-d442-4fbe-82f6-3bbe4eeaac45": {
+          "id": "b6810501-d442-4fbe-82f6-3bbe4eeaac45",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "9193c0ee-5a0e-4fe8-a02c-169f776097bf",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1795813794840",
+              "alignment": "right",
+              "parentNode": "b6810501-d442-4fbe-82f6-3bbe4eeaac45",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9193c0ee-5a0e-4fe8-a02c-169f776097bf"
+          ]
+        },
+        "df1f56fc-2817-4d74-9daf-593aaf21c796": {
+          "id": "df1f56fc-2817-4d74-9daf-593aaf21c796",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "eec18ced-0761-405e-993b-82ee9f240a2f",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1795814817773",
+              "alignment": "right",
+              "parentNode": "df1f56fc-2817-4d74-9daf-593aaf21c796",
+              "links": [
+                "fa6aa87e-3030-419d-bfed-d69156694220"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "eec18ced-0761-405e-993b-82ee9f240a2f"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1432, 67, 564, 0, 0",
+            "-1430, 69, 565, 0, 0"
+          ],
+          "notes": "POH_YANILLE (house portal; shift goes straight in)",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "afccd063-86a4-4d54-86f2-a1381bd4b71c": {
+          "id": "afccd063-86a4-4d54-86f2-a1381bd4b71c",
+          "type": "condition",
+          "selected": false,
+          "x": 570,
+          "y": 160,
+          "ports": [
+            {
+              "id": "d404c7e3-a744-43d6-ab40-788b315c4d8e",
+              "type": "default",
+              "x": 557,
+              "y": 191,
+              "name": "in-1795814817775 ",
+              "alignment": "left",
+              "parentNode": "afccd063-86a4-4d54-86f2-a1381bd4b71c",
+              "links": [
+                "fa6aa87e-3030-419d-bfed-d69156694220"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "50c1cf0f-6e5e-4f7b-a252-6e7de84d8aa6",
+              "type": "default",
+              "x": 950,
+              "y": 191,
+              "name": "out-1795814817775",
+              "alignment": "right",
+              "parentNode": "afccd063-86a4-4d54-86f2-a1381bd4b71c",
+              "links": [
+                "87f32db4-d552-47d9-bd07-11f15015d655"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "02b62396-6bf6-45eb-b8bd-f4d191c2e888",
+              "type": "default",
+              "x": 950,
+              "y": 208,
+              "name": "out-17958148177751",
+              "alignment": "right",
+              "parentNode": "afccd063-86a4-4d54-86f2-a1381bd4b71c",
+              "links": [
+                "ce7ad81e-7823-4385-9a9d-6d1e0d8172e1"
+              ],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "d404c7e3-a744-43d6-ab40-788b315c4d8e"
+          ],
+          "portsOutOrder": [
+            "50c1cf0f-6e5e-4f7b-a252-6e7de84d8aa6",
+            "02b62396-6bf6-45eb-b8bd-f4d191c2e888"
+          ],
+          "conditions": {
+            "conditions": [
+              "basicCondition"
+            ],
+            "args": [
+              [
+                "PLAYER_SNEAKING"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "3001cbc9-97c2-4732-8b9a-595aa476ecd5": {
+          "id": "3001cbc9-97c2-4732-8b9a-595aa476ecd5",
+          "type": "action",
+          "selected": false,
+          "x": 1040,
+          "y": 160,
+          "ports": [
+            {
+              "id": "568482a2-6ea4-41b7-87fe-4ec18b7d9553",
+              "type": "default",
+              "x": 1027,
+              "y": 191,
+              "name": "in-1795814817776 ",
+              "alignment": "left",
+              "parentNode": "3001cbc9-97c2-4732-8b9a-595aa476ecd5",
+              "links": [
+                "87f32db4-d552-47d9-bd07-11f15015d655"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "2a7da55b-034d-487b-adaf-b3021c35613d",
+              "type": "default",
+              "x": 1420,
+              "y": 191,
+              "name": "out-1795814817776",
+              "alignment": "right",
+              "parentNode": "3001cbc9-97c2-4732-8b9a-595aa476ecd5",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "568482a2-6ea4-41b7-87fe-4ec18b7d9553"
+          ],
+          "portsOutOrder": [
+            "2a7da55b-034d-487b-adaf-b3021c35613d"
+          ],
+          "actions": {
+            "actions": [
+              "basicAction"
+            ],
+            "args": [
+              [
+                "POH_ENTER_YANILLE"
+              ]
+            ]
+          }
+        },
+        "71990543-4c56-4a41-8c02-96bfd88ed697": {
+          "id": "71990543-4c56-4a41-8c02-96bfd88ed697",
+          "type": "action",
+          "selected": false,
+          "x": 1040,
+          "y": 270,
+          "ports": [
+            {
+              "id": "0090df6a-dc8f-4f1a-8d7e-a3c0e0d482fa",
+              "type": "default",
+              "x": 1027,
+              "y": 301,
+              "name": "in-1795814817777 ",
+              "alignment": "left",
+              "parentNode": "71990543-4c56-4a41-8c02-96bfd88ed697",
+              "links": [
+                "ce7ad81e-7823-4385-9a9d-6d1e0d8172e1"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "ab19f61d-99d2-473e-b003-f2312868baf3",
+              "type": "default",
+              "x": 1420,
+              "y": 301,
+              "name": "out-1795814817777",
+              "alignment": "right",
+              "parentNode": "71990543-4c56-4a41-8c02-96bfd88ed697",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "0090df6a-dc8f-4f1a-8d7e-a3c0e0d482fa"
+          ],
+          "portsOutOrder": [
+            "ab19f61d-99d2-473e-b003-f2312868baf3"
+          ],
+          "actions": {
+            "actions": [
+              "basicAction"
+            ],
+            "args": [
+              [
+                "POH_PORTAL_YANILLE"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

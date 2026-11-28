@@ -1,0 +1,179 @@
+{
+  "id": "d37d30e1-607d-412f-b0fd-761cf7c0fc15",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "59fc2708-6de7-4bad-a5f6-9007c999a266",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "0dec1de6-c59d-4a8e-8a40-b33fa56e272f": {
+          "id": "0dec1de6-c59d-4a8e-8a40-b33fa56e272f",
+          "type": "default",
+          "selected": false,
+          "source": "c31f1c5a-8b3f-4be6-961f-60b5363b0c4d",
+          "sourcePort": "f85fcf96-0c84-4971-8611-b4dde18b6029",
+          "target": "2dd90924-20f7-412c-af9b-e0afbe833bd2",
+          "targetPort": "c6ca5be6-2352-47c3-b02e-140058f18f1e",
+          "points": [
+            {
+              "id": "93aa66e2-dc5c-4531-80db-b81d9cff52ef",
+              "type": "point",
+              "x": 480,
+              "y": 191
+            },
+            {
+              "id": "1aa8be7e-aa8f-47b7-b818-b2dccc65eb8b",
+              "type": "point",
+              "x": 557,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "97f069be-b547-460a-8bab-384cfc036450",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "469e1ecf-acd5-484c-b89e-69e5a725c650": {
+          "id": "469e1ecf-acd5-484c-b89e-69e5a725c650",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "19f3b768-6ae7-481f-80b2-8085975851ed",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1795812797818",
+              "alignment": "right",
+              "parentNode": "469e1ecf-acd5-484c-b89e-69e5a725c650",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "19f3b768-6ae7-481f-80b2-8085975851ed"
+          ]
+        },
+        "c31f1c5a-8b3f-4be6-961f-60b5363b0c4d": {
+          "id": "c31f1c5a-8b3f-4be6-961f-60b5363b0c4d",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "f85fcf96-0c84-4971-8611-b4dde18b6029",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1795812797629",
+              "alignment": "right",
+              "parentNode": "c31f1c5a-8b3f-4be6-961f-60b5363b0c4d",
+              "links": [
+                "0dec1de6-c59d-4a8e-8a40-b33fa56e272f"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "f85fcf96-0c84-4971-8611-b4dde18b6029"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-658, 16, -128, 0, 0",
+            "-658, 17, -128, 0, 0"
+          ],
+          "notes": "ENTRANA_DUNGEON_WILDERNESS_EXIT",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "2dd90924-20f7-412c-af9b-e0afbe833bd2": {
+          "id": "2dd90924-20f7-412c-af9b-e0afbe833bd2",
+          "type": "action",
+          "selected": false,
+          "x": 570,
+          "y": 160,
+          "ports": [
+            {
+              "id": "c6ca5be6-2352-47c3-b02e-140058f18f1e",
+              "type": "default",
+              "x": 557,
+              "y": 191,
+              "name": "in-1795812797631 ",
+              "alignment": "left",
+              "parentNode": "2dd90924-20f7-412c-af9b-e0afbe833bd2",
+              "links": [
+                "0dec1de6-c59d-4a8e-8a40-b33fa56e272f"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "549976ad-7242-4c78-8511-2ae09b765fbc",
+              "type": "default",
+              "x": 950,
+              "y": 191,
+              "name": "out-1795812797631",
+              "alignment": "right",
+              "parentNode": "2dd90924-20f7-412c-af9b-e0afbe833bd2",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "c6ca5be6-2352-47c3-b02e-140058f18f1e"
+          ],
+          "portsOutOrder": [
+            "549976ad-7242-4c78-8511-2ae09b765fbc"
+          ],
+          "actions": {
+            "actions": [
+              "teleport"
+            ],
+            "args": [
+              [
+                "ENTRANA_DUNGEON_WILDERNESS_EXIT"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

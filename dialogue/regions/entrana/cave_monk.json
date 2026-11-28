@@ -655,6 +655,51 @@
           },
           "entityType": "PLAYER",
           "equipment": {}
+        },
+        "bdb4f9c9-9a34-4aa6-a666-2ff41262a006": {
+          "id": "bdb4f9c9-9a34-4aa6-a666-2ff41262a006",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 654,
+          "ports": [
+            {
+              "id": "e30f8634-c5fc-4304-9340-f96cf923ae79",
+              "type": "default",
+              "x": 480,
+              "y": 685,
+              "name": "out-1795812797664",
+              "alignment": "right",
+              "parentNode": "bdb4f9c9-9a34-4aa6-a666-2ff41262a006",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "e30f8634-c5fc-4304-9340-f96cf923ae79"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-596, 65, -272, 0, 0",
+            "-596, 67, -271, 0, 0"
+          ],
+          "notes": "ENTRANA_DUNGEON_LADDER",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
         }
       }
     }

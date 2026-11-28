@@ -663,6 +663,50 @@
           "equipment": {
             "HEAD": "IRON_AXE:116"
           }
+        },
+        "0bad6e9f-802d-40ae-a328-0b5fa0697f88": {
+          "id": "0bad6e9f-802d-40ae-a328-0b5fa0697f88",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 551,
+          "ports": [
+            {
+              "id": "d309efd9-08a9-4863-9be3-9de9f31a44a9",
+              "type": "default",
+              "x": 480,
+              "y": 582,
+              "name": "out-1795812797662",
+              "alignment": "right",
+              "parentNode": "0bad6e9f-802d-40ae-a328-0b5fa0697f88",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d309efd9-08a9-4863-9be3-9de9f31a44a9"
+          ],
+          "locationType": "area",
+          "locations": [
+            "399, 11, -2867, 0, 0"
+          ],
+          "notes": "ZANARIS_AL_KHARID_LEAVE (the fairy ring)",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
         }
       }
     }

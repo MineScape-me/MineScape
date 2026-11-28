@@ -431,6 +431,57 @@
           "portsOutOrder": [],
           "tree": "peril_killed",
           "start": "Start"
+        },
+        "12d16188-2234-4353-a5d3-52810f12a019": {
+          "id": "12d16188-2234-4353-a5d3-52810f12a019",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 319,
+          "ports": [
+            {
+              "id": "6f9ebdc7-8a26-4cdf-9b46-d4c60ed80d0b",
+              "type": "default",
+              "x": 480,
+              "y": 350,
+              "name": "out-1795812797666",
+              "alignment": "right",
+              "parentNode": "12d16188-2234-4353-a5d3-52810f12a019",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "6f9ebdc7-8a26-4cdf-9b46-d4c60ed80d0b"
+          ],
+          "locationType": "area",
+          "locations": [
+            "1178, 74, -619, 0, 0",
+            "1178, 75, -618, 0, 0"
+          ],
+          "notes": "PIP_DOOR",
+          "conditions": {
+            "conditions": [
+              "questStage"
+            ],
+            "args": [
+              [
+                "PRIEST_IN_PERIL",
+                "<",
+                "FIND_DREZEL"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
         }
       }
     }

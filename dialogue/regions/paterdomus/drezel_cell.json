@@ -1123,6 +1123,57 @@
           },
           "entityType": "PLAYER",
           "equipment": {}
+        },
+        "ebd1eee5-ee56-4a10-8177-982e8c9c13aa": {
+          "id": "ebd1eee5-ee56-4a10-8177-982e8c9c13aa",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 626,
+          "ports": [
+            {
+              "id": "0d689393-b75c-4e9d-8cd8-0d0792183325",
+              "type": "default",
+              "x": 480,
+              "y": 657,
+              "name": "out-1795812797668",
+              "alignment": "right",
+              "parentNode": "ebd1eee5-ee56-4a10-8177-982e8c9c13aa",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "0d689393-b75c-4e9d-8cd8-0d0792183325"
+          ],
+          "locationType": "area",
+          "locations": [
+            "1199, 90, -619, 0, 0",
+            "1199, 91, -618, 0, 0"
+          ],
+          "notes": "PIP_CELL",
+          "conditions": {
+            "conditions": [
+              "questStage"
+            ],
+            "args": [
+              [
+                "PRIEST_IN_PERIL",
+                ">=",
+                "FIND_DREZEL"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
         }
       }
     }

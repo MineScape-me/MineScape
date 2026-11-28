@@ -1,0 +1,364 @@
+{
+  "id": "a6efffd9-089a-4194-9231-27de1564c546",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "9616b393-5fb8-4758-8791-7bdd89d4770c",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "eef0f49b-721d-4c3c-b323-15fd5c84b259": {
+          "id": "eef0f49b-721d-4c3c-b323-15fd5c84b259",
+          "type": "default",
+          "selected": false,
+          "source": "2fe015fe-ec97-4418-8f95-ed3bc1232d02",
+          "sourcePort": "4749d858-76e6-41a1-99f8-281a56a7a993",
+          "target": "31099cb9-18ed-4041-a06b-b92d9868e5af",
+          "targetPort": "02124d0a-2dc3-436b-b358-4570d37102ef",
+          "points": [
+            {
+              "id": "6b5ad8bd-80f6-4f39-91fb-d2ce9bff029a",
+              "type": "point",
+              "x": 480,
+              "y": 191
+            },
+            {
+              "id": "33315dea-0ff1-4d46-b681-0bf5c228e5d0",
+              "type": "point",
+              "x": 557,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "ad335862-5153-4cb2-a0f7-17cff98b7a66": {
+          "id": "ad335862-5153-4cb2-a0f7-17cff98b7a66",
+          "type": "default",
+          "selected": false,
+          "source": "31099cb9-18ed-4041-a06b-b92d9868e5af",
+          "sourcePort": "e9e0c31a-0f44-4940-a7e5-688614456946",
+          "target": "346948d8-a383-4546-8d7d-39383ed6fb49",
+          "targetPort": "0524aef3-ccc3-4ca1-a035-e71f4249dce5",
+          "points": [
+            {
+              "id": "b1e22b93-fcf5-4ea8-b52f-f031e901b80a",
+              "type": "point",
+              "x": 950,
+              "y": 191
+            },
+            {
+              "id": "45ef9d70-65f2-4623-a3e6-d80a0a9d2e35",
+              "type": "point",
+              "x": 1027,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "12e92845-ca3f-4f9a-b996-012adc43dcbd": {
+          "id": "12e92845-ca3f-4f9a-b996-012adc43dcbd",
+          "type": "default",
+          "selected": false,
+          "source": "31099cb9-18ed-4041-a06b-b92d9868e5af",
+          "sourcePort": "76b395cd-a29c-4f72-82c0-922b0963cbdc",
+          "target": "90479511-1680-4c7a-9be6-14cb3a8843d5",
+          "targetPort": "c319c277-4b7d-4f8d-8ba6-eca7548eff76",
+          "points": [
+            {
+              "id": "37af0c03-08b4-4481-8018-bbdf8f3a016b",
+              "type": "point",
+              "x": 950,
+              "y": 208
+            },
+            {
+              "id": "1502383c-0917-4f08-b841-a8c91c96e120",
+              "type": "point",
+              "x": 1027,
+              "y": 301
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "314ce8bc-0ae3-44c4-acc0-12601332d461",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "3c0deed0-802a-477e-b2ef-f416e7948d2f": {
+          "id": "3c0deed0-802a-477e-b2ef-f416e7948d2f",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "41af0cbb-3b8d-4072-8385-c0ed8bcd7da7",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1795813794839",
+              "alignment": "right",
+              "parentNode": "3c0deed0-802a-477e-b2ef-f416e7948d2f",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "41af0cbb-3b8d-4072-8385-c0ed8bcd7da7"
+          ]
+        },
+        "2fe015fe-ec97-4418-8f95-ed3bc1232d02": {
+          "id": "2fe015fe-ec97-4418-8f95-ed3bc1232d02",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "4749d858-76e6-41a1-99f8-281a56a7a993",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1795814817758",
+              "alignment": "right",
+              "parentNode": "2fe015fe-ec97-4418-8f95-ed3bc1232d02",
+              "links": [
+                "eef0f49b-721d-4c3c-b323-15fd5c84b259"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "4749d858-76e6-41a1-99f8-281a56a7a993"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-202, 64, 178, 0, 0",
+            "-200, 69, 182, 0, 0"
+          ],
+          "notes": "POH_RIMMINGTON (house portal; shift goes straight in)",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "31099cb9-18ed-4041-a06b-b92d9868e5af": {
+          "id": "31099cb9-18ed-4041-a06b-b92d9868e5af",
+          "type": "condition",
+          "selected": false,
+          "x": 570,
+          "y": 160,
+          "ports": [
+            {
+              "id": "02124d0a-2dc3-436b-b358-4570d37102ef",
+              "type": "default",
+              "x": 557,
+              "y": 191,
+              "name": "in-1795814817760 ",
+              "alignment": "left",
+              "parentNode": "31099cb9-18ed-4041-a06b-b92d9868e5af",
+              "links": [
+                "eef0f49b-721d-4c3c-b323-15fd5c84b259"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "e9e0c31a-0f44-4940-a7e5-688614456946",
+              "type": "default",
+              "x": 950,
+              "y": 191,
+              "name": "out-1795814817760",
+              "alignment": "right",
+              "parentNode": "31099cb9-18ed-4041-a06b-b92d9868e5af",
+              "links": [
+                "ad335862-5153-4cb2-a0f7-17cff98b7a66"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "76b395cd-a29c-4f72-82c0-922b0963cbdc",
+              "type": "default",
+              "x": 950,
+              "y": 208,
+              "name": "out-17958148177601",
+              "alignment": "right",
+              "parentNode": "31099cb9-18ed-4041-a06b-b92d9868e5af",
+              "links": [
+                "12e92845-ca3f-4f9a-b996-012adc43dcbd"
+              ],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "02124d0a-2dc3-436b-b358-4570d37102ef"
+          ],
+          "portsOutOrder": [
+            "e9e0c31a-0f44-4940-a7e5-688614456946",
+            "76b395cd-a29c-4f72-82c0-922b0963cbdc"
+          ],
+          "conditions": {
+            "conditions": [
+              "basicCondition"
+            ],
+            "args": [
+              [
+                "PLAYER_SNEAKING"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "346948d8-a383-4546-8d7d-39383ed6fb49": {
+          "id": "346948d8-a383-4546-8d7d-39383ed6fb49",
+          "type": "action",
+          "selected": false,
+          "x": 1040,
+          "y": 160,
+          "ports": [
+            {
+              "id": "0524aef3-ccc3-4ca1-a035-e71f4249dce5",
+              "type": "default",
+              "x": 1027,
+              "y": 191,
+              "name": "in-1795814817761 ",
+              "alignment": "left",
+              "parentNode": "346948d8-a383-4546-8d7d-39383ed6fb49",
+              "links": [
+                "ad335862-5153-4cb2-a0f7-17cff98b7a66"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "d29e9e82-24d2-4f96-b90d-8788f6482751",
+              "type": "default",
+              "x": 1420,
+              "y": 191,
+              "name": "out-1795814817761",
+              "alignment": "right",
+              "parentNode": "346948d8-a383-4546-8d7d-39383ed6fb49",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "0524aef3-ccc3-4ca1-a035-e71f4249dce5"
+          ],
+          "portsOutOrder": [
+            "d29e9e82-24d2-4f96-b90d-8788f6482751"
+          ],
+          "actions": {
+            "actions": [
+              "basicAction"
+            ],
+            "args": [
+              [
+                "POH_ENTER_RIMMINGTON"
+              ]
+            ]
+          }
+        },
+        "90479511-1680-4c7a-9be6-14cb3a8843d5": {
+          "id": "90479511-1680-4c7a-9be6-14cb3a8843d5",
+          "type": "action",
+          "selected": false,
+          "x": 1040,
+          "y": 270,
+          "ports": [
+            {
+              "id": "c319c277-4b7d-4f8d-8ba6-eca7548eff76",
+              "type": "default",
+              "x": 1027,
+              "y": 301,
+              "name": "in-1795814817762 ",
+              "alignment": "left",
+              "parentNode": "90479511-1680-4c7a-9be6-14cb3a8843d5",
+              "links": [
+                "12e92845-ca3f-4f9a-b996-012adc43dcbd"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "29489261-8526-4064-b70c-e410611cc9f3",
+              "type": "default",
+              "x": 1420,
+              "y": 301,
+              "name": "out-1795814817762",
+              "alignment": "right",
+              "parentNode": "90479511-1680-4c7a-9be6-14cb3a8843d5",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "c319c277-4b7d-4f8d-8ba6-eca7548eff76"
+          ],
+          "portsOutOrder": [
+            "29489261-8526-4064-b70c-e410611cc9f3"
+          ],
+          "actions": {
+            "actions": [
+              "basicAction"
+            ],
+            "args": [
+              [
+                "POH_PORTAL_RIMMINGTON"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
