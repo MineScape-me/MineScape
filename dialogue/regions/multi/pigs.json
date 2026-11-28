@@ -78,7 +78,7 @@
           ],
           "traits": [
             {
-              "trait": "lookclose",
+              "trait": "randomwalk",
               "args": {}
             }
           ],
@@ -129,12 +129,7 @@
             "-10.50, 65.00, -80.50, 0.00, 0.00",
             "-5.50, 65.00, -80.50, 0.00, 0.00"
           ],
-          "traits": [
-            {
-              "trait": "lookclose",
-              "args": {}
-            }
-          ],
+          "traits": [],
           "conditions": {
             "conditions": [
               ""
@@ -147,8 +142,10 @@
               false
             ]
           },
-          "entityType": "PLAYER",
-          "equipment": {}
+          "entityType": "ARMOR_STAND",
+          "equipment": {
+            "HEAD": "apple:105"
+          }
         }
       }
     }
