@@ -440,6 +440,62 @@
             "0133de01-c3a5-4f29-a954-14ed7f892f8e"
           ]
         },
+        "6148a0a1-ab5a-4135-8a5d-f28cefc6fe1d": {
+          "id": "6148a0a1-ab5a-4135-8a5d-f28cefc6fe1d",
+          "type": "npc",
+          "selected": false,
+          "x": 53.539019963702344,
+          "y": 122,
+          "ports": [
+            {
+              "id": "fe94c60f-81fa-45e2-87df-d44afe856600",
+              "type": "default",
+              "x": 338.41401996370234,
+              "y": 150,
+              "name": "out-1796073076632-35660",
+              "alignment": "right",
+              "parentNode": "6148a0a1-ab5a-4135-8a5d-f28cefc6fe1d",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Doomsayer",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "fe94c60f-81fa-45e2-87df-d44afe856600"
+          ],
+          "locations": [
+            "646.50, 67.00, 186.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "DOOMSAYER"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "d62165d2-6519-4258-bdbb-e25b017ae300": {
           "id": "d62165d2-6519-4258-bdbb-e25b017ae300",
           "type": "dialogue",

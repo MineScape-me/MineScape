@@ -3352,6 +3352,62 @@
             "9618fb54-3399-4996-a01e-f04e4edc05a3"
           ]
         },
+        "651b45a9-98e4-4c5d-ba13-31ead5266ceb": {
+          "id": "651b45a9-98e4-4c5d-ba13-31ead5266ceb",
+          "type": "npc",
+          "selected": false,
+          "x": -2260.8746087954314,
+          "y": 70,
+          "ports": [
+            {
+              "id": "d8cb3676-197f-42a2-b60b-78e2c181c1e8",
+              "type": "default",
+              "x": -1975.9996087954314,
+              "y": 98,
+              "name": "out-1796073049112-82524",
+              "alignment": "right",
+              "parentNode": "651b45a9-98e4-4c5d-ba13-31ead5266ceb",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Donnie",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d8cb3676-197f-42a2-b60b-78e2c181c1e8"
+          ],
+          "locations": [
+            "655.50, 65.00, 171.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "lookclose",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "DONIE"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "edb8a288-ed83-41b5-8dfc-ec400cbfbd3d": {
           "id": "edb8a288-ed83-41b5-8dfc-ec400cbfbd3d",
           "type": "dialogue",

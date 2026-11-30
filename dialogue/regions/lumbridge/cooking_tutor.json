@@ -635,6 +635,62 @@
             "300a581e-d023-48fc-b5fe-e88fc1f2edae"
           ]
         },
+        "561f1650-5219-46b8-9989-e8347ab233cd": {
+          "id": "561f1650-5219-46b8-9989-e8347ab233cd",
+          "type": "npc",
+          "selected": false,
+          "x": -659,
+          "y": 80,
+          "ports": [
+            {
+              "id": "75c67d3a-041a-409c-a0b1-abe1c07d54ec",
+              "type": "default",
+              "x": -374.125,
+              "y": 108,
+              "name": "out-1796073121400-4311",
+              "alignment": "right",
+              "parentNode": "561f1650-5219-46b8-9989-e8347ab233cd",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Cooking tutor",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "75c67d3a-041a-409c-a0b1-abe1c07d54ec"
+          ],
+          "locations": [
+            "646.50, 67.00, 260.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "COOKING_TUTOR"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "b75083dd-36ae-44ab-af44-79b2f6e5f436": {
           "id": "b75083dd-36ae-44ab-af44-79b2f6e5f436",
           "type": "option",

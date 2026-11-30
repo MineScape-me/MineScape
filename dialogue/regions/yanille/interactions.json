@@ -94,6 +94,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "7135a023-9135-4d15-9fcc-90b188ddc915": {
+          "id": "7135a023-9135-4d15-9fcc-90b188ddc915",
+          "type": "default",
+          "selected": false,
+          "source": "ff9ac082-7535-49b2-9085-595a238ea8a9",
+          "sourcePort": "a8a7c4d1-fe89-4758-a267-f1880b330b13",
+          "target": "1f9d9cc9-6b1b-41e8-a150-eebd3fa30d4e",
+          "targetPort": "d566d58f-168d-49fa-8c72-a7d5c920c70a",
+          "points": [
+            {
+              "id": "76c4344d-0c32-4eb8-936c-be57f1bdef72",
+              "type": "point",
+              "x": 480,
+              "y": 461
+            },
+            {
+              "id": "6f076558-4572-4897-bb09-95acea1f82db",
+              "type": "point",
+              "x": 557,
+              "y": 461
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -354,6 +382,111 @@
             "args": [
               [
                 "POH_PORTAL_YANILLE"
+              ]
+            ]
+          }
+        },
+        "ff9ac082-7535-49b2-9085-595a238ea8a9": {
+          "id": "ff9ac082-7535-49b2-9085-595a238ea8a9",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 430,
+          "ports": [
+            {
+              "id": "a8a7c4d1-fe89-4758-a267-f1880b330b13",
+              "type": "default",
+              "x": 480,
+              "y": 461,
+              "name": "out-1796070105430",
+              "alignment": "right",
+              "parentNode": "ff9ac082-7535-49b2-9085-595a238ea8a9",
+              "links": [
+                "7135a023-9135-4d15-9fcc-90b188ddc915"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "a8a7c4d1-fe89-4758-a267-f1880b330b13"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1268, 67, 599, 0, 0",
+            "-1268, 68, 599, 0, 0"
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "notes": "YANILLE_WIZARDS_GUILD_BELL (calls Zavistic Rarve)"
+        },
+        "1f9d9cc9-6b1b-41e8-a150-eebd3fa30d4e": {
+          "id": "1f9d9cc9-6b1b-41e8-a150-eebd3fa30d4e",
+          "type": "action",
+          "selected": false,
+          "x": 570,
+          "y": 430,
+          "ports": [
+            {
+              "id": "d566d58f-168d-49fa-8c72-a7d5c920c70a",
+              "type": "default",
+              "x": 557,
+              "y": 461,
+              "name": "in-1796070105431 ",
+              "alignment": "left",
+              "parentNode": "1f9d9cc9-6b1b-41e8-a150-eebd3fa30d4e",
+              "links": [
+                "7135a023-9135-4d15-9fcc-90b188ddc915"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "727b10f7-56db-4f7d-86da-c46cc2577a61",
+              "type": "default",
+              "x": 950,
+              "y": 461,
+              "name": "out-1796070105431",
+              "alignment": "right",
+              "parentNode": "1f9d9cc9-6b1b-41e8-a150-eebd3fa30d4e",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "d566d58f-168d-49fa-8c72-a7d5c920c70a"
+          ],
+          "portsOutOrder": [
+            "727b10f7-56db-4f7d-86da-c46cc2577a61"
+          ],
+          "actions": {
+            "actions": [
+              "setCharacterStat",
+              "basicAction"
+            ],
+            "args": [
+              [
+                "ZAVASTIC_RARVE_RING_BELL",
+                "1"
+              ],
+              [
+                "YANILLE_WIZARDS_GUILD_BELL"
               ]
             ]
           }

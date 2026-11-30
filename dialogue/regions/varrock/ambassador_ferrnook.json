@@ -187,6 +187,56 @@
             "5e12fb01-1ee5-47a2-b022-6a03b1ddde42"
           ]
         },
+        "105556ec-c1f4-4fc3-8399-8d5abd6fe95f": {
+          "id": "105556ec-c1f4-4fc3-8399-8d5abd6fe95f",
+          "type": "npc",
+          "selected": false,
+          "x": -368,
+          "y": 95,
+          "ports": [
+            {
+              "id": "322eaf37-f10c-4efd-8611-f501cccc7717",
+              "type": "default",
+              "x": -83.125,
+              "y": 123,
+              "name": "out-1796073210181-14502",
+              "alignment": "right",
+              "parentNode": "105556ec-c1f4-4fc3-8399-8d5abd6fe95f",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Ambassador Ferrnook",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "322eaf37-f10c-4efd-8611-f501cccc7717"
+          ],
+          "locations": [
+            "571.50, 75.00, -573.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "26775e18-056f-44cc-a018-0433e7469adf": {
           "id": "26775e18-056f-44cc-a018-0433e7469adf",
           "type": "dialogue",

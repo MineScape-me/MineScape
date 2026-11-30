@@ -122,6 +122,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "1b2d70e5-58ca-49b3-8b25-a89bd4db74ee": {
+          "id": "1b2d70e5-58ca-49b3-8b25-a89bd4db74ee",
+          "type": "default",
+          "selected": false,
+          "source": "83071599-bdd6-464c-be2c-0a6efa996943",
+          "sourcePort": "ac063294-f026-49bd-9492-1750de51fa29",
+          "target": "bd3cde9c-5b55-4171-a604-ba2909d0b414",
+          "targetPort": "71e92eae-84d5-485e-9eba-bd1fcfcfbfc8",
+          "points": [
+            {
+              "id": "b81e0f3a-8498-4916-955a-56b802a00f2f",
+              "type": "point",
+              "x": 480,
+              "y": 461
+            },
+            {
+              "id": "a09e7bf1-4691-4ca6-94e2-4d69ddadd47b",
+              "type": "point",
+              "x": 557,
+              "y": 461
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -456,6 +484,106 @@
             "args": [
               [
                 "ZANARIS_HUT_SPAWN"
+              ]
+            ]
+          }
+        },
+        "83071599-bdd6-464c-be2c-0a6efa996943": {
+          "id": "83071599-bdd6-464c-be2c-0a6efa996943",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 430,
+          "ports": [
+            {
+              "id": "ac063294-f026-49bd-9492-1750de51fa29",
+              "type": "default",
+              "x": 480,
+              "y": 461,
+              "name": "out-1796070105417",
+              "alignment": "right",
+              "parentNode": "83071599-bdd6-464c-be2c-0a6efa996943",
+              "links": [
+                "1b2d70e5-58ca-49b3-8b25-a89bd4db74ee"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "ac063294-f026-49bd-9492-1750de51fa29"
+          ],
+          "locationType": "area",
+          "locations": [
+            "360, 69, 215, 0, 0",
+            "366, 80, 221, 0, 0"
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "notes": "LOST_CITY_SHAMUS_TREE (with an axe in hand)"
+        },
+        "bd3cde9c-5b55-4171-a604-ba2909d0b414": {
+          "id": "bd3cde9c-5b55-4171-a604-ba2909d0b414",
+          "type": "action",
+          "selected": false,
+          "x": 570,
+          "y": 430,
+          "ports": [
+            {
+              "id": "71e92eae-84d5-485e-9eba-bd1fcfcfbfc8",
+              "type": "default",
+              "x": 557,
+              "y": 461,
+              "name": "in-1796070105418 ",
+              "alignment": "left",
+              "parentNode": "bd3cde9c-5b55-4171-a604-ba2909d0b414",
+              "links": [
+                "1b2d70e5-58ca-49b3-8b25-a89bd4db74ee"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "da610040-6f18-457e-971e-d6fb934df4f5",
+              "type": "default",
+              "x": 950,
+              "y": 461,
+              "name": "out-1796070105418",
+              "alignment": "right",
+              "parentNode": "bd3cde9c-5b55-4171-a604-ba2909d0b414",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "71e92eae-84d5-485e-9eba-bd1fcfcfbfc8"
+          ],
+          "portsOutOrder": [
+            "da610040-6f18-457e-971e-d6fb934df4f5"
+          ],
+          "actions": {
+            "actions": [
+              "basicAction"
+            ],
+            "args": [
+              [
+                "SHAMUS_TREE"
               ]
             ]
           }

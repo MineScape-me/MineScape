@@ -122,6 +122,118 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "a1a8765d-ef65-4287-b9d6-716f14b3df8e": {
+          "id": "a1a8765d-ef65-4287-b9d6-716f14b3df8e",
+          "type": "default",
+          "selected": false,
+          "source": "43a1bb72-5b06-4dd2-b4a4-229acaacd83b",
+          "sourcePort": "ee9e6757-c0af-4a0b-aa2a-7692a469413f",
+          "target": "368bb8d0-a5dd-47a8-9344-422b45b62166",
+          "targetPort": "add6a100-c6dc-434b-9230-dea52128984d",
+          "points": [
+            {
+              "id": "e95e3fd7-031d-40d1-add1-ca4f6cc7c9a6",
+              "type": "point",
+              "x": 480,
+              "y": 601
+            },
+            {
+              "id": "164d510a-7766-4bda-94ed-c9b219b0cc2a",
+              "type": "point",
+              "x": 557,
+              "y": 601
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "3fa47700-4818-45a1-9003-ce2da7af8d9d": {
+          "id": "3fa47700-4818-45a1-9003-ce2da7af8d9d",
+          "type": "default",
+          "selected": false,
+          "source": "368bb8d0-a5dd-47a8-9344-422b45b62166",
+          "sourcePort": "324d44a2-f55f-46a9-97dc-6b194e40ee83",
+          "target": "55f2b431-2908-44f7-84be-9a9d69aff8bd",
+          "targetPort": "41e30575-1add-4908-931c-84f8ea9f1ce2",
+          "points": [
+            {
+              "id": "c2093ec2-851a-4c2c-8c7b-55c708d6a51d",
+              "type": "point",
+              "x": 950,
+              "y": 601
+            },
+            {
+              "id": "9fd68c35-5abf-4738-9777-9706a07981c1",
+              "type": "point",
+              "x": 1027,
+              "y": 601
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "bc655add-a765-457c-99fb-3b02f19bd02e": {
+          "id": "bc655add-a765-457c-99fb-3b02f19bd02e",
+          "type": "default",
+          "selected": false,
+          "source": "55f2b431-2908-44f7-84be-9a9d69aff8bd",
+          "sourcePort": "5ae8f76e-5f06-4cff-ae78-9260d50b258d",
+          "target": "7ea717e4-be53-41a2-9c64-9d41543ab5f6",
+          "targetPort": "9f504df6-225b-4401-9bdd-43ecb411ebea",
+          "points": [
+            {
+              "id": "89e4d900-67da-49ee-84e1-cd5e7166efb5",
+              "type": "point",
+              "x": 1420,
+              "y": 601
+            },
+            {
+              "id": "87514171-343d-4bfe-88dc-a81b1118966a",
+              "type": "point",
+              "x": 1497,
+              "y": 601
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "4533beae-bdad-4551-8a8a-47af96de401e": {
+          "id": "4533beae-bdad-4551-8a8a-47af96de401e",
+          "type": "default",
+          "selected": false,
+          "source": "368bb8d0-a5dd-47a8-9344-422b45b62166",
+          "sourcePort": "d7e7bd53-bfc3-4b15-a4ba-0a96027b51dd",
+          "target": "97622883-eda0-4154-a3d8-81d8bb9e3f32",
+          "targetPort": "f89c5659-7cb4-4787-b9c3-d43a65b22988",
+          "points": [
+            {
+              "id": "4dda7d88-f714-4bd2-ad7d-61dff0d262cd",
+              "type": "point",
+              "x": 950,
+              "y": 618
+            },
+            {
+              "id": "adb8f91b-9dc4-494d-9419-bc55fd0e8a0e",
+              "type": "point",
+              "x": 1027,
+              "y": 711
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -493,6 +605,285 @@
               ]
             ]
           }
+        },
+        "43a1bb72-5b06-4dd2-b4a4-229acaacd83b": {
+          "id": "43a1bb72-5b06-4dd2-b4a4-229acaacd83b",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 570,
+          "ports": [
+            {
+              "id": "ee9e6757-c0af-4a0b-aa2a-7692a469413f",
+              "type": "default",
+              "x": 480,
+              "y": 601,
+              "name": "out-1796070105432",
+              "alignment": "right",
+              "parentNode": "43a1bb72-5b06-4dd2-b4a4-229acaacd83b",
+              "links": [
+                "a1a8765d-ef65-4287-b9d6-716f14b3df8e"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "ee9e6757-c0af-4a0b-aa2a-7692a469413f"
+          ],
+          "locationType": "area",
+          "locations": [
+            "624, 68, -643, 0, 0",
+            "624, 71, -643, 0, 0"
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "notes": "DEMON_SLAYER_SIR_PRYSIN_DRAIN (a bucket of water)"
+        },
+        "368bb8d0-a5dd-47a8-9344-422b45b62166": {
+          "id": "368bb8d0-a5dd-47a8-9344-422b45b62166",
+          "type": "condition",
+          "selected": false,
+          "x": 570,
+          "y": 570,
+          "ports": [
+            {
+              "id": "add6a100-c6dc-434b-9230-dea52128984d",
+              "type": "default",
+              "x": 557,
+              "y": 601,
+              "name": "in-1796070105433 ",
+              "alignment": "left",
+              "parentNode": "368bb8d0-a5dd-47a8-9344-422b45b62166",
+              "links": [
+                "a1a8765d-ef65-4287-b9d6-716f14b3df8e"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "324d44a2-f55f-46a9-97dc-6b194e40ee83",
+              "type": "default",
+              "x": 950,
+              "y": 601,
+              "name": "out-1796070105433",
+              "alignment": "right",
+              "parentNode": "368bb8d0-a5dd-47a8-9344-422b45b62166",
+              "links": [
+                "3fa47700-4818-45a1-9003-ce2da7af8d9d"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "d7e7bd53-bfc3-4b15-a4ba-0a96027b51dd",
+              "type": "default",
+              "x": 950,
+              "y": 618,
+              "name": "out-17960701054331",
+              "alignment": "right",
+              "parentNode": "368bb8d0-a5dd-47a8-9344-422b45b62166",
+              "links": [
+                "4533beae-bdad-4551-8a8a-47af96de401e"
+              ],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "add6a100-c6dc-434b-9230-dea52128984d"
+          ],
+          "portsOutOrder": [
+            "324d44a2-f55f-46a9-97dc-6b194e40ee83",
+            "d7e7bd53-bfc3-4b15-a4ba-0a96027b51dd"
+          ],
+          "conditions": {
+            "conditions": [
+              "handItem",
+              "hasItem"
+            ],
+            "args": [
+              [
+                "BUCKET_OF_WATER"
+              ],
+              [
+                "BUCKET_OF_WATER",
+                "1",
+                "false"
+              ]
+            ],
+            "ors": [
+              false,
+              false
+            ],
+            "negates": [
+              false,
+              false
+            ]
+          }
+        },
+        "55f2b431-2908-44f7-84be-9a9d69aff8bd": {
+          "id": "55f2b431-2908-44f7-84be-9a9d69aff8bd",
+          "type": "action",
+          "selected": false,
+          "x": 1040,
+          "y": 570,
+          "ports": [
+            {
+              "id": "41e30575-1add-4908-931c-84f8ea9f1ce2",
+              "type": "default",
+              "x": 1027,
+              "y": 601,
+              "name": "in-1796070105434 ",
+              "alignment": "left",
+              "parentNode": "55f2b431-2908-44f7-84be-9a9d69aff8bd",
+              "links": [
+                "3fa47700-4818-45a1-9003-ce2da7af8d9d"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "5ae8f76e-5f06-4cff-ae78-9260d50b258d",
+              "type": "default",
+              "x": 1420,
+              "y": 601,
+              "name": "out-1796070105434",
+              "alignment": "right",
+              "parentNode": "55f2b431-2908-44f7-84be-9a9d69aff8bd",
+              "links": [
+                "bc655add-a765-457c-99fb-3b02f19bd02e"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "41e30575-1add-4908-931c-84f8ea9f1ce2"
+          ],
+          "portsOutOrder": [
+            "5ae8f76e-5f06-4cff-ae78-9260d50b258d"
+          ],
+          "actions": {
+            "actions": [
+              "replaceItem",
+              "basicAction"
+            ],
+            "args": [
+              [
+                "BUCKET_OF_WATER",
+                "BUCKET"
+              ],
+              [
+                "SIR_PRYSIN_DRAIN_KEY"
+              ]
+            ]
+          }
+        },
+        "7ea717e4-be53-41a2-9c64-9d41543ab5f6": {
+          "id": "7ea717e4-be53-41a2-9c64-9d41543ab5f6",
+          "type": "dialogue",
+          "selected": false,
+          "x": 1510,
+          "y": 570,
+          "ports": [
+            {
+              "id": "9f504df6-225b-4401-9bdd-43ecb411ebea",
+              "type": "default",
+              "x": 1497,
+              "y": 601,
+              "name": "in-1796070105435 ",
+              "alignment": "left",
+              "parentNode": "7ea717e4-be53-41a2-9c64-9d41543ab5f6",
+              "links": [
+                "bc655add-a765-457c-99fb-3b02f19bd02e"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "0fa1ed5e-16e4-46bb-976e-dc3b548c37c7",
+              "type": "default",
+              "x": 1890,
+              "y": 601,
+              "name": "out-1796070105435",
+              "alignment": "right",
+              "parentNode": "7ea717e4-be53-41a2-9c64-9d41543ab5f6",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "9f504df6-225b-4401-9bdd-43ecb411ebea"
+          ],
+          "portsOutOrder": [
+            "0fa1ed5e-16e4-46bb-976e-dc3b548c37c7"
+          ],
+          "text": "I think that dislodged something from the drain.\nIt's probably gone down to the sewers below."
+        },
+        "97622883-eda0-4154-a3d8-81d8bb9e3f32": {
+          "id": "97622883-eda0-4154-a3d8-81d8bb9e3f32",
+          "type": "dialogue",
+          "selected": false,
+          "x": 1040,
+          "y": 680,
+          "ports": [
+            {
+              "id": "f89c5659-7cb4-4787-b9c3-d43a65b22988",
+              "type": "default",
+              "x": 1027,
+              "y": 711,
+              "name": "in-1796070105436 ",
+              "alignment": "left",
+              "parentNode": "97622883-eda0-4154-a3d8-81d8bb9e3f32",
+              "links": [
+                "4533beae-bdad-4551-8a8a-47af96de401e"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "63e9a8e6-5636-41f4-9d6c-a3942a6e1c06",
+              "type": "default",
+              "x": 1420,
+              "y": 711,
+              "name": "out-1796070105436",
+              "alignment": "right",
+              "parentNode": "97622883-eda0-4154-a3d8-81d8bb9e3f32",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "f89c5659-7cb4-4787-b9c3-d43a65b22988"
+          ],
+          "portsOutOrder": [
+            "63e9a8e6-5636-41f4-9d6c-a3942a6e1c06"
+          ],
+          "text": "This is the drainpipe running from the kitchen sink to the sewer.\nI can see a key just inside the drain."
         }
       }
     }

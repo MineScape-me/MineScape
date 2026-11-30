@@ -1214,6 +1214,90 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "bf50486e-121d-43fd-ae05-1829a7219761": {
+          "id": "bf50486e-121d-43fd-ae05-1829a7219761",
+          "type": "default",
+          "selected": false,
+          "source": "074df511-5f27-4318-8ca8-9dd23110e8a9",
+          "sourcePort": "a59a2d46-bdd0-4bb4-8dda-97eb3d4f4ad8",
+          "target": "2d596c9b-c335-426b-aec8-9d6f71750b7a",
+          "targetPort": "ac3f3aa8-957f-4c68-9c10-d7b160033de3",
+          "points": [
+            {
+              "id": "7bb1e1dd-b433-4db4-8846-36ffcbf0839c",
+              "type": "point",
+              "x": -168.5357015729245,
+              "y": 651
+            },
+            {
+              "id": "2b1a352b-fe76-4589-b991-3c018d54ad02",
+              "type": "point",
+              "x": 74.50009766151008,
+              "y": -59.07811110543898
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "427acf3f-ab88-4c36-bdf7-70c343c4368a": {
+          "id": "427acf3f-ab88-4c36-bdf7-70c343c4368a",
+          "type": "default",
+          "selected": false,
+          "source": "8002626e-b5bc-4fab-85bb-0c29113b5cdb",
+          "sourcePort": "134c5d11-4b1a-4f2a-b528-6d3b1f0451e4",
+          "target": "2d596c9b-c335-426b-aec8-9d6f71750b7a",
+          "targetPort": "ac3f3aa8-957f-4c68-9c10-d7b160033de3",
+          "points": [
+            {
+              "id": "726f4d29-9575-486b-85cb-3e6532c22933",
+              "type": "point",
+              "x": -168.5357015729245,
+              "y": 781
+            },
+            {
+              "id": "3ddaa869-6b0b-4664-8805-443d89a864ab",
+              "type": "point",
+              "x": 74.50009766151008,
+              "y": -59.07811110543898
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "6f51315e-23ca-43d1-9605-d2e0d3128437": {
+          "id": "6f51315e-23ca-43d1-9605-d2e0d3128437",
+          "type": "default",
+          "selected": false,
+          "source": "4723e32f-f0c8-466b-817b-483515e4eeba",
+          "sourcePort": "3f781ce7-6f00-4121-a91c-5c61229e0b5b",
+          "target": "2d596c9b-c335-426b-aec8-9d6f71750b7a",
+          "targetPort": "ac3f3aa8-957f-4c68-9c10-d7b160033de3",
+          "points": [
+            {
+              "id": "9ce2c9fc-a281-4f3c-a492-82d67983af4d",
+              "type": "point",
+              "x": -168.5357015729245,
+              "y": 911
+            },
+            {
+              "id": "545bcde0-fae6-420d-afaf-20cce018b4f1",
+              "type": "point",
+              "x": 74.50009766151008,
+              "y": -59.07811110543898
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -2391,7 +2475,10 @@
               "parentNode": "2d596c9b-c335-426b-aec8-9d6f71750b7a",
               "links": [
                 "0843b30e-a04d-4716-a2c0-d4e941cd3bad",
-                "4d20b7df-d7bb-4b37-a5a7-0a19c95ff3d1"
+                "4d20b7df-d7bb-4b37-a5a7-0a19c95ff3d1",
+                "bf50486e-121d-43fd-ae05-1829a7219761",
+                "427acf3f-ab88-4c36-bdf7-70c343c4368a",
+                "6f51315e-23ca-43d1-9605-d2e0d3128437"
               ],
               "in": true,
               "label": "❯"
@@ -3782,9 +3869,7 @@
           "portsOutOrder": [
             "803e2bd7-5265-474a-b8d7-0fde114f2eff"
           ],
-          "locations": [
-            "511.50, 63.00, -671.50, 0.00, 0.00"
-          ],
+          "locations": [],
           "traits": [
             {
               "trait": "spirittreetrait",
@@ -4023,6 +4108,147 @@
             ]
           },
           "notes": "Grand Exchange spirit tree (the tree itself, not only its spirit)"
+        },
+        "074df511-5f27-4318-8ca8-9dd23110e8a9": {
+          "id": "074df511-5f27-4318-8ca8-9dd23110e8a9",
+          "type": "location",
+          "selected": false,
+          "x": -548.5357015729245,
+          "y": 620,
+          "ports": [
+            {
+              "id": "a59a2d46-bdd0-4bb4-8dda-97eb3d4f4ad8",
+              "type": "default",
+              "x": -168.5357015729245,
+              "y": 651,
+              "name": "out-1795818678821x0",
+              "alignment": "right",
+              "parentNode": "074df511-5f27-4318-8ca8-9dd23110e8a9",
+              "links": [
+                "bf50486e-121d-43fd-ae05-1829a7219761"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "a59a2d46-bdd0-4bb4-8dda-97eb3d4f4ad8"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1401, 69, 66, 0, 0",
+            "-1392, 77, 72, 0, 0"
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "notes": "Battlefield of Khazard spirit tree (the tree itself, not only its spirit)"
+        },
+        "8002626e-b5bc-4fab-85bb-0c29113b5cdb": {
+          "id": "8002626e-b5bc-4fab-85bb-0c29113b5cdb",
+          "type": "location",
+          "selected": false,
+          "x": -548.5357015729245,
+          "y": 750,
+          "ports": [
+            {
+              "id": "134c5d11-4b1a-4f2a-b528-6d3b1f0451e4",
+              "type": "default",
+              "x": -168.5357015729245,
+              "y": 781,
+              "name": "out-1795818678821x1",
+              "alignment": "right",
+              "parentNode": "8002626e-b5bc-4fab-85bb-0c29113b5cdb",
+              "links": [
+                "427acf3f-ab88-4c36-bdf7-70c343c4368a"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "134c5d11-4b1a-4f2a-b528-6d3b1f0451e4"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1431, 67, 338, 0, 0",
+            "-1419, 79, 353, 0, 0"
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "notes": "Tree Gnome Village spirit tree (the tree itself, not only its spirit)"
+        },
+        "4723e32f-f0c8-466b-817b-483515e4eeba": {
+          "id": "4723e32f-f0c8-466b-817b-483515e4eeba",
+          "type": "location",
+          "selected": false,
+          "x": -548.5357015729245,
+          "y": 880,
+          "ports": [
+            {
+              "id": "3f781ce7-6f00-4121-a91c-5c61229e0b5b",
+              "type": "default",
+              "x": -168.5357015729245,
+              "y": 911,
+              "name": "out-1795818678821x2",
+              "alignment": "right",
+              "parentNode": "4723e32f-f0c8-466b-817b-483515e4eeba",
+              "links": [
+                "6f51315e-23ca-43d1-9605-d2e0d3128437"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "3f781ce7-6f00-4121-a91c-5c61229e0b5b"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1610, 69, 1305, 0, 0",
+            "-1602, 77, 1314, 0, 0"
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "notes": "Feldip Hills spirit tree (the tree itself, not only its spirit)"
         }
       }
     }

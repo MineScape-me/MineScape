@@ -660,14 +660,18 @@
             "7db85151-37f5-4cce-b58a-e6c4502f0090"
           ],
           "locations": [
-            "2.50, 68.00, 297.50, -0.90, 61.50"
+            "2.50, 68.10, 296.75, -0.90, 61.50"
           ],
           "traits": [
             {
               "trait": "skintrait",
               "args": {
-                "skin": "GUARD_PORT_SARIM_1"
+                "skin": "GUARD_PORT_SARIM_1@CHAIR"
               }
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
             }
           ],
           "conditions": {

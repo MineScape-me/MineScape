@@ -103,6 +103,62 @@
             "9751e802-9145-4694-bb9f-8dd91e2c2d3f"
           ]
         },
+        "3f655034-d6ae-45ee-a545-dbbe4006fb26": {
+          "id": "3f655034-d6ae-45ee-a545-dbbe4006fb26",
+          "type": "npc",
+          "selected": false,
+          "x": -289,
+          "y": 66,
+          "ports": [
+            {
+              "id": "28c19491-5045-4ad1-b4fa-0c897a013604",
+              "type": "default",
+              "x": -4.125,
+              "y": 94,
+              "name": "out-1796079078542-72494",
+              "alignment": "right",
+              "parentNode": "3f655034-d6ae-45ee-a545-dbbe4006fb26",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Chancy",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "28c19491-5045-4ad1-b4fa-0c897a013604"
+          ],
+          "locations": [
+            "764.50, 67.10, -316.75, -180.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "lookclose",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "CHANCY@CHAIR"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "e1511e74-6180-44f4-901e-da7e1085e0ad": {
           "id": "e1511e74-6180-44f4-901e-da7e1085e0ad",
           "type": "dialogue",

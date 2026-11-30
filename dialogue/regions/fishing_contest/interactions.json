@@ -1,0 +1,398 @@
+{
+  "id": "59d936f2-3574-43f5-9330-f8df3e0addbb",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "b3feddb1-011a-411c-903a-4fd5a9eced1a",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "5e937af5-45de-40ac-93d2-b40f1eda3fc2": {
+          "id": "5e937af5-45de-40ac-93d2-b40f1eda3fc2",
+          "type": "default",
+          "selected": false,
+          "source": "af240e32-11ad-4920-9396-b2cc8a989589",
+          "sourcePort": "803865ce-7bb8-4fac-87d6-d155e7dc3c4e",
+          "target": "4773bf44-81c0-4d27-b769-158cb241013e",
+          "targetPort": "b7abcf93-69d2-441f-b1c7-832be44b25a9",
+          "points": [
+            {
+              "id": "39e2ab2b-8ff0-4774-ba1e-65e60649bbee",
+              "type": "point",
+              "x": 480,
+              "y": 131
+            },
+            {
+              "id": "be933f52-4ea6-4f43-a213-be1b69468fe6",
+              "type": "point",
+              "x": 557,
+              "y": 131
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "9ffe0f66-c160-45e1-80ad-cebc4d4a1dae": {
+          "id": "9ffe0f66-c160-45e1-80ad-cebc4d4a1dae",
+          "type": "default",
+          "selected": false,
+          "source": "4773bf44-81c0-4d27-b769-158cb241013e",
+          "sourcePort": "e2427e67-3802-4f07-831f-d425bc5cedc1",
+          "target": "d53d9307-407d-44a4-91fb-84c45b6546e3",
+          "targetPort": "de06e104-062d-4b58-a4a0-2bfe132c9ab9",
+          "points": [
+            {
+              "id": "cfc39160-3943-4efe-8e86-dec865f82db5",
+              "type": "point",
+              "x": 950,
+              "y": 131
+            },
+            {
+              "id": "1049e30d-dd67-4f84-9ab5-84123ce24d60",
+              "type": "point",
+              "x": 1027,
+              "y": 131
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "ef142c75-4c80-43a3-867b-1d30de1091ad": {
+          "id": "ef142c75-4c80-43a3-867b-1d30de1091ad",
+          "type": "default",
+          "selected": false,
+          "source": "d53d9307-407d-44a4-91fb-84c45b6546e3",
+          "sourcePort": "0878009a-2013-46f4-a916-7a3b554dbb9e",
+          "target": "be8a79a0-cf2f-4f05-935f-5f798fbaf3c9",
+          "targetPort": "f23e6f24-8544-4046-b6e6-e9f0349bc3a1",
+          "points": [
+            {
+              "id": "fe0a25f3-6d73-4522-9fe5-52acb28a077a",
+              "type": "point",
+              "x": 1420,
+              "y": 131
+            },
+            {
+              "id": "a48f4153-15fb-427d-9c70-f9650f1d9da7",
+              "type": "point",
+              "x": 1497,
+              "y": 131
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "49f68a51-c046-4319-bdab-230e2dd12032",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "53d8e811-da1c-4407-9a09-62c3a3c2e7ac": {
+          "id": "53d8e811-da1c-4407-9a09-62c3a3c2e7ac",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "9ad21004-602d-492c-9b06-9a09f9718ba0",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1796070105429",
+              "alignment": "right",
+              "parentNode": "53d8e811-da1c-4407-9a09-62c3a3c2e7ac",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9ad21004-602d-492c-9b06-9a09f9718ba0"
+          ]
+        },
+        "af240e32-11ad-4920-9396-b2cc8a989589": {
+          "id": "af240e32-11ad-4920-9396-b2cc8a989589",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 100,
+          "ports": [
+            {
+              "id": "803865ce-7bb8-4fac-87d6-d155e7dc3c4e",
+              "type": "default",
+              "x": 480,
+              "y": 131,
+              "name": "out-1796070105425",
+              "alignment": "right",
+              "parentNode": "af240e32-11ad-4920-9396-b2cc8a989589",
+              "links": [
+                "5e937af5-45de-40ac-93d2-b40f1eda3fc2"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "803865ce-7bb8-4fac-87d6-d155e7dc3c4e"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1150, 64, -491, 0, 0",
+            "-1144, 64, -491, 0, 0"
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "notes": "Fishing Contest pipes (garlic sabotages the spot)"
+        },
+        "4773bf44-81c0-4d27-b769-158cb241013e": {
+          "id": "4773bf44-81c0-4d27-b769-158cb241013e",
+          "type": "condition",
+          "selected": false,
+          "x": 570,
+          "y": 100,
+          "ports": [
+            {
+              "id": "b7abcf93-69d2-441f-b1c7-832be44b25a9",
+              "type": "default",
+              "x": 557,
+              "y": 131,
+              "name": "in-1796070105426 ",
+              "alignment": "left",
+              "parentNode": "4773bf44-81c0-4d27-b769-158cb241013e",
+              "links": [
+                "5e937af5-45de-40ac-93d2-b40f1eda3fc2"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "e2427e67-3802-4f07-831f-d425bc5cedc1",
+              "type": "default",
+              "x": 950,
+              "y": 131,
+              "name": "out-1796070105426",
+              "alignment": "right",
+              "parentNode": "4773bf44-81c0-4d27-b769-158cb241013e",
+              "links": [
+                "9ffe0f66-c160-45e1-80ad-cebc4d4a1dae"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "bc8df754-2b9a-4909-b549-c00f2d1cb1b4",
+              "type": "default",
+              "x": 950,
+              "y": 148,
+              "name": "out-17960701054261",
+              "alignment": "right",
+              "parentNode": "4773bf44-81c0-4d27-b769-158cb241013e",
+              "links": [],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "b7abcf93-69d2-441f-b1c7-832be44b25a9"
+          ],
+          "portsOutOrder": [
+            "e2427e67-3802-4f07-831f-d425bc5cedc1",
+            "bc8df754-2b9a-4909-b549-c00f2d1cb1b4"
+          ],
+          "conditions": {
+            "conditions": [
+              "questStage"
+            ],
+            "args": [
+              [
+                "FISHING_CONTEST",
+                "==",
+                "SABOTAGE"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "d53d9307-407d-44a4-91fb-84c45b6546e3": {
+          "id": "d53d9307-407d-44a4-91fb-84c45b6546e3",
+          "type": "condition",
+          "selected": false,
+          "x": 1040,
+          "y": 100,
+          "ports": [
+            {
+              "id": "de06e104-062d-4b58-a4a0-2bfe132c9ab9",
+              "type": "default",
+              "x": 1027,
+              "y": 131,
+              "name": "in-1796070105427 ",
+              "alignment": "left",
+              "parentNode": "d53d9307-407d-44a4-91fb-84c45b6546e3",
+              "links": [
+                "9ffe0f66-c160-45e1-80ad-cebc4d4a1dae"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "0878009a-2013-46f4-a916-7a3b554dbb9e",
+              "type": "default",
+              "x": 1420,
+              "y": 131,
+              "name": "out-1796070105427",
+              "alignment": "right",
+              "parentNode": "d53d9307-407d-44a4-91fb-84c45b6546e3",
+              "links": [
+                "ef142c75-4c80-43a3-867b-1d30de1091ad"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "21f17e8c-0240-4743-b4d1-61e2a600f0bc",
+              "type": "default",
+              "x": 1420,
+              "y": 148,
+              "name": "out-17960701054271",
+              "alignment": "right",
+              "parentNode": "d53d9307-407d-44a4-91fb-84c45b6546e3",
+              "links": [],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "de06e104-062d-4b58-a4a0-2bfe132c9ab9"
+          ],
+          "portsOutOrder": [
+            "0878009a-2013-46f4-a916-7a3b554dbb9e",
+            "21f17e8c-0240-4743-b4d1-61e2a600f0bc"
+          ],
+          "conditions": {
+            "conditions": [
+              "hasItem"
+            ],
+            "args": [
+              [
+                "GARLIC",
+                "1",
+                "false"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "be8a79a0-cf2f-4f05-935f-5f798fbaf3c9": {
+          "id": "be8a79a0-cf2f-4f05-935f-5f798fbaf3c9",
+          "type": "action",
+          "selected": false,
+          "x": 1510,
+          "y": 100,
+          "ports": [
+            {
+              "id": "f23e6f24-8544-4046-b6e6-e9f0349bc3a1",
+              "type": "default",
+              "x": 1497,
+              "y": 131,
+              "name": "in-1796070105428 ",
+              "alignment": "left",
+              "parentNode": "be8a79a0-cf2f-4f05-935f-5f798fbaf3c9",
+              "links": [
+                "ef142c75-4c80-43a3-867b-1d30de1091ad"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "a265e379-f460-4c05-935f-923e24460888",
+              "type": "default",
+              "x": 1890,
+              "y": 131,
+              "name": "out-1796070105428",
+              "alignment": "right",
+              "parentNode": "be8a79a0-cf2f-4f05-935f-5f798fbaf3c9",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "f23e6f24-8544-4046-b6e6-e9f0349bc3a1"
+          ],
+          "portsOutOrder": [
+            "a265e379-f460-4c05-935f-923e24460888"
+          ],
+          "actions": {
+            "actions": [
+              "takeItem",
+              "setQuest",
+              "message"
+            ],
+            "args": [
+              [
+                "GARLIC",
+                "1",
+                "false"
+              ],
+              [
+                "FISHING_CONTEST",
+                "ENTER_COMPETITION"
+              ],
+              [
+                "&aYou sabotage the fishing spot."
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
