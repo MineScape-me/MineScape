@@ -439,6 +439,62 @@
             "58a1fc18-11f6-401a-8a9b-449cf28d279c"
           ]
         },
+        "eaa97e93-e3b0-4e85-b7af-7852f2a83598": {
+          "id": "eaa97e93-e3b0-4e85-b7af-7852f2a83598",
+          "type": "npc",
+          "selected": false,
+          "x": -358.1716933228457,
+          "y": 314,
+          "ports": [
+            {
+              "id": "1e5bc9ff-ea90-4909-aab7-5676ef4e3817",
+              "type": "default",
+              "x": -73.29669332284573,
+              "y": 342,
+              "name": "out-1796509322486-62910",
+              "alignment": "right",
+              "parentNode": "eaa97e93-e3b0-4e85-b7af-7852f2a83598",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Megan",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "1e5bc9ff-ea90-4909-aab7-5676ef4e3817"
+          ],
+          "locations": [
+            "64.50, 76.00, -273.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "MEGAN"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "c43182e8-b4d3-4e68-81ca-4161365eef86": {
           "id": "c43182e8-b4d3-4e68-81ca-4161365eef86",
           "type": "dialogue",

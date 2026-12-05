@@ -215,6 +215,56 @@
             "fee999a4-080d-4f5e-957d-1c09ee38f1f9"
           ]
         },
+        "ca6ee28f-4371-4b49-b417-d4085d974a8a": {
+          "id": "ca6ee28f-4371-4b49-b417-d4085d974a8a",
+          "type": "npc",
+          "selected": false,
+          "x": -239,
+          "y": 300,
+          "ports": [
+            {
+              "id": "917e173d-dbe2-4b65-b44a-c7db9a355a5a",
+              "type": "default",
+              "x": 45.875,
+              "y": 328,
+              "name": "out-1796509452952-82581",
+              "alignment": "right",
+              "parentNode": "ca6ee28f-4371-4b49-b417-d4085d974a8a",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Mysterious Old Man",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "917e173d-dbe2-4b65-b44a-c7db9a355a5a"
+          ],
+          "locations": [
+            "89.50, 75.00, -214.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "c5d560cf-34fc-45fe-8aab-497c3dade8a6": {
           "id": "c5d560cf-34fc-45fe-8aab-497c3dade8a6",
           "type": "dialogue",

@@ -355,6 +355,62 @@
             "06829f04-99cc-4ecb-9d1f-f4faa45b810b"
           ]
         },
+        "7774d911-4830-4506-91ce-561ba55634ba": {
+          "id": "7774d911-4830-4506-91ce-561ba55634ba",
+          "type": "npc",
+          "selected": false,
+          "x": -574.4544593424743,
+          "y": 244,
+          "ports": [
+            {
+              "id": "be040c64-5573-42eb-bf43-26df3fe991eb",
+              "type": "default",
+              "x": -289.57945934247425,
+              "y": 272,
+              "name": "out-1796509576251-7098",
+              "alignment": "right",
+              "parentNode": "7774d911-4830-4506-91ce-561ba55634ba",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Hairdresser",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "be040c64-5573-42eb-bf43-26df3fe991eb"
+          ],
+          "locations": [
+            "-222.50, 67.00, -288.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "HAIRDRESSER"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "ab107fd8-fc75-4867-a476-9e6b4db3e2e1": {
           "id": "ab107fd8-fc75-4867-a476-9e6b4db3e2e1",
           "type": "dialogue",

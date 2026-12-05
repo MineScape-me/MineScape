@@ -607,6 +607,62 @@
             "56a34979-41db-4d82-889f-1290956b995b"
           ]
         },
+        "b59e3520-cb7c-44cc-b801-ff4dc4b02652": {
+          "id": "b59e3520-cb7c-44cc-b801-ff4dc4b02652",
+          "type": "npc",
+          "selected": false,
+          "x": -150,
+          "y": 258,
+          "ports": [
+            {
+              "id": "9dd0f2d2-d4ea-43d7-bff2-995b86edc765",
+              "type": "default",
+              "x": 134.875,
+              "y": 286,
+              "name": "out-1796509482176-24132",
+              "alignment": "right",
+              "parentNode": "b59e3520-cb7c-44cc-b801-ff4dc4b02652",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Norman",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9dd0f2d2-d4ea-43d7-bff2-995b86edc765"
+          ],
+          "locations": [
+            "55.50, 75.00, -187.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "NORMAN"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "85ddb10e-014a-478f-b485-bbbc88f87a0f": {
           "id": "85ddb10e-014a-478f-b485-bbbc88f87a0f",
           "type": "dialogue",

@@ -104,6 +104,62 @@
             "23e2cd24-143c-4dad-9846-734a94d6c406"
           ]
         },
+        "f914b224-de9e-4dff-b88d-e5c883c65ee4": {
+          "id": "f914b224-de9e-4dff-b88d-e5c883c65ee4",
+          "type": "npc",
+          "selected": false,
+          "x": -430,
+          "y": 50,
+          "ports": [
+            {
+              "id": "f6e0ea7c-5d34-45d8-825e-86b72d57aab2",
+              "type": "default",
+              "x": -145.125,
+              "y": 78,
+              "name": "out-1796509851779-26065",
+              "alignment": "right",
+              "parentNode": "f914b224-de9e-4dff-b88d-e5c883c65ee4",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Oracle",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "f6e0ea7c-5d34-45d8-825e-86b72d57aab2"
+          ],
+          "locations": [
+            "-12.50, 95.00, -658.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "ORACLE"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "9224f656-8715-4460-9d34-7e0e529c9046": {
           "id": "9224f656-8715-4460-9d34-7e0e529c9046",
           "type": "condition",

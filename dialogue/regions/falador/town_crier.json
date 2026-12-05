@@ -243,6 +243,62 @@
             "e0530639-949b-44b1-8514-9d0778a4a417"
           ]
         },
+        "b64e5532-4b27-406b-aa65-ff6a3bba3a46": {
+          "id": "b64e5532-4b27-406b-aa65-ff6a3bba3a46",
+          "type": "npc",
+          "selected": false,
+          "x": -232,
+          "y": 294,
+          "ports": [
+            {
+              "id": "7ebda7c9-cd30-46e5-866a-86269c14ab08",
+              "type": "default",
+              "x": 52.875,
+              "y": 322,
+              "name": "out-1796509700509-68856",
+              "alignment": "right",
+              "parentNode": "b64e5532-4b27-406b-aa65-ff6a3bba3a46",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Town Crier",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "7ebda7c9-cd30-46e5-866a-86269c14ab08"
+          ],
+          "locations": [
+            "-187.50, 68.00, -297.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "TOWN_CRIER_FALADOR"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "8aaf955b-3ad0-4159-a5e3-9318f80ef59a": {
           "id": "8aaf955b-3ad0-4159-a5e3-9318f80ef59a",
           "type": "dialogue",

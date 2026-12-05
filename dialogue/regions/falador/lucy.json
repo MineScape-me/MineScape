@@ -215,6 +215,62 @@
             "dd3a3eb6-0b58-4685-b0cb-3fc21a76d602"
           ]
         },
+        "0382a676-38ad-4a4b-acf6-3d920ce6ba8e": {
+          "id": "0382a676-38ad-4a4b-acf6-3d920ce6ba8e",
+          "type": "npc",
+          "selected": false,
+          "x": -153,
+          "y": 277,
+          "ports": [
+            {
+              "id": "a8c96014-e109-4927-90e0-1916eb35e0a9",
+              "type": "default",
+              "x": 131.875,
+              "y": 305,
+              "name": "out-1796509430214-54532",
+              "alignment": "right",
+              "parentNode": "0382a676-38ad-4a4b-acf6-3d920ce6ba8e",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Lucy",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "a8c96014-e109-4927-90e0-1916eb35e0a9"
+          ],
+          "locations": [
+            "92.50, 76.00, -299.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "LUCY"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "fb1b3dc0-1b88-4459-b8da-3d152f6bbb16": {
           "id": "fb1b3dc0-1b88-4459-b8da-3d152f6bbb16",
           "type": "dialogue",

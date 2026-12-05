@@ -187,6 +187,62 @@
             "e3e9e585-7eb3-4912-af48-070713c36e1b"
           ]
         },
+        "c78acddd-1fd4-428c-93f4-376dbdb474ab": {
+          "id": "c78acddd-1fd4-428c-93f4-376dbdb474ab",
+          "type": "npc",
+          "selected": false,
+          "x": -139,
+          "y": 331,
+          "ports": [
+            {
+              "id": "acdddc48-b260-4198-80b5-90eda9cf3a21",
+              "type": "default",
+              "x": 145.875,
+              "y": 359,
+              "name": "out-1796509235418-48964",
+              "alignment": "right",
+              "parentNode": "c78acddd-1fd4-428c-93f4-376dbdb474ab",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Cecilia",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "acdddc48-b260-4198-80b5-90eda9cf3a21"
+          ],
+          "locations": [
+            "-82.50, 69.50, -300.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "CECILIA"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "2c1b1493-4142-451e-ae08-fcaf87917b17": {
           "id": "2c1b1493-4142-451e-ae08-fcaf87917b17",
           "type": "dialogue",

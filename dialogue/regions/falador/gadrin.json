@@ -929,6 +929,56 @@
             "686c5d51-f741-46e1-a2bb-0700e7aafd4c"
           ]
         },
+        "d97ef414-5bd7-46fd-9fe8-b65d4df16f85": {
+          "id": "d97ef414-5bd7-46fd-9fe8-b65d4df16f85",
+          "type": "npc",
+          "selected": false,
+          "x": -149,
+          "y": 245,
+          "ports": [
+            {
+              "id": "d91a6bed-b2dd-40dd-80ca-ee4793ba4c7e",
+              "type": "default",
+              "x": 135.875,
+              "y": 273,
+              "name": "out-1796509507599-54446",
+              "alignment": "right",
+              "parentNode": "d97ef414-5bd7-46fd-9fe8-b65d4df16f85",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Gadrin",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d91a6bed-b2dd-40dd-80ca-ee4793ba4c7e"
+          ],
+          "locations": [
+            "10.50, 67.00, -161.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
         "f522224e-65bb-4277-964b-c3d23583082d": {
           "id": "f522224e-65bb-4277-964b-c3d23583082d",
           "type": "dialogue",

@@ -663,6 +663,64 @@
             "4e80424b-7809-4d1e-897f-333de894654c"
           ]
         },
+        "608b49e8-dfc1-4dd5-9710-93954e52a7fb": {
+          "id": "608b49e8-dfc1-4dd5-9710-93954e52a7fb",
+          "type": "npc",
+          "selected": false,
+          "x": -515,
+          "y": 248,
+          "ports": [
+            {
+              "id": "075db0a0-8e6c-4133-87ec-0033d1c96250",
+              "type": "default",
+              "x": -230.125,
+              "y": 276,
+              "name": "out-1796509271581-58157",
+              "alignment": "right",
+              "parentNode": "608b49e8-dfc1-4dd5-9710-93954e52a7fb",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Party Pete",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "075db0a0-8e6c-4133-87ec-0033d1c96250"
+          ],
+          "locations": [
+            "91.50, 68.00, -276.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "PARTY_PETE"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "HEAD": "RED_PARTYHAT"
+          }
+        },
         "0adfda00-716f-484f-a646-de1b15196dc5": {
           "id": "0adfda00-716f-484f-a646-de1b15196dc5",
           "type": "dialogue",
