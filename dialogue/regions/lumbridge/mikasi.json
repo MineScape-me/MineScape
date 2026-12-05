@@ -1000,6 +1000,56 @@
             "34231a8f-1808-4db7-961f-f0d9b570ee97"
           ]
         },
+        "d56af473-15d5-414e-9f6e-6fb17fea98a2": {
+          "id": "d56af473-15d5-414e-9f6e-6fb17fea98a2",
+          "type": "npc",
+          "selected": false,
+          "x": -863.776314803654,
+          "y": -19.276315632033203,
+          "ports": [
+            {
+              "id": "8727fc17-0fdf-4175-ab94-01843448bec3",
+              "type": "default",
+              "x": -578.901314803654,
+              "y": 8.723684367966797,
+              "name": "out-1796507985281-41280",
+              "alignment": "right",
+              "parentNode": "d56af473-15d5-414e-9f6e-6fb17fea98a2",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Mikasi",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "8727fc17-0fdf-4175-ab94-01843448bec3"
+          ],
+          "locations": [
+            "652.50, 68.00, 211.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "a0388a42-24db-46b8-8e6a-91db1c59ceaf": {
           "id": "a0388a42-24db-46b8-8e6a-91db1c59ceaf",
           "type": "dialogue",

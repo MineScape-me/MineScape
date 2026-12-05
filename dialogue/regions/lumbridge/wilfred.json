@@ -2484,6 +2484,62 @@
             "54175bca-3fa1-4635-8981-24a6da4b20d8"
           ]
         },
+        "4b63bed5-070b-41ea-8f87-959890fc99f9": {
+          "id": "4b63bed5-070b-41ea-8f87-959890fc99f9",
+          "type": "npc",
+          "selected": false,
+          "x": -430,
+          "y": 50,
+          "ports": [
+            {
+              "id": "834fa8b7-3e03-493c-98cf-35568905b382",
+              "type": "default",
+              "x": -145.125,
+              "y": 78,
+              "name": "out-1796508054473-1585",
+              "alignment": "right",
+              "parentNode": "4b63bed5-070b-41ea-8f87-959890fc99f9",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Wilfred",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "834fa8b7-3e03-493c-98cf-35568905b382"
+          ],
+          "locations": [
+            "629.50, 65.00, 116.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "WOODSMAN_TUTOR"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "e9bccdb3-d823-4f5f-98a8-78e5ff4083da": {
           "id": "e9bccdb3-d823-4f5f-98a8-78e5ff4083da",
           "type": "dialogue",

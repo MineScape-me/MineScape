@@ -944,6 +944,56 @@
             "6a09b336-92c6-4f52-9d5d-25570216f26a"
           ]
         },
+        "fe8d5136-6819-427e-ba43-7196e05b8c79": {
+          "id": "fe8d5136-6819-427e-ba43-7196e05b8c79",
+          "type": "npc",
+          "selected": false,
+          "x": -776.3532619585471,
+          "y": 50,
+          "ports": [
+            {
+              "id": "216d461a-b0f0-4b60-8bad-ba7d4643b31c",
+              "type": "default",
+              "x": -491.47826195854714,
+              "y": 78,
+              "name": "out-1796507866092-23939",
+              "alignment": "right",
+              "parentNode": "fe8d5136-6819-427e-ba43-7196e05b8c79",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Cadmus",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "216d461a-b0f0-4b60-8bad-ba7d4643b31c"
+          ],
+          "locations": [
+            "579.50, 77.0625, 210.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "e0caea3f-4dec-4964-bb4b-6a626a67970e": {
           "id": "e0caea3f-4dec-4964-bb4b-6a626a67970e",
           "type": "dialogue",

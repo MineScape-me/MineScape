@@ -782,6 +782,62 @@
             "71707f39-47bd-4867-bc30-c9cc06c9aa11"
           ]
         },
+        "b7d651d7-92d4-4165-81ae-1794dba797e6": {
+          "id": "b7d651d7-92d4-4165-81ae-1794dba797e6",
+          "type": "npc",
+          "selected": false,
+          "x": -745.7183288409706,
+          "y": 61,
+          "ports": [
+            {
+              "id": "e5a5b27e-c53e-4e5f-8c56-172c2f164143",
+              "type": "default",
+              "x": -460.84332884097057,
+              "y": 89,
+              "name": "out-1796508293907-53626",
+              "alignment": "right",
+              "parentNode": "b7d651d7-92d4-4165-81ae-1794dba797e6",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Master smithing tutor",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "e5a5b27e-c53e-4e5f-8c56-172c2f164143"
+          ],
+          "locations": [
+            "512.50, 67.00, -425.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "MASTER_SMITHING_TUTOR"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "9c1e81a9-1f9d-4052-a764-da6957e7761e": {
           "id": "9c1e81a9-1f9d-4052-a764-da6957e7761e",
           "type": "dialogue",

@@ -104,6 +104,67 @@
             "563d546f-3bf2-4b94-9f11-b21e18fa9640"
           ]
         },
+        "404cf9c3-f751-4d7b-9e7e-f9a336cb9a7e": {
+          "id": "404cf9c3-f751-4d7b-9e7e-f9a336cb9a7e",
+          "type": "npc",
+          "selected": false,
+          "x": -430,
+          "y": 50,
+          "ports": [
+            {
+              "id": "e1bd4cc3-ebef-434c-a825-aac3845cf0b4",
+              "type": "default",
+              "x": -145.125,
+              "y": 78,
+              "name": "out-1796508356212-93863",
+              "alignment": "right",
+              "parentNode": "404cf9c3-f751-4d7b-9e7e-f9a336cb9a7e",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Guildmaster",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "e1bd4cc3-ebef-434c-a825-aac3845cf0b4"
+          ],
+          "locations": [
+            "522.50, 68.00, -235.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "GUILDMASTER"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "LEGS": "STEEL_PLATELEGS",
+            "CHEST": "STEEL_PLATEBODY",
+            "FEET": "CLIMBING_BOOTS",
+            "HAND": "STEEL_SWORD"
+          }
+        },
         "65bdbbed-df31-4262-88a7-ba0d3f240074": {
           "id": "65bdbbed-df31-4262-88a7-ba0d3f240074",
           "type": "condition",

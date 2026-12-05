@@ -971,6 +971,62 @@
             "f183dcb5-3bdf-43e1-8da6-848b79b4f3b3"
           ]
         },
+        "c1ecafd2-23c8-43b0-835f-18b46a5c777d": {
+          "id": "c1ecafd2-23c8-43b0-835f-18b46a5c777d",
+          "type": "npc",
+          "selected": false,
+          "x": -867.0,
+          "y": 110,
+          "ports": [
+            {
+              "id": "af252c62-bece-43c2-a983-286fa2ccec55",
+              "type": "default",
+              "x": -582.125,
+              "y": 138,
+              "name": "out-1796508208785-16602",
+              "alignment": "right",
+              "parentNode": "c1ecafd2-23c8-43b0-835f-18b46a5c777d",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Elsie",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "af252c62-bece-43c2-a983-286fa2ccec55"
+          ],
+          "locations": [
+            "716.50, 75.10, -614.25, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "lookclose",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "ELSIE@CHAIR"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
         "d48fff86-401e-4d1e-8e10-28f0f21fc3bf": {
           "id": "d48fff86-401e-4d1e-8e10-28f0f21fc3bf",
           "type": "condition",
