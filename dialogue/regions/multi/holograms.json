@@ -1,0 +1,925 @@
+{
+  "id": "4f4da435-dc59-4b1a-a37a-5d297370b793",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 60,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "f3baad6a-a20b-4c63-ab28-ddd5a0b1a987",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {}
+    },
+    {
+      "id": "220bdf56-7866-445a-8be9-a421bf468dee",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "79ea4562-0c0d-4378-8fcd-310739c921a2": {
+          "id": "79ea4562-0c0d-4378-8fcd-310739c921a2",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "d7ee0ca3-2dfc-49c5-8c7f-88374a92bdf8",
+              "type": "default",
+              "x": 98.5,
+              "y": 55.5,
+              "name": "out-1",
+              "alignment": "right",
+              "parentNode": "79ea4562-0c0d-4378-8fcd-310739c921a2",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d7ee0ca3-2dfc-49c5-8c7f-88374a92bdf8"
+          ]
+        },
+        "c323e268-dee0-4fc9-b1fb-51afe8cf16b6": {
+          "id": "c323e268-dee0-4fc9-b1fb-51afe8cf16b6",
+          "type": "npc",
+          "selected": false,
+          "x": 200,
+          "y": 50,
+          "ports": [
+            {
+              "id": "a09ba830-2025-47e7-8285-03276917e3a7",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-cosmetic",
+              "alignment": "right",
+              "parentNode": "c323e268-dee0-4fc9-b1fb-51afe8cf16b6",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eYou can unlock many different cosmetics\n&ethrough opening Treasure Chests\n&ewhich you can win or buy from our store\n&eat &6store.minescape.me",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "a09ba830-2025-47e7-8285-03276917e3a7"
+          ],
+          "locations": [
+            "587.29, 63.76, 105.06, 0.00, 0.00"
+          ],
+          "notes": "cosmetic",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "ff49e38b-e111-4a5a-81ee-2db88268095f": {
+          "id": "ff49e38b-e111-4a5a-81ee-2db88268095f",
+          "type": "npc",
+          "selected": false,
+          "x": 720,
+          "y": 50,
+          "ports": [
+            {
+              "id": "d5cf94db-8c52-4f53-b742-3e28c91b61bf",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-cosmetic2",
+              "alignment": "right",
+              "parentNode": "ff49e38b-e111-4a5a-81ee-2db88268095f",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eCosmetics range from exclusive hats to fantastic\n&epets which will join you on your adventure!\n&eYour unlocked cosmetics can be selected\n&evia the player icon in the quick access menu!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d5cf94db-8c52-4f53-b742-3e28c91b61bf"
+          ],
+          "locations": [
+            "585.01, 63.76, 110.10, 0.00, 0.00"
+          ],
+          "notes": "cosmetic2",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "d998f6ba-5ba9-4d65-91cf-fe9b1ce252a8": {
+          "id": "d998f6ba-5ba9-4d65-91cf-fe9b1ce252a8",
+          "type": "npc",
+          "selected": false,
+          "x": 1240,
+          "y": 50,
+          "ports": [
+            {
+              "id": "03d422d1-d707-4cca-8eb1-4cb847dce5fa",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-ge",
+              "alignment": "right",
+              "parentNode": "d998f6ba-5ba9-4d65-91cf-fe9b1ce252a8",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&6The Grand Exchange\n&aThe leading marketplace of Gielinor!\n&aBuy and sell goods here!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "03d422d1-d707-4cca-8eb1-4cb847dce5fa"
+          ],
+          "locations": [
+            "438.50, 63.02, -552.49, 0.00, 0.00"
+          ],
+          "notes": "ge",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "1a715e9b-9ea3-4efd-8fe0-c92e8cd0caed": {
+          "id": "1a715e9b-9ea3-4efd-8fe0-c92e8cd0caed",
+          "type": "npc",
+          "selected": false,
+          "x": 200,
+          "y": 380,
+          "ports": [
+            {
+              "id": "e72136fe-9955-4201-865f-5beed516e775",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-ge1",
+              "alignment": "right",
+              "parentNode": "1a715e9b-9ea3-4efd-8fe0-c92e8cd0caed",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&6The Grand Exchange\n&aThe leading marketplace of Gielinor!\n&aBuy and sell goods here!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "e72136fe-9955-4201-865f-5beed516e775"
+          ],
+          "locations": [
+            "448.48, 63.02, -552.48, 0.00, 0.00"
+          ],
+          "notes": "ge1",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "137a8a5d-6417-4314-a757-3a7700b23d2b": {
+          "id": "137a8a5d-6417-4314-a757-3a7700b23d2b",
+          "type": "npc",
+          "selected": false,
+          "x": 720,
+          "y": 380,
+          "ports": [
+            {
+              "id": "e2f9ce67-34ac-457e-9a5c-de5e77985c6f",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-skin",
+              "alignment": "right",
+              "parentNode": "137a8a5d-6417-4314-a757-3a7700b23d2b",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&6Select your appearance!\n&eHere you must choose how you'll appear\n&ewithin Gielinor. But choose wisely as you\n&ewont be able to gain more skins easily! However additional skins\n&ecan be unlocked once you've completed the tutorial!\n&6MINESCAPE.ME",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "e2f9ce67-34ac-457e-9a5c-de5e77985c6f"
+          ],
+          "locations": [
+            "165.00, 64.02, 1228.91, 0.00, 0.00"
+          ],
+          "notes": "skin",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "b37457ac-fb85-4ec7-84c9-47e11ac1d617": {
+          "id": "b37457ac-fb85-4ec7-84c9-47e11ac1d617",
+          "type": "npc",
+          "selected": false,
+          "x": 1240,
+          "y": 380,
+          "ports": [
+            {
+              "id": "b0ef7624-ff37-45a2-b154-80ac6c4dea26",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-tut1",
+              "alignment": "right",
+              "parentNode": "b37457ac-fb85-4ec7-84c9-47e11ac1d617",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eWelcome to MineScape!\n&eSpeak to the MineScape Guide! Click continue in chat to continue!\n&eOnce finished, head down the path outside to the next instructor!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "b0ef7624-ff37-45a2-b154-80ac6c4dea26"
+          ],
+          "locations": [
+            "227.50, 73.52, 655.50, 0.00, 0.00"
+          ],
+          "notes": "tut1",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "a6fc1f93-b0cd-4aca-a2b4-0dd9faf465a3": {
+          "id": "a6fc1f93-b0cd-4aca-a2b4-0dd9faf465a3",
+          "type": "npc",
+          "selected": false,
+          "x": 200,
+          "y": 710,
+          "ports": [
+            {
+              "id": "6a06f67a-2f4a-48f9-af7f-d79262e36a29",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-tut2",
+              "alignment": "right",
+              "parentNode": "a6fc1f93-b0cd-4aca-a2b4-0dd9faf465a3",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eRight-click on a tree once to begin chopping it!\n&eSelect the Tinderbox and Logs in your inventory to light a fire!\n&eRight-click on the active fishing spots with your net to catch fish!\n&eCook Shrimp on a fire by right-clicking the fire to display the cooking menu!\n&eOnce finished move along the path to the next house!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "6a06f67a-2f4a-48f9-af7f-d79262e36a29"
+          ],
+          "locations": [
+            "267.50, 67.52, 599.51, 0.00, 0.00"
+          ],
+          "notes": "tut2",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "d604cf02-c6cf-4026-a165-674611e0bdf2": {
+          "id": "d604cf02-c6cf-4026-a165-674611e0bdf2",
+          "type": "npc",
+          "selected": false,
+          "x": 720,
+          "y": 710,
+          "ports": [
+            {
+              "id": "d18a0574-a18d-423b-82d3-859ed3988cd5",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-tut3",
+              "alignment": "right",
+              "parentNode": "d604cf02-c6cf-4026-a165-674611e0bdf2",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eMake sure you've finished everything here before moving on!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d18a0574-a18d-423b-82d3-859ed3988cd5"
+          ],
+          "locations": [
+            "288.54, 67.52, 644.55, 0.00, 0.00"
+          ],
+          "notes": "tut3",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "87430121-2e0c-4784-b34c-a6490176cf88": {
+          "id": "87430121-2e0c-4784-b34c-a6490176cf88",
+          "type": "npc",
+          "selected": false,
+          "x": 1240,
+          "y": 710,
+          "ports": [
+            {
+              "id": "e2eedd6e-0cfc-4ac6-a996-5c245b83acbb",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-tut4",
+              "alignment": "right",
+              "parentNode": "87430121-2e0c-4784-b34c-a6490176cf88",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eSelect the Bucket of Water and Pot of Flour together in your inventory\n&eto make Bread Dough. Then right-click the range to turn it into bread!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "e2eedd6e-0cfc-4ac6-a996-5c245b83acbb"
+          ],
+          "locations": [
+            "302.61, 67.69, 700.70, 0.00, 0.00"
+          ],
+          "notes": "tut4",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "a7935d12-ec52-48a3-a20b-3fcaf3eeb8f7": {
+          "id": "a7935d12-ec52-48a3-a20b-3fcaf3eeb8f7",
+          "type": "npc",
+          "selected": false,
+          "x": 200,
+          "y": 1040,
+          "ports": [
+            {
+              "id": "f9cee5d7-901a-49f8-af5a-152d79eed1a7",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-tut5",
+              "alignment": "right",
+              "parentNode": "a7935d12-ec52-48a3-a20b-3fcaf3eeb8f7",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eTo begin mining, right-click the ores once with your pick!\n&eTo get Bronze Bars, smelt some Copper and Tin at the furnace.\n&eThen right-click the anvil to smith some items!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "f9cee5d7-901a-49f8-af5a-152d79eed1a7"
+          ],
+          "locations": [
+            "241.51, 46.52, 662.52, 0.00, 0.00"
+          ],
+          "notes": "tut5",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "dbe4c850-733c-408d-9817-efa7e80fd6e4": {
+          "id": "dbe4c850-733c-408d-9817-efa7e80fd6e4",
+          "type": "npc",
+          "selected": false,
+          "x": 720,
+          "y": 1040,
+          "ports": [
+            {
+              "id": "6904a030-ed88-46b4-aa77-0fa006f9a9ef",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-tut6",
+              "alignment": "right",
+              "parentNode": "dbe4c850-733c-408d-9817-efa7e80fd6e4",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eCombat is turn-based and automatic.\n&eMeaning to attack you must click a creature once and the game does the rest for you.\n&eYou can monitor your health down the bottom and the mobs health above its head.\n&eWhen using a bow, particles will appear above the head of the mob\n&eshowing you which mob you're about to attack.\n&eRemember to put your arrows in your arrows slot in the inventory!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "6904a030-ed88-46b4-aa77-0fa006f9a9ef"
+          ],
+          "locations": [
+            "210.53, 43.52, 601.51, 0.00, 0.00"
+          ],
+          "notes": "tut6",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "7962efd2-2ba3-4278-9aa8-6577d78b7f90": {
+          "id": "7962efd2-2ba3-4278-9aa8-6577d78b7f90",
+          "type": "npc",
+          "selected": false,
+          "x": 1240,
+          "y": 1040,
+          "ports": [
+            {
+              "id": "a5f8c08f-b579-45c5-a1ae-a1deb3055e09",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-tut7",
+              "alignment": "right",
+              "parentNode": "7962efd2-2ba3-4278-9aa8-6577d78b7f90",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eThe bank works exactly as in RuneScape!\n&eYou can store your items in tabs and the first\n&eitem in each tab represents the icon for it.\n&eThis allows for ultimate organization!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "a5f8c08f-b579-45c5-a1ae-a1deb3055e09"
+          ],
+          "locations": [
+            "193.52, 70.52, 566.30, 0.00, 0.00"
+          ],
+          "notes": "tut7",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "47b139ac-a20c-4401-a4d4-c38ccd505c55": {
+          "id": "47b139ac-a20c-4401-a4d4-c38ccd505c55",
+          "type": "npc",
+          "selected": false,
+          "x": 200,
+          "y": 1370,
+          "ports": [
+            {
+              "id": "57d6581d-51d6-43fa-a25d-18cea4b632d0",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-tut8",
+              "alignment": "right",
+              "parentNode": "47b139ac-a20c-4401-a4d4-c38ccd505c55",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eYou can bury your bones to level up your prayer.\n&eTo bury bones hold them in your hand and right-click!\n&eYou must stand still though!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "57d6581d-51d6-43fa-a25d-18cea4b632d0"
+          ],
+          "locations": [
+            "234.50, 67.52, 564.52, 0.00, 0.00"
+          ],
+          "notes": "tut8",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "bd708d84-92cb-427d-870c-296b432e8cdd": {
+          "id": "bd708d84-92cb-427d-870c-296b432e8cdd",
+          "type": "npc",
+          "selected": false,
+          "x": 720,
+          "y": 1370,
+          "ports": [
+            {
+              "id": "93921c48-757f-4669-8462-ba3828d241e1",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-tut9",
+              "alignment": "right",
+              "parentNode": "bd708d84-92cb-427d-870c-296b432e8cdd",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eTime to kill a Chicken using magic!\n&eRight-click with your staff\n&eor click the spellbook in your inventory\n&eand select Wind Strike!\n&eOtherwise magic works exactly like ranged!",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "93921c48-757f-4669-8462-ba3828d241e1"
+          ],
+          "locations": [
+            "282.95, 71.52, 510.05, 0.00, 0.00"
+          ],
+          "notes": "tut9",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "8c6726f5-3054-4b73-b1cd-5b59f4ac58c0": {
+          "id": "8c6726f5-3054-4b73-b1cd-5b59f4ac58c0",
+          "type": "npc",
+          "selected": false,
+          "x": 1240,
+          "y": 1370,
+          "ports": [
+            {
+              "id": "4eb3485c-8eb7-451f-974b-a61870beb11d",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-welcome",
+              "alignment": "right",
+              "parentNode": "8c6726f5-3054-4b73-b1cd-5b59f4ac58c0",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&6Welcome to MineScape!\n&eYou're free to roam around and do as you please!\n&eFight monsters, make friends, do quests, train skills!\n&eThe world is yours to explore, your adventure awaits..\n&6MINESCAPE.me",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "4eb3485c-8eb7-451f-974b-a61870beb11d"
+          ],
+          "locations": [
+            "614.49, 63.52, 189.49, 0.00, 0.00"
+          ],
+          "notes": "welcome",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "21f1219c-ba20-479b-b855-64615f69e5f0": {
+          "id": "21f1219c-ba20-479b-b855-64615f69e5f0",
+          "type": "npc",
+          "selected": false,
+          "x": 200,
+          "y": 1700,
+          "ports": [
+            {
+              "id": "87d2cb5f-50a8-4886-af94-8c6456810e65",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-daily",
+              "alignment": "right",
+              "parentNode": "21f1219c-ba20-479b-b855-64615f69e5f0",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&6&lDaily Rewards\n&fRight-click the Jester to claim your\n&fdaily rewards!\n&eminescape.me",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "87d2cb5f-50a8-4886-af94-8c6456810e65"
+          ],
+          "locations": [
+            "652.29, 61.01, 195.23, 0.00, 0.00"
+          ],
+          "notes": "daily",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "c4719be3-80ba-418c-89b3-4647010efa38": {
+          "id": "c4719be3-80ba-418c-89b3-4647010efa38",
+          "type": "npc",
+          "selected": false,
+          "x": 720,
+          "y": 1700,
+          "ports": [
+            {
+              "id": "70fb58dc-e5af-44a6-94f0-a038ee01e898",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-daily1",
+              "alignment": "right",
+              "parentNode": "c4719be3-80ba-418c-89b3-4647010efa38",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&6&lDaily Rewards\n&fRight-click the Jester to claim your\n&fdaily rewards!\n&eminescape.me",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "70fb58dc-e5af-44a6-94f0-a038ee01e898"
+          ],
+          "locations": [
+            "453.63, 62.67, -592.44, 0.00, 0.00"
+          ],
+          "notes": "daily1",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "6b4e3880-46ee-467b-831e-e6d3bfe1aead": {
+          "id": "6b4e3880-46ee-467b-831e-e6d3bfe1aead",
+          "type": "npc",
+          "selected": false,
+          "x": 1240,
+          "y": 1700,
+          "ports": [
+            {
+              "id": "7b867b1e-632a-4668-8422-a9f248414fa1",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-tutorial_help_quest2",
+              "alignment": "right",
+              "parentNode": "6b4e3880-46ee-467b-831e-e6d3bfe1aead",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&3\\/",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "7b867b1e-632a-4668-8422-a9f248414fa1"
+          ],
+          "locations": [
+            "201.51, 66.72, 659.55, 0.00, 0.00"
+          ],
+          "notes": "tutorial_help_quest2",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        },
+        "d1d242fd-a95a-44ad-9f79-c6cef337ea9b": {
+          "id": "d1d242fd-a95a-44ad-9f79-c6cef337ea9b",
+          "type": "npc",
+          "selected": false,
+          "x": 200,
+          "y": 2030,
+          "ports": [
+            {
+              "id": "29359374-44a0-4e64-93a9-6c9630647c7a",
+              "type": "default",
+              "x": 0,
+              "y": 0,
+              "name": "out-tutorial_ladder_click",
+              "alignment": "right",
+              "parentNode": "d1d242fd-a95a-44ad-9f79-c6cef337ea9b",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eRight click ladders to travel faster",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "29359374-44a0-4e64-93a9-6c9630647c7a"
+          ],
+          "locations": [
+            "199.00, 66.72, 660.00, 0.00, 0.00"
+          ],
+          "notes": "tutorial_ladder_click",
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        }
+      }
+    }
+  ],
+  "trees": {}
+}
