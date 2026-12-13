@@ -1,0 +1,200 @@
+{
+  "id": "b2f154e9-acf1-4791-8616-a32981940711",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "f8e5ff25-e7fa-41b1-8286-4bcad3250829",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "600bc51a-f733-4506-83eb-0aab9ab1a593": {
+          "id": "600bc51a-f733-4506-83eb-0aab9ab1a593",
+          "type": "default",
+          "selected": false,
+          "source": "56bdb21d-83a7-4710-a261-accefb70de26",
+          "sourcePort": "408bdce7-9013-4e47-8e31-040873b74578",
+          "target": "f5a80934-a41d-4856-b8e4-d0bf6d904b7a",
+          "targetPort": "b1f5ad64-59eb-43c8-91b9-bc00dc12f5de",
+          "points": [
+            {
+              "id": "4955ce54-7e4e-4815-86ad-2b7546321b92",
+              "type": "point",
+              "x": 697,
+              "y": 88
+            },
+            {
+              "id": "b3c80d45-19e8-4ea9-83fd-f1e33782e1fd",
+              "type": "point",
+              "x": 744,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "63f1e5c0-e5b9-4006-99a9-a15aa01724f3": {
+          "id": "63f1e5c0-e5b9-4006-99a9-a15aa01724f3",
+          "type": "default",
+          "selected": false,
+          "source": "611359b8-ebf6-4040-b156-e3426dcbf995",
+          "sourcePort": "72583560-7bd1-4b14-b502-8d78b1b63df6",
+          "target": "56bdb21d-83a7-4710-a261-accefb70de26",
+          "targetPort": "50179815-0e42-487a-a9d9-6e7c1c69148d",
+          "points": [
+            {
+              "id": "f6d8694d-14e0-4f3b-a4e1-13ab01fdc3f1",
+              "type": "point",
+              "x": 257,
+              "y": 88
+            },
+            {
+              "id": "b12c39ae-7763-446a-be1f-ca38fe337c11",
+              "type": "point",
+              "x": 324,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "a6ba5638-1895-4841-ae56-27a125bbb26a",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "611359b8-ebf6-4040-b156-e3426dcbf995": {
+          "id": "611359b8-ebf6-4040-b156-e3426dcbf995",
+          "type": "start",
+          "selected": false,
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "72583560-7bd1-4b14-b502-8d78b1b63df6",
+              "type": "default",
+              "x": 250,
+              "y": 81,
+              "name": "out-1797000000004",
+              "alignment": "right",
+              "parentNode": "611359b8-ebf6-4040-b156-e3426dcbf995",
+              "links": [
+                "63f1e5c0-e5b9-4006-99a9-a15aa01724f3"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "72583560-7bd1-4b14-b502-8d78b1b63df6"
+          ]
+        },
+        "56bdb21d-83a7-4710-a261-accefb70de26": {
+          "id": "56bdb21d-83a7-4710-a261-accefb70de26",
+          "type": "dialogue",
+          "selected": false,
+          "x": 330,
+          "y": 50,
+          "ports": [
+            {
+              "id": "50179815-0e42-487a-a9d9-6e7c1c69148d",
+              "type": "default",
+              "x": 317,
+              "y": 81,
+              "name": "in-1797000000005 ",
+              "alignment": "left",
+              "parentNode": "56bdb21d-83a7-4710-a261-accefb70de26",
+              "links": [
+                "63f1e5c0-e5b9-4006-99a9-a15aa01724f3"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "408bdce7-9013-4e47-8e31-040873b74578",
+              "type": "default",
+              "x": 690,
+              "y": 81,
+              "name": "out-1797000000005",
+              "alignment": "right",
+              "parentNode": "56bdb21d-83a7-4710-a261-accefb70de26",
+              "links": [
+                "600bc51a-f733-4506-83eb-0aab9ab1a593"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Heron",
+          "color": "#dd341e",
+          "portsInOrder": [
+            "50179815-0e42-487a-a9d9-6e7c1c69148d"
+          ],
+          "portsOutOrder": [
+            "408bdce7-9013-4e47-8e31-040873b74578"
+          ],
+          "text": "Hop inside my mouth if you want to live!"
+        },
+        "f5a80934-a41d-4856-b8e4-d0bf6d904b7a": {
+          "id": "f5a80934-a41d-4856-b8e4-d0bf6d904b7a",
+          "type": "dialogue",
+          "selected": false,
+          "x": 750,
+          "y": 50,
+          "ports": [
+            {
+              "id": "b1f5ad64-59eb-43c8-91b9-bc00dc12f5de",
+              "type": "default",
+              "x": 737,
+              "y": 81,
+              "name": "in-1797000000006 ",
+              "alignment": "left",
+              "parentNode": "f5a80934-a41d-4856-b8e4-d0bf6d904b7a",
+              "links": [
+                "600bc51a-f733-4506-83eb-0aab9ab1a593"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "9e1e8721-d81c-4c3d-888a-86374958121b",
+              "type": "default",
+              "x": 1110,
+              "y": 81,
+              "name": "out-1797000000006",
+              "alignment": "right",
+              "parentNode": "f5a80934-a41d-4856-b8e4-d0bf6d904b7a",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341e",
+          "portsInOrder": [
+            "b1f5ad64-59eb-43c8-91b9-bc00dc12f5de"
+          ],
+          "portsOutOrder": [
+            "9e1e8721-d81c-4c3d-888a-86374958121b"
+          ],
+          "text": "I'm not falling for that... I'm not a fish! I've got\nmore foresight than that."
+        }
+      }
+    }
+  ]
+}
