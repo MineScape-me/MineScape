@@ -1,0 +1,200 @@
+{
+  "id": "8bcff655-eff7-44fc-98dc-e8640646a149",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "8304ae7e-c556-46ff-9033-510cc6987b81",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "9cf8e121-fc41-451b-9abd-708ca62ed16b": {
+          "id": "9cf8e121-fc41-451b-9abd-708ca62ed16b",
+          "type": "default",
+          "selected": false,
+          "source": "9ea1af4c-b607-441a-877b-eb7887d0e642",
+          "sourcePort": "1423b598-4f76-4561-824d-ed4c2676cfce",
+          "target": "24c04050-e71c-45e0-ba34-1a5ea83fd038",
+          "targetPort": "00e1a04c-5f25-4b68-b5d8-37c2e9603da5",
+          "points": [
+            {
+              "id": "3be23cce-cb9b-4116-8a31-0965be19e993",
+              "type": "point",
+              "x": 697,
+              "y": 88
+            },
+            {
+              "id": "5947fb37-0d6c-4c6d-8be2-c2eb7267e22b",
+              "type": "point",
+              "x": 744,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "c9af6cd0-2c27-4f8e-914b-98c20c7332c3": {
+          "id": "c9af6cd0-2c27-4f8e-914b-98c20c7332c3",
+          "type": "default",
+          "selected": false,
+          "source": "016b755a-a2ae-4f54-860d-132ecb1f183b",
+          "sourcePort": "d13c784d-2ae9-4e80-a07d-6e0e772eb04e",
+          "target": "9ea1af4c-b607-441a-877b-eb7887d0e642",
+          "targetPort": "da062325-23d5-473f-8e7b-b5ed2813badf",
+          "points": [
+            {
+              "id": "f622ff42-f255-4e41-86ee-748a70225760",
+              "type": "point",
+              "x": 257,
+              "y": 88
+            },
+            {
+              "id": "ba99c979-75c3-4a42-9657-a1a01f06e2f7",
+              "type": "point",
+              "x": 324,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "f70eb62c-ffc1-4402-bee8-05f6d4f24ab0",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "016b755a-a2ae-4f54-860d-132ecb1f183b": {
+          "id": "016b755a-a2ae-4f54-860d-132ecb1f183b",
+          "type": "start",
+          "selected": false,
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "d13c784d-2ae9-4e80-a07d-6e0e772eb04e",
+              "type": "default",
+              "x": 250,
+              "y": 81,
+              "name": "out-1797000000001",
+              "alignment": "right",
+              "parentNode": "016b755a-a2ae-4f54-860d-132ecb1f183b",
+              "links": [
+                "c9af6cd0-2c27-4f8e-914b-98c20c7332c3"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d13c784d-2ae9-4e80-a07d-6e0e772eb04e"
+          ]
+        },
+        "9ea1af4c-b607-441a-877b-eb7887d0e642": {
+          "id": "9ea1af4c-b607-441a-877b-eb7887d0e642",
+          "type": "dialogue",
+          "selected": false,
+          "x": 330,
+          "y": 50,
+          "ports": [
+            {
+              "id": "da062325-23d5-473f-8e7b-b5ed2813badf",
+              "type": "default",
+              "x": 317,
+              "y": 81,
+              "name": "in-1797000000002 ",
+              "alignment": "left",
+              "parentNode": "9ea1af4c-b607-441a-877b-eb7887d0e642",
+              "links": [
+                "c9af6cd0-2c27-4f8e-914b-98c20c7332c3"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "1423b598-4f76-4561-824d-ed4c2676cfce",
+              "type": "default",
+              "x": 690,
+              "y": 81,
+              "name": "out-1797000000002",
+              "alignment": "right",
+              "parentNode": "9ea1af4c-b607-441a-877b-eb7887d0e642",
+              "links": [
+                "9cf8e121-fc41-451b-9abd-708ca62ed16b"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341e",
+          "portsInOrder": [
+            "da062325-23d5-473f-8e7b-b5ed2813badf"
+          ],
+          "portsOutOrder": [
+            "1423b598-4f76-4561-824d-ed4c2676cfce"
+          ],
+          "text": "How much wood would a woodchuck chuck if a woodchuck\ncould chuck wood?"
+        },
+        "24c04050-e71c-45e0-ba34-1a5ea83fd038": {
+          "id": "24c04050-e71c-45e0-ba34-1a5ea83fd038",
+          "type": "dialogue",
+          "selected": false,
+          "x": 750,
+          "y": 50,
+          "ports": [
+            {
+              "id": "00e1a04c-5f25-4b68-b5d8-37c2e9603da5",
+              "type": "default",
+              "x": 737,
+              "y": 81,
+              "name": "in-1797000000003 ",
+              "alignment": "left",
+              "parentNode": "24c04050-e71c-45e0-ba34-1a5ea83fd038",
+              "links": [
+                "9cf8e121-fc41-451b-9abd-708ca62ed16b"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "d481b104-49b7-4694-a7d7-4b713d521688",
+              "type": "default",
+              "x": 1110,
+              "y": 81,
+              "name": "out-1797000000003",
+              "alignment": "right",
+              "parentNode": "24c04050-e71c-45e0-ba34-1a5ea83fd038",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Beaver",
+          "color": "#dd341e",
+          "portsInOrder": [
+            "00e1a04c-5f25-4b68-b5d8-37c2e9603da5"
+          ],
+          "portsOutOrder": [
+            "d481b104-49b7-4694-a7d7-4b713d521688"
+          ],
+          "text": "Approximately 32,768 depending on his woodcutting\nlevel."
+        }
+      }
+    }
+  ]
+}
