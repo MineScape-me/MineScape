@@ -1,7 +1,7 @@
 {
   "id": "765d69a0-6d2c-4b0e-9adf-af25414b38e0",
-  "offsetX": 678,
-  "offsetY": 492,
+  "offsetX": 673,
+  "offsetY": 557,
   "zoom": 100,
   "gridSize": 0,
   "layers": [
@@ -103,6 +103,51 @@
           "portsOutOrder": [
             "10d94860-f85d-4d7c-8f53-a0a2d7f9f526"
           ]
+        },
+        "e5d1a551-ee06-42ab-b8f5-723f092a5170": {
+          "id": "e5d1a551-ee06-42ab-b8f5-723f092a5170",
+          "type": "location",
+          "selected": false,
+          "x": 345,
+          "y": -319,
+          "ports": [
+            {
+              "id": "9642f508-5557-460b-a732-f7424a3fbdc0",
+              "type": "default",
+              "x": 525.875,
+              "y": -291,
+              "name": "out-1797117418285",
+              "alignment": "right",
+              "parentNode": "e5d1a551-ee06-42ab-b8f5-723f092a5170",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9642f508-5557-460b-a732-f7424a3fbdc0"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-16, 68, 284, 0, 0",
+            "-16, 69, 285, 0, 0"
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "notes": "door"
         },
         "14c4fbf4-6e02-4188-8624-87ff541b9650": {
           "id": "14c4fbf4-6e02-4188-8624-87ff541b9650",
@@ -212,15 +257,15 @@
         "fe57b1d1-d125-4877-a4be-4b11db22040e": {
           "id": "fe57b1d1-d125-4877-a4be-4b11db22040e",
           "type": "npc",
-          "selected": true,
-          "x": -163,
-          "y": -302,
+          "selected": false,
+          "x": 572,
+          "y": -369,
           "ports": [
             {
               "id": "2c3f88f4-07e1-4eb1-b7c7-dbd21b661e27",
               "type": "default",
-              "x": 135.6875,
-              "y": -274,
+              "x": 870.6875,
+              "y": -341,
               "name": "out-1791065145402",
               "alignment": "right",
               "parentNode": "fe57b1d1-d125-4877-a4be-4b11db22040e",
