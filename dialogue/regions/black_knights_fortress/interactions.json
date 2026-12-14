@@ -470,7 +470,7 @@
             "-9, 73, -703, 0, 0",
             "-7, 75, -703, 0, 0"
           ],
-          "notes": "BLACK_KNIGHTS_PUSH_BACK_WALL",
+          "notes": "BLACK_KNIGHTS_PUSH_BACK_WALL (push through to the other side)",
           "conditions": {
             "conditions": [
               ""
@@ -719,11 +719,11 @@
                 "offset": 0,
                 "actions": {
                   "actions": [
-                    "teleport"
+                    "teleportRelative"
                   ],
                   "args": [
                     [
-                      "BLACK_KNIGHTS_FORTRESS_LADDER_NORTH"
+                      "NORTH"
                     ]
                   ]
                 },
@@ -903,11 +903,11 @@
                 "offset": 0,
                 "actions": {
                   "actions": [
-                    "teleport"
+                    "teleportRelative"
                   ],
                   "args": [
                     [
-                      "BLACK_KNIGHTS_FORTRESS_LADDER_SOUTH"
+                      "SOUTH"
                     ]
                   ]
                 },
@@ -961,7 +961,7 @@
             "36, 79, -682, 0, 0",
             "36, 81, -682, 0, 0"
           ],
-          "notes": "BLACK_KNIGHTS_PUSH_ROOM_WALL",
+          "notes": "BLACK_KNIGHTS_PUSH_ROOM_WALL (push through to the other side)",
           "conditions": {
             "conditions": [
               ""
@@ -1210,11 +1210,11 @@
                 "offset": 0,
                 "actions": {
                   "actions": [
-                    "teleport"
+                    "teleportRelative"
                   ],
                   "args": [
                     [
-                      "BLACK_KNIGHTS_FORTRESS_ROOM_NORTH"
+                      "NORTH"
                     ]
                   ]
                 },
@@ -1394,11 +1394,11 @@
                 "offset": 0,
                 "actions": {
                   "actions": [
-                    "teleport"
+                    "teleportRelative"
                   ],
                   "args": [
                     [
-                      "BLACK_KNIGHTS_FORTRESS_ROOM_SOUTH"
+                      "SOUTH"
                     ]
                   ]
                 },
@@ -1452,7 +1452,7 @@
             "32, 73, -685, 0, 0",
             "33, 75, -685, 0, 0"
           ],
-          "notes": "BLACK_KNIGHTS_DOOR_DINING_ROOM (the guard stops you from the west)",
+          "notes": "BLACK_KNIGHTS_DOOR_DINING_ROOM (the meeting room is south: the guard stops you from the north)",
           "conditions": {
             "conditions": [
               ""
@@ -1531,7 +1531,7 @@
             ],
             "args": [
               [
-                "INTERACTION_DIRECTION_WEST"
+                "INTERACTION_DIRECTION_NORTH"
               ]
             ],
             "ors": [
@@ -1586,11 +1586,11 @@
           ],
           "actions": {
             "actions": [
-              "teleport"
+              "teleportRelative"
             ],
             "args": [
               [
-                "BLACK_KNIGHTS_FORTRESS_DINING_WEST"
+                "NORTH"
               ]
             ]
           }
@@ -1909,11 +1909,11 @@
           ],
           "actions": {
             "actions": [
-              "teleport"
+              "teleportRelative"
             ],
             "args": [
               [
-                "BLACK_KNIGHTS_FORTRESS_DINING_EAST"
+                "SOUTH"
               ]
             ]
           }
