@@ -11,34 +11,6 @@
       "isSvg": true,
       "transformed": true,
       "models": {
-        "9c020122-afdc-4f81-83db-6e1b83ed8906": {
-          "id": "9c020122-afdc-4f81-83db-6e1b83ed8906",
-          "type": "default",
-          "selected": false,
-          "source": "4a404498-5562-48e6-ac72-56e46c36b595",
-          "sourcePort": "08d6a58d-c825-4929-ab20-8c6bf7c26597",
-          "target": "0e544c7c-1dba-4022-acfc-709efc203f64",
-          "targetPort": "6cad0335-54d0-4f02-be0e-87824857cd1f",
-          "points": [
-            {
-              "id": "8921a733-1487-48f9-b355-fe9ba343e437",
-              "type": "point",
-              "x": 480,
-              "y": 191
-            },
-            {
-              "id": "fa7df5f2-e76b-49f8-b9fc-d7b6ce265e96",
-              "type": "point",
-              "x": 557,
-              "y": 191
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
         "3b2b8691-d77d-4112-adfa-cb904317389e": {
           "id": "3b2b8691-d77d-4112-adfa-cb904317389e",
           "type": "default",
@@ -374,6 +346,90 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "0638a80a-e186-4c30-86ef-9ac1eb8d3b96": {
+          "id": "0638a80a-e186-4c30-86ef-9ac1eb8d3b96",
+          "type": "default",
+          "selected": false,
+          "source": "4a404498-5562-48e6-ac72-56e46c36b595",
+          "sourcePort": "08d6a58d-c825-4929-ab20-8c6bf7c26597",
+          "target": "fc70bf58-a659-494a-bd74-416564811743",
+          "targetPort": "c168ed75-36e5-464f-a94e-bbfe9ec730eb",
+          "points": [
+            {
+              "id": "70a6f61a-f1e7-495d-843e-295f351a0757",
+              "type": "point",
+              "x": 480,
+              "y": 191
+            },
+            {
+              "id": "86d9f1c6-edbe-4467-859d-a9724cfcc8ed",
+              "type": "point",
+              "x": 557,
+              "y": -9
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "ace1b2e9-43c3-46a5-a09a-b2d6b5378dd3": {
+          "id": "ace1b2e9-43c3-46a5-a09a-b2d6b5378dd3",
+          "type": "default",
+          "selected": false,
+          "source": "fc70bf58-a659-494a-bd74-416564811743",
+          "sourcePort": "d303c17d-a386-47fb-919a-7f6f06b79172",
+          "target": "31df37a8-a3e5-4bd4-8fe1-a6f41815c25c",
+          "targetPort": "9c1132b8-180d-4e25-a5bf-581a9a1720bb",
+          "points": [
+            {
+              "id": "14469cf5-7245-479f-9708-cff6262930f8",
+              "type": "point",
+              "x": 950,
+              "y": -9
+            },
+            {
+              "id": "ab39d5a2-8b37-492b-a5c7-54cca108c7db",
+              "type": "point",
+              "x": 1027,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "7af4e70a-69ac-405c-852e-0fc7bec6074d": {
+          "id": "7af4e70a-69ac-405c-852e-0fc7bec6074d",
+          "type": "default",
+          "selected": false,
+          "source": "fc70bf58-a659-494a-bd74-416564811743",
+          "sourcePort": "6e0cb72b-3bf0-48fe-8632-839b9b01b067",
+          "target": "0e544c7c-1dba-4022-acfc-709efc203f64",
+          "targetPort": "6cad0335-54d0-4f02-be0e-87824857cd1f",
+          "points": [
+            {
+              "id": "46771e68-5a22-43dc-b2ca-617d131cd774",
+              "type": "point",
+              "x": 950,
+              "y": 8
+            },
+            {
+              "id": "7f8f21bc-4c0a-4783-bdc5-712f6718151b",
+              "type": "point",
+              "x": 557,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -425,7 +481,7 @@
               "alignment": "right",
               "parentNode": "4a404498-5562-48e6-ac72-56e46c36b595",
               "links": [
-                "9c020122-afdc-4f81-83db-6e1b83ed8906"
+                "0638a80a-e186-4c30-86ef-9ac1eb8d3b96"
               ],
               "in": false,
               "label": "❯"
@@ -442,7 +498,7 @@
             "471, 45, -654, 0, 0",
             "472, 47, -654, 0, 0"
           ],
-          "notes": "BRYOPHYTA_ENTRANCE (the gate)",
+          "notes": "BRYOPHYTA_ENTRANCE (the gate): a mossy key unlocks it for good the first time (BRYOPHYTA_LAIR_UNLOCKED), the key is kept for the chest",
           "conditions": {
             "conditions": [
               ""
@@ -472,7 +528,7 @@
               "alignment": "left",
               "parentNode": "0e544c7c-1dba-4022-acfc-709efc203f64",
               "links": [
-                "9c020122-afdc-4f81-83db-6e1b83ed8906"
+                "7af4e70a-69ac-405c-852e-0fc7bec6074d"
               ],
               "in": true,
               "label": "❯"
@@ -550,7 +606,8 @@
               "alignment": "left",
               "parentNode": "31df37a8-a3e5-4bd4-8fe1-a6f41815c25c",
               "links": [
-                "3b2b8691-d77d-4112-adfa-cb904317389e"
+                "3b2b8691-d77d-4112-adfa-cb904317389e",
+                "ace1b2e9-43c3-46a5-a09a-b2d6b5378dd3"
               ],
               "in": true,
               "label": "❯"
@@ -578,9 +635,14 @@
           ],
           "actions": {
             "actions": [
+              "setCharacterStat",
               "basicAction"
             ],
             "args": [
+              [
+                "BRYOPHYTA_LAIR_UNLOCKED",
+                "1"
+              ],
               [
                 "BRYOPHYTA_INSTANCE"
               ]
@@ -631,11 +693,11 @@
           ],
           "actions": {
             "actions": [
-              "basicAction"
+              "message"
             ],
             "args": [
               [
-                "BRYOPHYTA_LAIR_PROMPT"
+                "&cThe gate is locked. You need a mossy key to unlock it."
               ]
             ]
           }
@@ -1386,6 +1448,84 @@
               [
                 "SOUTH"
               ]
+            ]
+          }
+        },
+        "fc70bf58-a659-494a-bd74-416564811743": {
+          "id": "fc70bf58-a659-494a-bd74-416564811743",
+          "type": "condition",
+          "selected": false,
+          "x": 570,
+          "y": -40,
+          "ports": [
+            {
+              "id": "c168ed75-36e5-464f-a94e-bbfe9ec730eb",
+              "type": "default",
+              "x": 557,
+              "y": -9,
+              "name": "in-1795814998759 ",
+              "alignment": "left",
+              "parentNode": "fc70bf58-a659-494a-bd74-416564811743",
+              "links": [
+                "0638a80a-e186-4c30-86ef-9ac1eb8d3b96"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "d303c17d-a386-47fb-919a-7f6f06b79172",
+              "type": "default",
+              "x": 950,
+              "y": -9,
+              "name": "out-1795814998759",
+              "alignment": "right",
+              "parentNode": "fc70bf58-a659-494a-bd74-416564811743",
+              "links": [
+                "ace1b2e9-43c3-46a5-a09a-b2d6b5378dd3"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "6e0cb72b-3bf0-48fe-8632-839b9b01b067",
+              "type": "default",
+              "x": 950,
+              "y": 8,
+              "name": "out-17958149987591",
+              "alignment": "right",
+              "parentNode": "fc70bf58-a659-494a-bd74-416564811743",
+              "links": [
+                "7af4e70a-69ac-405c-852e-0fc7bec6074d"
+              ],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "c168ed75-36e5-464f-a94e-bbfe9ec730eb"
+          ],
+          "portsOutOrder": [
+            "d303c17d-a386-47fb-919a-7f6f06b79172",
+            "6e0cb72b-3bf0-48fe-8632-839b9b01b067"
+          ],
+          "conditions": {
+            "conditions": [
+              "characterStat"
+            ],
+            "args": [
+              [
+                "BRYOPHYTA_LAIR_UNLOCKED",
+                "==",
+                "1"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
             ]
           }
         }

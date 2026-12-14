@@ -39,34 +39,6 @@
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
         },
-        "9964aec0-a3dc-41f4-bae9-dbba4fc45205": {
-          "id": "9964aec0-a3dc-41f4-bae9-dbba4fc45205",
-          "type": "default",
-          "selected": false,
-          "source": "6f455b6b-cd08-419c-9a7d-1f9b744b2cf4",
-          "sourcePort": "ca6a6606-6629-489c-916d-b79ce2481b45",
-          "target": "f47d6775-c24a-49ad-8bd1-f747dd5a284d",
-          "targetPort": "9f6a1743-a6d4-47ff-a200-d1d3cc49e4df",
-          "points": [
-            {
-              "id": "d6692f8a-5f5d-47b7-b272-3beb42150478",
-              "type": "point",
-              "x": 950,
-              "y": 191
-            },
-            {
-              "id": "cf7abeba-47eb-41c8-9570-e89bf618625c",
-              "type": "point",
-              "x": 1027,
-              "y": 191
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
         "5cce1037-5cf7-4b0b-aa11-ed80886f7529": {
           "id": "5cce1037-5cf7-4b0b-aa11-ed80886f7529",
           "type": "default",
@@ -206,6 +178,90 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "2616a41f-bec5-4a99-8a18-3475cb6f7764": {
+          "id": "2616a41f-bec5-4a99-8a18-3475cb6f7764",
+          "type": "default",
+          "selected": false,
+          "source": "6f455b6b-cd08-419c-9a7d-1f9b744b2cf4",
+          "sourcePort": "ca6a6606-6629-489c-916d-b79ce2481b45",
+          "target": "1e9cd4cf-5616-46e6-aaa4-dac6644a4306",
+          "targetPort": "8927e632-157f-418e-a500-115d90679143",
+          "points": [
+            {
+              "id": "6b09d137-27f9-4423-907b-efc9da261c73",
+              "type": "point",
+              "x": 950,
+              "y": 191
+            },
+            {
+              "id": "73009b4b-6be3-416d-af28-0883e598a705",
+              "type": "point",
+              "x": 1027,
+              "y": -9
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "76b326b9-139a-4485-b176-10abada5445b": {
+          "id": "76b326b9-139a-4485-b176-10abada5445b",
+          "type": "default",
+          "selected": false,
+          "source": "1e9cd4cf-5616-46e6-aaa4-dac6644a4306",
+          "sourcePort": "418497e6-9735-4d6b-b5d3-262c9ede3b7f",
+          "target": "7d0b543e-e821-4996-b6f0-404634aa55ce",
+          "targetPort": "bd07c938-fac9-4275-b9ca-8c352f61ec7f",
+          "points": [
+            {
+              "id": "ca98daed-6c2c-4c00-989c-652bf690c501",
+              "type": "point",
+              "x": 1420,
+              "y": -9
+            },
+            {
+              "id": "ce52ef5a-8ae5-487c-86b9-897073f81238",
+              "type": "point",
+              "x": 1497.0000000000036,
+              "y": 190.9999999999999
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "418b57c1-c84d-4e1d-b92d-84eaeaf8501b": {
+          "id": "418b57c1-c84d-4e1d-b92d-84eaeaf8501b",
+          "type": "default",
+          "selected": false,
+          "source": "1e9cd4cf-5616-46e6-aaa4-dac6644a4306",
+          "sourcePort": "6325c6f0-85c8-4501-9f9d-6fdcf6c4bcbe",
+          "target": "f47d6775-c24a-49ad-8bd1-f747dd5a284d",
+          "targetPort": "9f6a1743-a6d4-47ff-a200-d1d3cc49e4df",
+          "points": [
+            {
+              "id": "1cbfaf09-f1b4-4a18-9ed3-98878d37eb65",
+              "type": "point",
+              "x": 1420,
+              "y": 8
+            },
+            {
+              "id": "38375e18-123a-4885-bbd7-ca7761975fe6",
+              "type": "point",
+              "x": 1027,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -275,7 +331,7 @@
             "193, 34, -455, 0, 0",
             "196, 41, -453, 0, 0"
           ],
-          "notes": "OBOR_LAIR_DOOR: the iron door in the bars at 196 40 -454 (east face: from the hill giants' side) and the rocks\nbelow it on the pit side (any click from inside leaves)",
+          "notes": "OBOR_LAIR_DOOR: a giant key unlocks it for good the first time (OBOR_LAIR_UNLOCKED), the key is kept for the chest; the iron door in the bars at 196 40 -454 (east face: from the hill giants' side) and the rocks\nbelow it on the pit side (any click from inside leaves)",
           "conditions": {
             "conditions": [
               ""
@@ -319,7 +375,7 @@
               "alignment": "right",
               "parentNode": "6f455b6b-cd08-419c-9a7d-1f9b744b2cf4",
               "links": [
-                "9964aec0-a3dc-41f4-bae9-dbba4fc45205"
+                "2616a41f-bec5-4a99-8a18-3475cb6f7764"
               ],
               "in": false,
               "label": "true"
@@ -381,7 +437,7 @@
               "alignment": "left",
               "parentNode": "f47d6775-c24a-49ad-8bd1-f747dd5a284d",
               "links": [
-                "9964aec0-a3dc-41f4-bae9-dbba4fc45205"
+                "418b57c1-c84d-4e1d-b92d-84eaeaf8501b"
               ],
               "in": true,
               "label": "❯"
@@ -459,7 +515,8 @@
               "alignment": "left",
               "parentNode": "7d0b543e-e821-4996-b6f0-404634aa55ce",
               "links": [
-                "9d960751-1cd9-4672-aaa4-1fb053d932d1"
+                "9d960751-1cd9-4672-aaa4-1fb053d932d1",
+                "76b326b9-139a-4485-b176-10abada5445b"
               ],
               "in": true,
               "label": "❯"
@@ -607,9 +664,14 @@
           ],
           "actions": {
             "actions": [
+              "setCharacterStat",
               "basicAction"
             ],
             "args": [
+              [
+                "OBOR_LAIR_UNLOCKED",
+                "1"
+              ],
               [
                 "BOSS_OBOR_START"
               ]
@@ -664,7 +726,7 @@
             ],
             "args": [
               [
-                "&cThe door is locked. You need a giant key to open it."
+                "&cThe door is locked. You need a giant key to unlock it."
               ]
             ]
           }
@@ -719,6 +781,84 @@
               [
                 "BOSS_OBOR_EXIT"
               ]
+            ]
+          }
+        },
+        "1e9cd4cf-5616-46e6-aaa4-dac6644a4306": {
+          "id": "1e9cd4cf-5616-46e6-aaa4-dac6644a4306",
+          "type": "condition",
+          "selected": false,
+          "x": 1040,
+          "y": -40,
+          "ports": [
+            {
+              "id": "8927e632-157f-418e-a500-115d90679143",
+              "type": "default",
+              "x": 1027,
+              "y": -9,
+              "name": "in-1795812797769 ",
+              "alignment": "left",
+              "parentNode": "1e9cd4cf-5616-46e6-aaa4-dac6644a4306",
+              "links": [
+                "2616a41f-bec5-4a99-8a18-3475cb6f7764"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "418497e6-9735-4d6b-b5d3-262c9ede3b7f",
+              "type": "default",
+              "x": 1420,
+              "y": -9,
+              "name": "out-1795812797769",
+              "alignment": "right",
+              "parentNode": "1e9cd4cf-5616-46e6-aaa4-dac6644a4306",
+              "links": [
+                "76b326b9-139a-4485-b176-10abada5445b"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "6325c6f0-85c8-4501-9f9d-6fdcf6c4bcbe",
+              "type": "default",
+              "x": 1420,
+              "y": 8,
+              "name": "out-17958127977691",
+              "alignment": "right",
+              "parentNode": "1e9cd4cf-5616-46e6-aaa4-dac6644a4306",
+              "links": [
+                "418b57c1-c84d-4e1d-b92d-84eaeaf8501b"
+              ],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "8927e632-157f-418e-a500-115d90679143"
+          ],
+          "portsOutOrder": [
+            "418497e6-9735-4d6b-b5d3-262c9ede3b7f",
+            "6325c6f0-85c8-4501-9f9d-6fdcf6c4bcbe"
+          ],
+          "conditions": {
+            "conditions": [
+              "characterStat"
+            ],
+            "args": [
+              [
+                "OBOR_LAIR_UNLOCKED",
+                "==",
+                "1"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
             ]
           }
         }
