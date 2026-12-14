@@ -3854,6 +3854,64 @@
             "276a37bb-3b03-4f94-869a-9d2950730982"
           ],
           "text": "Fair enough."
+        },
+        "b7b2347e-b301-4222-957a-7c6b0de6887a": {
+          "id": "b7b2347e-b301-4222-957a-7c6b0de6887a",
+          "type": "npc",
+          "selected": false,
+          "x": -250,
+          "y": 60,
+          "ports": [
+            {
+              "id": "5ea9d056-bbaa-41f4-aced-55b47681ddcb",
+              "type": "default",
+              "x": -50,
+              "y": 88,
+              "name": "out-5ea9d056",
+              "alignment": "right",
+              "parentNode": "b7b2347e-b301-4222-957a-7c6b0de6887a",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Perdu",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "5ea9d056-bbaa-41f4-aced-55b47681ddcb"
+          ],
+          "locations": [
+            "-636.50, 67.00, -511.50, 90.00, 0.00",
+            "635.50, 67.00, 210.50, 90.00, 0.00",
+            "-190.50, 73.00, -320.50, 90.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "PERDU_EDGEVILLE"
+              }
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
         }
       }
     }
