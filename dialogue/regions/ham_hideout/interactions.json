@@ -11,34 +11,6 @@
       "isSvg": true,
       "transformed": true,
       "models": {
-        "cbe39b95-12d8-4e1b-ba82-70a2d71111ff": {
-          "id": "cbe39b95-12d8-4e1b-ba82-70a2d71111ff",
-          "type": "default",
-          "selected": false,
-          "source": "b8af090a-f02c-4d27-a324-14c79f9bee38",
-          "sourcePort": "c077a34c-eda6-4703-a2d8-f3faf7d50daf",
-          "target": "7891c20a-1e1b-43e3-b118-b8ba4299a1fb",
-          "targetPort": "4cd8bd01-4110-4444-ac5c-81276d9e2d5c",
-          "points": [
-            {
-              "id": "905c3134-d36a-4b52-887b-522031049240",
-              "type": "point",
-              "x": 480,
-              "y": 191
-            },
-            {
-              "id": "9e919220-d548-4abd-b90b-29179facc8fe",
-              "type": "point",
-              "x": 557,
-              "y": 191
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
         "66dba32a-917f-4336-a0e5-6e4977890cf1": {
           "id": "66dba32a-917f-4336-a0e5-6e4977890cf1",
           "type": "default",
@@ -52,13 +24,13 @@
               "id": "d5abaebc-5870-42fa-ad0e-dee20718ffd1",
               "type": "point",
               "x": 480,
-              "y": 331
+              "y": 631
             },
             {
               "id": "41a83dd7-0f7d-44a0-8201-74cb31eaa1bc",
               "type": "point",
               "x": 557,
-              "y": 331
+              "y": 631
             }
           ],
           "labels": [],
@@ -80,13 +52,153 @@
               "id": "397bc309-814d-4220-8d2d-ed0354ec7cb9",
               "type": "point",
               "x": 480,
-              "y": 471
+              "y": 771
             },
             {
               "id": "dc9732ba-3214-4e79-80c0-fd5f0a604286",
               "type": "point",
               "x": 557,
-              "y": 471
+              "y": 771
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "8cd0c088-e5ce-4a50-b281-5ca8d91aac0b": {
+          "id": "8cd0c088-e5ce-4a50-b281-5ca8d91aac0b",
+          "type": "default",
+          "selected": false,
+          "source": "b8af090a-f02c-4d27-a324-14c79f9bee38",
+          "sourcePort": "c077a34c-eda6-4703-a2d8-f3faf7d50daf",
+          "target": "7323d05d-a79c-430a-a148-04d38d98cf22",
+          "targetPort": "4e53195e-0fe9-4c1d-b5a4-4b4372c9ffa1",
+          "points": [
+            {
+              "id": "0fee0bb8-b969-49d4-a6cc-642677c9dcc6",
+              "type": "point",
+              "x": 480,
+              "y": 191
+            },
+            {
+              "id": "825530ea-77d4-47e5-9283-39be727b4c5e",
+              "type": "point",
+              "x": 557,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "b958149c-375b-443c-a395-fc525d7662b4": {
+          "id": "b958149c-375b-443c-a395-fc525d7662b4",
+          "type": "default",
+          "selected": false,
+          "source": "7323d05d-a79c-430a-a148-04d38d98cf22",
+          "sourcePort": "aef13267-23bc-424c-90cd-f05524f3c9d2",
+          "target": "ad77a4b1-1572-40c0-8a74-2f34aacf9afe",
+          "targetPort": "ab23e5fd-1691-4710-a793-4ab3dc7d1df9",
+          "points": [
+            {
+              "id": "dd0defb7-ec94-4bde-b003-15c7c44cadcc",
+              "type": "point",
+              "x": 950,
+              "y": 191
+            },
+            {
+              "id": "de31d0c4-b184-4d3b-9944-e447efd6eb67",
+              "type": "point",
+              "x": 1027,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "9363b88f-38b6-4f6d-9c2c-9aae256c1d29": {
+          "id": "9363b88f-38b6-4f6d-9c2c-9aae256c1d29",
+          "type": "default",
+          "selected": false,
+          "source": "ad77a4b1-1572-40c0-8a74-2f34aacf9afe",
+          "sourcePort": "95479e80-d30a-482d-80fc-9e3d50a4be26",
+          "target": "14e56bc7-c340-41b6-a411-eb655b8bae9c",
+          "targetPort": "161ad465-069c-4ebc-89b2-1d8a38f7b2bb",
+          "points": [
+            {
+              "id": "5529be68-0a7d-40e1-8ae0-6597aafd5b57",
+              "type": "point",
+              "x": 1420,
+              "y": 208
+            },
+            {
+              "id": "00132dae-5f1f-4a4b-836d-007e1205546c",
+              "type": "point",
+              "x": 1497,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "c464aaef-5589-4eed-a1df-afe8c54b083d": {
+          "id": "c464aaef-5589-4eed-a1df-afe8c54b083d",
+          "type": "default",
+          "selected": false,
+          "source": "14e56bc7-c340-41b6-a411-eb655b8bae9c",
+          "sourcePort": "94a822e7-78a3-453c-a902-e118505d02d8",
+          "target": "7891c20a-1e1b-43e3-b118-b8ba4299a1fb",
+          "targetPort": "4cd8bd01-4110-4444-ac5c-81276d9e2d5c",
+          "points": [
+            {
+              "id": "db54ecb9-6ad8-4744-9a90-ae5de99c43fb",
+              "type": "point",
+              "x": 1890,
+              "y": 191
+            },
+            {
+              "id": "5332dcc8-6e77-4c0e-b075-43308f31f6e0",
+              "type": "point",
+              "x": 1967,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "d270f8f0-660b-434b-9224-9b82a1efada8": {
+          "id": "d270f8f0-660b-434b-9224-9b82a1efada8",
+          "type": "default",
+          "selected": false,
+          "source": "14e56bc7-c340-41b6-a411-eb655b8bae9c",
+          "sourcePort": "e6f5813b-c0f7-40a3-8d3d-0d40ba4d741c",
+          "target": "43c36af5-6eda-47bf-a856-1aafe4c34411",
+          "targetPort": "d88534c9-0f1d-4fe1-994e-7bfafdc459bc",
+          "points": [
+            {
+              "id": "193f7003-07f0-4c43-8fe5-2cf63968ca01",
+              "type": "point",
+              "x": 1890,
+              "y": 208
+            },
+            {
+              "id": "ddcc4643-f716-4bb0-878d-4febc75f2249",
+              "type": "point",
+              "x": 1967,
+              "y": 331
             }
           ],
           "labels": [],
@@ -145,7 +257,7 @@
               "alignment": "right",
               "parentNode": "b8af090a-f02c-4d27-a324-14c79f9bee38",
               "links": [
-                "cbe39b95-12d8-4e1b-ba82-70a2d71111ff"
+                "8cd0c088-e5ce-4a50-b281-5ca8d91aac0b"
               ],
               "in": false,
               "label": "❯"
@@ -180,19 +292,19 @@
           "id": "7891c20a-1e1b-43e3-b118-b8ba4299a1fb",
           "type": "action",
           "selected": false,
-          "x": 570,
+          "x": 1980,
           "y": 160,
           "ports": [
             {
               "id": "4cd8bd01-4110-4444-ac5c-81276d9e2d5c",
               "type": "default",
-              "x": 557,
+              "x": 1967,
               "y": 191,
               "name": "in-1795812797640 ",
               "alignment": "left",
               "parentNode": "7891c20a-1e1b-43e3-b118-b8ba4299a1fb",
               "links": [
-                "cbe39b95-12d8-4e1b-ba82-70a2d71111ff"
+                "c464aaef-5589-4eed-a1df-afe8c54b083d"
               ],
               "in": true,
               "label": "❯"
@@ -200,7 +312,7 @@
             {
               "id": "4ec7e8ce-58e3-4954-927d-137a5be9a344",
               "type": "default",
-              "x": 950,
+              "x": 2360,
               "y": 191,
               "name": "out-1795812797640",
               "alignment": "right",
@@ -220,10 +332,19 @@
           ],
           "actions": {
             "actions": [
+              "message",
+              "giveExp",
               "teleport",
               "setCharacterStat"
             ],
             "args": [
+              [
+                "You pick the lock on the trap door."
+              ],
+              [
+                "THIEVING",
+                "3.8"
+              ],
               [
                 "HAM_HIDEOUT_ENTRANCE"
               ],
@@ -239,13 +360,13 @@
           "type": "location",
           "selected": false,
           "x": 100,
-          "y": 300,
+          "y": 600,
           "ports": [
             {
               "id": "dc1cd2cb-e6c4-49af-8faf-bf330849182a",
               "type": "default",
               "x": 480,
-              "y": 331,
+              "y": 631,
               "name": "out-1795812797641",
               "alignment": "right",
               "parentNode": "754666ff-2b7c-4eab-8761-e83a6f6745e6",
@@ -286,13 +407,13 @@
           "type": "action",
           "selected": false,
           "x": 570,
-          "y": 300,
+          "y": 600,
           "ports": [
             {
               "id": "9f170f4b-1d3d-47fb-b304-24a205d7fef7",
               "type": "default",
               "x": 557,
-              "y": 331,
+              "y": 631,
               "name": "in-1795812797643 ",
               "alignment": "left",
               "parentNode": "0aea256c-bae6-4272-b6d1-de610fb690a6",
@@ -306,7 +427,7 @@
               "id": "423f13ee-aac7-4a27-bc6f-55a86c862b3c",
               "type": "default",
               "x": 950,
-              "y": 331,
+              "y": 631,
               "name": "out-1795812797643",
               "alignment": "right",
               "parentNode": "0aea256c-bae6-4272-b6d1-de610fb690a6",
@@ -339,13 +460,13 @@
           "type": "location",
           "selected": false,
           "x": 100,
-          "y": 440,
+          "y": 740,
           "ports": [
             {
               "id": "1fcc2762-dfd5-43e4-a673-64290dcf03ba",
               "type": "default",
               "x": 480,
-              "y": 471,
+              "y": 771,
               "name": "out-1795814998742",
               "alignment": "right",
               "parentNode": "e4277b2a-8080-46a6-ad4e-20a3e3fb9462",
@@ -390,13 +511,13 @@
           "type": "action",
           "selected": false,
           "x": 570,
-          "y": 440,
+          "y": 740,
           "ports": [
             {
               "id": "f097c652-c3d5-4b3d-90d6-65aa84e0fff1",
               "type": "default",
               "x": 557,
-              "y": 471,
+              "y": 771,
               "name": "in-1795814998744 ",
               "alignment": "left",
               "parentNode": "7d012130-3aeb-4773-8479-8610c8cf65e2",
@@ -410,7 +531,7 @@
               "id": "5e72d7e6-9e7b-4c1c-89f8-47fee408e972",
               "type": "default",
               "x": 950,
-              "y": 471,
+              "y": 771,
               "name": "out-1795814998744",
               "alignment": "right",
               "parentNode": "7d012130-3aeb-4773-8479-8610c8cf65e2",
@@ -434,6 +555,405 @@
             "args": [
               [
                 "HAM_HIDEOUT_JAIL_EXIT"
+              ]
+            ]
+          }
+        },
+        "7323d05d-a79c-430a-a148-04d38d98cf22": {
+          "id": "7323d05d-a79c-430a-a148-04d38d98cf22",
+          "type": "option",
+          "selected": false,
+          "x": 570,
+          "y": 160,
+          "ports": [
+            {
+              "id": "4e53195e-0fe9-4c1d-b5a4-4b4372c9ffa1",
+              "type": "default",
+              "x": 557,
+              "y": 191,
+              "name": "in-1797272103155 ",
+              "alignment": "left",
+              "parentNode": "7323d05d-a79c-430a-a148-04d38d98cf22",
+              "links": [
+                "8cd0c088-e5ce-4a50-b281-5ca8d91aac0b"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "aef13267-23bc-424c-90cd-f05524f3c9d2",
+              "type": "default",
+              "x": 950,
+              "y": 191,
+              "name": "out-1797272103162",
+              "alignment": "right",
+              "parentNode": "7323d05d-a79c-430a-a148-04d38d98cf22",
+              "links": [
+                "b958149c-375b-443c-a395-fc525d7662b4"
+              ],
+              "in": false,
+              "label": "❯"
+            },
+            {
+              "id": "5c0c18d7-9e49-4c01-b94f-61054d181e7f",
+              "type": "default",
+              "x": 950,
+              "y": 208,
+              "name": "out-1797272103169",
+              "alignment": "right",
+              "parentNode": "7323d05d-a79c-430a-a148-04d38d98cf22",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "This trapdoor is locked.",
+          "color": "#0756b1e6",
+          "portsInOrder": [
+            "4e53195e-0fe9-4c1d-b5a4-4b4372c9ffa1"
+          ],
+          "portsOutOrder": [
+            "aef13267-23bc-424c-90cd-f05524f3c9d2",
+            "5c0c18d7-9e49-4c01-b94f-61054d181e7f"
+          ],
+          "options": [
+            {
+              "conditions": [
+                ""
+              ],
+              "args": [],
+              "text": "Pick the lock."
+            },
+            {
+              "conditions": [
+                ""
+              ],
+              "args": [],
+              "text": "Leave it."
+            }
+          ]
+        },
+        "ad77a4b1-1572-40c0-8a74-2f34aacf9afe": {
+          "id": "ad77a4b1-1572-40c0-8a74-2f34aacf9afe",
+          "type": "actionbuilder",
+          "selected": false,
+          "x": 1040,
+          "y": 160,
+          "ports": [
+            {
+              "id": "ab23e5fd-1691-4710-a793-4ab3dc7d1df9",
+              "type": "default",
+              "x": 1027,
+              "y": 191,
+              "name": "in-1797272103176 ",
+              "alignment": "left",
+              "parentNode": "ad77a4b1-1572-40c0-8a74-2f34aacf9afe",
+              "links": [
+                "b958149c-375b-443c-a395-fc525d7662b4"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "4e541b56-adda-45bf-bae2-76885824c02e",
+              "type": "default",
+              "x": 1420,
+              "y": 191,
+              "name": "out-1797272103183",
+              "alignment": "right",
+              "parentNode": "ad77a4b1-1572-40c0-8a74-2f34aacf9afe",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            },
+            {
+              "id": "95479e80-d30a-482d-80fc-9e3d50a4be26",
+              "type": "default",
+              "x": 1420,
+              "y": 208,
+              "name": "out-1797272103190",
+              "alignment": "right",
+              "parentNode": "ad77a4b1-1572-40c0-8a74-2f34aacf9afe",
+              "links": [
+                "9363b88f-38b6-4f6d-9c2c-9aae256c1d29"
+              ],
+              "in": false,
+              "label": "finished"
+            }
+          ],
+          "title": "ActionBuilder",
+          "color": "#9b4f00e6",
+          "portsInOrder": [
+            "ab23e5fd-1691-4710-a793-4ab3dc7d1df9"
+          ],
+          "portsOutOrder": [
+            "4e541b56-adda-45bf-bae2-76885824c02e",
+            "95479e80-d30a-482d-80fc-9e3d50a4be26"
+          ],
+          "builder": {
+            "rows": [
+              {
+                "type": "actionType",
+                "actionType": "QUEST",
+                "distance": 1,
+                "repeatTime": 1,
+                "item": "",
+                "amount": 1,
+                "takeAtStart": false,
+                "replacement": "",
+                "replacementAmount": 1,
+                "ticks": 1,
+                "offset": 0,
+                "actions": {
+                  "actions": [
+                    ""
+                  ],
+                  "args": []
+                },
+                "conditions": {
+                  "conditions": [
+                    ""
+                  ],
+                  "args": [],
+                  "ors": [
+                    false
+                  ],
+                  "negates": [
+                    false
+                  ]
+                }
+              },
+              {
+                "type": "track",
+                "actionType": "",
+                "distance": 1,
+                "repeatTime": 1,
+                "item": "",
+                "amount": 1,
+                "takeAtStart": false,
+                "replacement": "",
+                "replacementAmount": 1,
+                "ticks": 1,
+                "offset": 0,
+                "actions": {
+                  "actions": [
+                    ""
+                  ],
+                  "args": []
+                },
+                "conditions": {
+                  "conditions": [
+                    ""
+                  ],
+                  "args": [],
+                  "ors": [
+                    false
+                  ],
+                  "negates": [
+                    false
+                  ]
+                }
+              },
+              {
+                "type": "movement",
+                "actionType": "",
+                "distance": 1,
+                "repeatTime": 1,
+                "item": "",
+                "amount": 1,
+                "takeAtStart": false,
+                "replacement": "",
+                "replacementAmount": 1,
+                "ticks": 1,
+                "offset": 0,
+                "actions": {
+                  "actions": [
+                    ""
+                  ],
+                  "args": []
+                },
+                "conditions": {
+                  "conditions": [
+                    ""
+                  ],
+                  "args": [],
+                  "ors": [
+                    false
+                  ],
+                  "negates": [
+                    false
+                  ]
+                }
+              },
+              {
+                "type": "startAction",
+                "actionType": "",
+                "distance": 1,
+                "repeatTime": 1,
+                "item": "",
+                "amount": 1,
+                "takeAtStart": false,
+                "replacement": "",
+                "replacementAmount": 1,
+                "ticks": 1,
+                "offset": 0,
+                "actions": {
+                  "actions": [
+                    "message"
+                  ],
+                  "args": [
+                    [
+                      "You attempt to pick the lock on the trap door."
+                    ]
+                  ]
+                },
+                "conditions": {
+                  "conditions": [
+                    ""
+                  ],
+                  "args": [],
+                  "ors": [
+                    false
+                  ],
+                  "negates": [
+                    false
+                  ]
+                }
+              }
+            ],
+            "start": 3
+          }
+        },
+        "14e56bc7-c340-41b6-a411-eb655b8bae9c": {
+          "id": "14e56bc7-c340-41b6-a411-eb655b8bae9c",
+          "type": "condition",
+          "selected": false,
+          "x": 1510,
+          "y": 160,
+          "ports": [
+            {
+              "id": "161ad465-069c-4ebc-89b2-1d8a38f7b2bb",
+              "type": "default",
+              "x": 1497,
+              "y": 191,
+              "name": "in-1797272103197 ",
+              "alignment": "left",
+              "parentNode": "14e56bc7-c340-41b6-a411-eb655b8bae9c",
+              "links": [
+                "9363b88f-38b6-4f6d-9c2c-9aae256c1d29"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "94a822e7-78a3-453c-a902-e118505d02d8",
+              "type": "default",
+              "x": 1890,
+              "y": 191,
+              "name": "out-1797272103204",
+              "alignment": "right",
+              "parentNode": "14e56bc7-c340-41b6-a411-eb655b8bae9c",
+              "links": [
+                "c464aaef-5589-4eed-a1df-afe8c54b083d"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "e6f5813b-c0f7-40a3-8d3d-0d40ba4d741c",
+              "type": "default",
+              "x": 1890,
+              "y": 208,
+              "name": "out-1797272103211",
+              "alignment": "right",
+              "parentNode": "14e56bc7-c340-41b6-a411-eb655b8bae9c",
+              "links": [
+                "d270f8f0-660b-434b-9224-9b82a1efada8"
+              ],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "161ad465-069c-4ebc-89b2-1d8a38f7b2bb"
+          ],
+          "portsOutOrder": [
+            "94a822e7-78a3-453c-a902-e118505d02d8",
+            "e6f5813b-c0f7-40a3-8d3d-0d40ba4d741c"
+          ],
+          "conditions": {
+            "conditions": [
+              "skillChance"
+            ],
+            "args": [
+              [
+                "THIEVING",
+                "4",
+                "98",
+                "LOCKPICK",
+                "24",
+                "99"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "43c36af5-6eda-47bf-a856-1aafe4c34411": {
+          "id": "43c36af5-6eda-47bf-a856-1aafe4c34411",
+          "type": "action",
+          "selected": false,
+          "x": 1980,
+          "y": 300,
+          "ports": [
+            {
+              "id": "d88534c9-0f1d-4fe1-994e-7bfafdc459bc",
+              "type": "default",
+              "x": 1967,
+              "y": 331,
+              "name": "in-1797272103218 ",
+              "alignment": "left",
+              "parentNode": "43c36af5-6eda-47bf-a856-1aafe4c34411",
+              "links": [
+                "d270f8f0-660b-434b-9224-9b82a1efada8"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "8f26c76d-f016-465a-a75d-bcc530d8520d",
+              "type": "default",
+              "x": 2360,
+              "y": 331,
+              "name": "out-1797272103225",
+              "alignment": "right",
+              "parentNode": "43c36af5-6eda-47bf-a856-1aafe4c34411",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "d88534c9-0f1d-4fe1-994e-7bfafdc459bc"
+          ],
+          "portsOutOrder": [
+            "8f26c76d-f016-465a-a75d-bcc530d8520d"
+          ],
+          "actions": {
+            "actions": [
+              "message"
+            ],
+            "args": [
+              [
+                "You fail to pick the lock."
               ]
             ]
           }
