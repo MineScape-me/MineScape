@@ -1886,6 +1886,62 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "12fb2448-b6ed-4755-a7f7-7315cc7d35d4": {
+          "id": "12fb2448-b6ed-4755-a7f7-7315cc7d35d4",
+          "type": "default",
+          "selected": false,
+          "source": "ec0dfc5f-5813-4026-bc6f-ee02bfaa4a8e",
+          "sourcePort": "ed1bc5d5-f490-4839-b398-4dcb6be04516",
+          "target": "5bd27b7b-5e27-4420-984c-cfdc0be2f2cf",
+          "targetPort": "efc7587a-aec0-48e2-b34b-7433bfb464cc",
+          "points": [
+            {
+              "id": "b7784d95-9ca5-4800-a1fa-71229356aac9",
+              "type": "point",
+              "x": 950,
+              "y": 4398
+            },
+            {
+              "id": "012340be-feb4-440c-8e38-dc110d87ab84",
+              "type": "point",
+              "x": 1497,
+              "y": 4381
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "9922ed8b-0834-49c9-b6e1-bbc2ddd918d9": {
+          "id": "9922ed8b-0834-49c9-b6e1-bbc2ddd918d9",
+          "type": "default",
+          "selected": false,
+          "source": "c4cd8b07-99c8-43c0-9516-d2aa08468c69",
+          "sourcePort": "40b4c6b9-e5b8-4a7d-956f-866bc59ce38f",
+          "target": "5bd27b7b-5e27-4420-984c-cfdc0be2f2cf",
+          "targetPort": "efc7587a-aec0-48e2-b34b-7433bfb464cc",
+          "points": [
+            {
+              "id": "e53163fb-0371-4460-b9e2-ede0f4b9215d",
+              "type": "point",
+              "x": 1420,
+              "y": 4381
+            },
+            {
+              "id": "009a17d9-bfec-484d-b4ed-ef4c883890a7",
+              "type": "point",
+              "x": 1497,
+              "y": 4381
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -7056,7 +7112,9 @@
               "name": "out-17958127976911",
               "alignment": "right",
               "parentNode": "ec0dfc5f-5813-4026-bc6f-ee02bfaa4a8e",
-              "links": [],
+              "links": [
+                "12fb2448-b6ed-4755-a7f7-7315cc7d35d4"
+              ],
               "in": false,
               "label": "false"
             }
@@ -7118,7 +7176,9 @@
               "name": "out-1795812797692",
               "alignment": "right",
               "parentNode": "c4cd8b07-99c8-43c0-9516-d2aa08468c69",
-              "links": [],
+              "links": [
+                "9922ed8b-0834-49c9-b6e1-bbc2ddd918d9"
+              ],
               "in": false,
               "label": "❯"
             }
@@ -7143,6 +7203,58 @@
               [
                 "You have no reason to go down there yet."
               ]
+            ]
+          }
+        },
+        "5bd27b7b-5e27-4420-984c-cfdc0be2f2cf": {
+          "id": "5bd27b7b-5e27-4420-984c-cfdc0be2f2cf",
+          "type": "action",
+          "selected": false,
+          "x": 1510,
+          "y": 4350,
+          "ports": [
+            {
+              "id": "efc7587a-aec0-48e2-b34b-7433bfb464cc",
+              "type": "default",
+              "x": 1497,
+              "y": 4381,
+              "name": "in-1795812797692 ",
+              "alignment": "left",
+              "parentNode": "5bd27b7b-5e27-4420-984c-cfdc0be2f2cf",
+              "links": [
+                "12fb2448-b6ed-4755-a7f7-7315cc7d35d4",
+                "9922ed8b-0834-49c9-b6e1-bbc2ddd918d9"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "5f5bd6c1-575a-4fad-abe5-286bd9fab681",
+              "type": "default",
+              "x": 1890,
+              "y": 4381,
+              "name": "out-1795812797692",
+              "alignment": "right",
+              "parentNode": "5bd27b7b-5e27-4420-984c-cfdc0be2f2cf",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "efc7587a-aec0-48e2-b34b-7433bfb464cc"
+          ],
+          "portsOutOrder": [
+            "5f5bd6c1-575a-4fad-abe5-286bd9fab681"
+          ],
+          "actions": {
+            "actions": [
+              "endSilently"
+            ],
+            "args": [
+              []
             ]
           }
         }
