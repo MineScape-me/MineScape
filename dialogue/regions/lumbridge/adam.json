@@ -1725,9 +1725,14 @@
           ],
           "conditions": {
             "conditions": [
-              ""
+              "accountType"
             ],
-            "args": [],
+            "args": [
+              [
+                "!=",
+                "NORMAL"
+              ]
+            ],
             "ors": [
               false
             ],
@@ -1736,7 +1741,8 @@
             ]
           },
           "entityType": "PLAYER",
-          "equipment": {}
+          "equipment": {},
+          "notes": "The Ironman tutor: only Ironman accounts of any mode see him, as in OSRS since 3 November 2026. A normal account has nothing to do here: modes are chosen with Paul on Tutorial Island and groups formed on the Node."
         }
       }
     }
