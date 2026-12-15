@@ -2608,6 +2608,131 @@
           }
         }
       ]
+    },
+    "lost_chop": {
+      "id": "5bd095a8-10cc-48ef-b7d6-3247aebf5266",
+      "offsetX": 0,
+      "offsetY": -1,
+      "zoom": 100,
+      "gridSize": 0,
+      "layers": [
+        {
+          "id": "256f1183-b374-4bcb-a20d-b6b9be9d6f4a",
+          "type": "diagram-links",
+          "isSvg": true,
+          "transformed": true,
+          "models": {
+            "48a68b4d-c9a9-43a8-a1e8-2882daccf532": {
+              "id": "48a68b4d-c9a9-43a8-a1e8-2882daccf532",
+              "type": "default",
+              "selected": false,
+              "source": "72095436-0d86-411f-b357-d9751153d5c1",
+              "sourcePort": "2357ee34-d5f5-47e9-b577-38b36cae2cd7",
+              "target": "d6547caa-2ceb-42ef-b5b9-ac279b20209b",
+              "targetPort": "c9069caf-744c-4d62-a4ef-15e30c2cb3a0",
+              "points": [
+                {
+                  "id": "af83338b-1d60-4772-8141-eb39509a0263",
+                  "type": "point",
+                  "x": 133.296875,
+                  "y": 64.5
+                },
+                {
+                  "id": "5917d278-fa85-4613-864e-f9e42d34d390",
+                  "type": "point",
+                  "x": 189.5,
+                  "y": 65.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            }
+          }
+        },
+        {
+          "id": "2a841737-0778-4454-a12c-b46707a7a5da",
+          "type": "diagram-nodes",
+          "isSvg": false,
+          "transformed": true,
+          "models": {
+            "72095436-0d86-411f-b357-d9751153d5c1": {
+              "id": "72095436-0d86-411f-b357-d9751153d5c1",
+              "type": "start",
+              "x": 50,
+              "y": 50,
+              "ports": [
+                {
+                  "id": "2357ee34-d5f5-47e9-b577-38b36cae2cd7",
+                  "type": "default",
+                  "x": 125.796875,
+                  "y": 57,
+                  "name": "out-1657965811142",
+                  "alignment": "right",
+                  "parentNode": "72095436-0d86-411f-b357-d9751153d5c1",
+                  "links": [
+                    "48a68b4d-c9a9-43a8-a1e8-2882daccf532"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Start",
+              "color": "#16db26e6",
+              "portsInOrder": [],
+              "portsOutOrder": [
+                "2357ee34-d5f5-47e9-b577-38b36cae2cd7"
+              ]
+            },
+            "d6547caa-2ceb-42ef-b5b9-ac279b20209b": {
+              "id": "d6547caa-2ceb-42ef-b5b9-ac279b20209b",
+              "type": "dialogue",
+              "selected": false,
+              "x": 195,
+              "y": 27,
+              "ports": [
+                {
+                  "id": "c9069caf-744c-4d62-a4ef-15e30c2cb3a0",
+                  "type": "default",
+                  "x": 182,
+                  "y": 58,
+                  "name": "in-1657965812813 ",
+                  "alignment": "left",
+                  "parentNode": "d6547caa-2ceb-42ef-b5b9-ac279b20209b",
+                  "links": [
+                    "48a68b4d-c9a9-43a8-a1e8-2882daccf532"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "daeefceb-09d1-49f3-916f-3f947e1e2b26",
+                  "type": "default",
+                  "x": 621.375,
+                  "y": 58,
+                  "name": "out-1657965812813",
+                  "alignment": "right",
+                  "parentNode": "d6547caa-2ceb-42ef-b5b9-ac279b20209b",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Shamus",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "c9069caf-744c-4d62-a4ef-15e30c2cb3a0"
+              ],
+              "portsOutOrder": [
+                "daeefceb-09d1-49f3-916f-3f947e1e2b26"
+              ],
+              "text": "Hey! Yer big elephant! Don't go choppin' down me\nhouse, now!"
+            }
+          }
+        }
+      ]
     }
   }
 }
