@@ -430,6 +430,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "84b7b13a-15b3-4d63-9eab-e4edf4042735": {
+          "id": "84b7b13a-15b3-4d63-9eab-e4edf4042735",
+          "type": "default",
+          "selected": false,
+          "source": "2befd598-2409-4cc4-9045-9b649790db59",
+          "sourcePort": "a667b892-f2f7-46f8-9d07-14f45a48ead7",
+          "target": "f44ab86c-1ee4-45f4-8a9a-581b89b02d06",
+          "targetPort": "e80a5662-3f90-4f9a-9461-04726867accc",
+          "points": [
+            {
+              "id": "f5d9af06-2547-4d0a-9990-1d62ad3b71d5",
+              "type": "point",
+              "x": 480,
+              "y": 1201
+            },
+            {
+              "id": "47a46e47-87ad-47c3-9fc7-1246719e4ef3",
+              "type": "point",
+              "x": 557,
+              "y": 1201
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -1526,6 +1554,106 @@
             ],
             "negates": [
               false
+            ]
+          }
+        },
+        "2befd598-2409-4cc4-9045-9b649790db59": {
+          "id": "2befd598-2409-4cc4-9045-9b649790db59",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 1170,
+          "ports": [
+            {
+              "id": "a667b892-f2f7-46f8-9d07-14f45a48ead7",
+              "type": "default",
+              "x": 480,
+              "y": 1201,
+              "name": "out-1795814998757",
+              "alignment": "right",
+              "parentNode": "2befd598-2409-4cc4-9045-9b649790db59",
+              "links": [
+                "84b7b13a-15b3-4d63-9eab-e4edf4042735"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "a667b892-f2f7-46f8-9d07-14f45a48ead7"
+          ],
+          "locationType": "region",
+          "locations": [
+            "621, 69, -265, 0, 0",
+            "643, 73, -247, 0, 0"
+          ],
+          "notes": "DELRITH_STONE_CIRCLE (walk in: Denath summons Delrith, as clicking the stone table does; the action checks the quest step and says nothing otherwise)",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "f44ab86c-1ee4-45f4-8a9a-581b89b02d06": {
+          "id": "f44ab86c-1ee4-45f4-8a9a-581b89b02d06",
+          "type": "action",
+          "selected": false,
+          "x": 570,
+          "y": 1170,
+          "ports": [
+            {
+              "id": "e80a5662-3f90-4f9a-9461-04726867accc",
+              "type": "default",
+              "x": 557,
+              "y": 1201,
+              "name": "in-1795814998760 ",
+              "alignment": "left",
+              "parentNode": "f44ab86c-1ee4-45f4-8a9a-581b89b02d06",
+              "links": [
+                "84b7b13a-15b3-4d63-9eab-e4edf4042735"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "89ac45aa-aea6-4451-a84e-dc26d57ec68c",
+              "type": "default",
+              "x": 950,
+              "y": 1201,
+              "name": "out-1795814998760",
+              "alignment": "right",
+              "parentNode": "f44ab86c-1ee4-45f4-8a9a-581b89b02d06",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "e80a5662-3f90-4f9a-9461-04726867accc"
+          ],
+          "portsOutOrder": [
+            "89ac45aa-aea6-4451-a84e-dc26d57ec68c"
+          ],
+          "actions": {
+            "actions": [
+              "basicAction"
+            ],
+            "args": [
+              [
+                "DELRITH_STONE_CIRCLE_ENTER"
+              ]
             ]
           }
         }
