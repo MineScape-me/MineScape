@@ -1830,6 +1830,62 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "e4f0db5e-aa13-4e13-8a1d-f89df1de86d1": {
+          "id": "e4f0db5e-aa13-4e13-8a1d-f89df1de86d1",
+          "type": "default",
+          "selected": false,
+          "source": "ad3ed5c6-2daf-40bf-8a38-75c96b77eec2",
+          "sourcePort": "d9ae839e-b109-41c9-b0af-ba8119a90a49",
+          "target": "ec0dfc5f-5813-4026-bc6f-ee02bfaa4a8e",
+          "targetPort": "46e42098-9ebe-4b8d-a82a-6c1417a88e11",
+          "points": [
+            {
+              "id": "9878e819-c58d-4512-9557-ee149bcda0fb",
+              "type": "point",
+              "x": 480,
+              "y": 4381
+            },
+            {
+              "id": "ef61c00a-515c-45a5-b2e9-27c4b0b070e4",
+              "type": "point",
+              "x": 557,
+              "y": 4381
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "a4662b9f-a905-4471-92e3-6ffb3619c95d": {
+          "id": "a4662b9f-a905-4471-92e3-6ffb3619c95d",
+          "type": "default",
+          "selected": false,
+          "source": "ec0dfc5f-5813-4026-bc6f-ee02bfaa4a8e",
+          "sourcePort": "a9e5dd62-781c-4258-815d-9162c56a99b3",
+          "target": "c4cd8b07-99c8-43c0-9516-d2aa08468c69",
+          "targetPort": "fa343c69-20e7-4be0-8e59-7ed300aa34a4",
+          "points": [
+            {
+              "id": "05a836c1-9ade-4ac1-b7ed-98102acb2640",
+              "type": "point",
+              "x": 950,
+              "y": 4381
+            },
+            {
+              "id": "c0effc89-0060-4a64-8f8a-055ef5dd995e",
+              "type": "point",
+              "x": 1027,
+              "y": 4381
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -6906,6 +6962,186 @@
             "args": [
               [
                 "PIP_MONUMENT_7"
+              ]
+            ]
+          }
+        },
+        "ad3ed5c6-2daf-40bf-8a38-75c96b77eec2": {
+          "id": "ad3ed5c6-2daf-40bf-8a38-75c96b77eec2",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 4350,
+          "ports": [
+            {
+              "id": "d9ae839e-b109-41c9-b0af-ba8119a90a49",
+              "type": "default",
+              "x": 480,
+              "y": 4381,
+              "name": "out-1795812797689",
+              "alignment": "right",
+              "parentNode": "ad3ed5c6-2daf-40bf-8a38-75c96b77eec2",
+              "links": [
+                "e4f0db5e-aa13-4e13-8a1d-f89df1de86d1"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d9ae839e-b109-41c9-b0af-ba8119a90a49"
+          ],
+          "locationType": "region",
+          "locations": [
+            "1168, 72, -673, 0, 0",
+            "1168, 74, -673, 0, 0"
+          ],
+          "notes": "PIP_MAUSOLEUM_LADDER (walk in: the trapdoor's ladder down to the temple guardian, only once Priest in Peril is started)",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "ec0dfc5f-5813-4026-bc6f-ee02bfaa4a8e": {
+          "id": "ec0dfc5f-5813-4026-bc6f-ee02bfaa4a8e",
+          "type": "condition",
+          "selected": false,
+          "x": 570,
+          "y": 4350,
+          "ports": [
+            {
+              "id": "46e42098-9ebe-4b8d-a82a-6c1417a88e11",
+              "type": "default",
+              "x": 557,
+              "y": 4381,
+              "name": "in-1795812797691 ",
+              "alignment": "left",
+              "parentNode": "ec0dfc5f-5813-4026-bc6f-ee02bfaa4a8e",
+              "links": [
+                "e4f0db5e-aa13-4e13-8a1d-f89df1de86d1"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "a9e5dd62-781c-4258-815d-9162c56a99b3",
+              "type": "default",
+              "x": 950,
+              "y": 4381,
+              "name": "out-1795812797691",
+              "alignment": "right",
+              "parentNode": "ec0dfc5f-5813-4026-bc6f-ee02bfaa4a8e",
+              "links": [
+                "a4662b9f-a905-4471-92e3-6ffb3619c95d"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "ed1bc5d5-f490-4839-b398-4dcb6be04516",
+              "type": "default",
+              "x": 950,
+              "y": 4398,
+              "name": "out-17958127976911",
+              "alignment": "right",
+              "parentNode": "ec0dfc5f-5813-4026-bc6f-ee02bfaa4a8e",
+              "links": [],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "46e42098-9ebe-4b8d-a82a-6c1417a88e11"
+          ],
+          "portsOutOrder": [
+            "a9e5dd62-781c-4258-815d-9162c56a99b3",
+            "ed1bc5d5-f490-4839-b398-4dcb6be04516"
+          ],
+          "conditions": {
+            "conditions": [
+              "questStage"
+            ],
+            "args": [
+              [
+                "PRIEST_IN_PERIL",
+                "<",
+                "GETTING_STARTED"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "c4cd8b07-99c8-43c0-9516-d2aa08468c69": {
+          "id": "c4cd8b07-99c8-43c0-9516-d2aa08468c69",
+          "type": "action",
+          "selected": false,
+          "x": 1040,
+          "y": 4350,
+          "ports": [
+            {
+              "id": "fa343c69-20e7-4be0-8e59-7ed300aa34a4",
+              "type": "default",
+              "x": 1027,
+              "y": 4381,
+              "name": "in-1795812797692 ",
+              "alignment": "left",
+              "parentNode": "c4cd8b07-99c8-43c0-9516-d2aa08468c69",
+              "links": [
+                "a4662b9f-a905-4471-92e3-6ffb3619c95d"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "40b4c6b9-e5b8-4a7d-956f-866bc59ce38f",
+              "type": "default",
+              "x": 1420,
+              "y": 4381,
+              "name": "out-1795812797692",
+              "alignment": "right",
+              "parentNode": "c4cd8b07-99c8-43c0-9516-d2aa08468c69",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "fa343c69-20e7-4be0-8e59-7ed300aa34a4"
+          ],
+          "portsOutOrder": [
+            "40b4c6b9-e5b8-4a7d-956f-866bc59ce38f"
+          ],
+          "actions": {
+            "actions": [
+              "teleport",
+              "message"
+            ],
+            "args": [
+              [
+                "PRIEST_IN_PERIL_MAUSOLEUM_TRAPDOOR"
+              ],
+              [
+                "You have no reason to go down there yet."
               ]
             ]
           }
