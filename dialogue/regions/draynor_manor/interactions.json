@@ -2082,6 +2082,62 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "500ba011-4d62-4d1d-a450-70e2af90216a": {
+          "id": "500ba011-4d62-4d1d-a450-70e2af90216a",
+          "type": "default",
+          "selected": false,
+          "source": "cc4dd5d9-c752-48e3-b34e-878a7a5d4081",
+          "sourcePort": "2396caa7-449a-4ecd-b30c-e099dc6bf3d4",
+          "target": "aecc7745-d166-4fcd-9c78-9f3912af187f",
+          "targetPort": "77a6576f-0304-49a0-9c77-a98fe15041f3",
+          "points": [
+            {
+              "id": "53834621-d0e2-41cd-bcc8-a400bed61d58",
+              "type": "point",
+              "x": 287.0000111251044,
+              "y": 3897.9999816729537
+            },
+            {
+              "id": "05e05c97-66a7-4e6a-be9a-3ed9f9151120",
+              "type": "point",
+              "x": 556.9999445412973,
+              "y": 3897.9999705756527
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "b82ad083-3f27-4f75-b8ce-2da261fe96ab": {
+          "id": "b82ad083-3f27-4f75-b8ce-2da261fe96ab",
+          "type": "default",
+          "selected": false,
+          "source": "155c06ab-4019-43de-a4ff-32fce7fee7df",
+          "sourcePort": "e226d763-b549-4d13-9f57-b10ede249300",
+          "target": "3c4aed50-b5de-41cf-a2ba-7ab1e8940500",
+          "targetPort": "06155d5e-c65b-49c1-987a-b9d860eecad5",
+          "points": [
+            {
+              "id": "fe5eb325-a379-4a54-8637-f045393703ed",
+              "type": "point",
+              "x": 287.0000111251044,
+              "y": 4017.9999816729537
+            },
+            {
+              "id": "e8cc8605-cf7a-4027-943b-33ffe5bb9a01",
+              "type": "point",
+              "x": 556.9999445412973,
+              "y": 4017.9999705756527
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -8280,6 +8336,214 @@
             "args": [
               [
                 "NORTH"
+              ]
+            ]
+          }
+        },
+        "cc4dd5d9-c752-48e3-b34e-878a7a5d4081": {
+          "id": "cc4dd5d9-c752-48e3-b34e-878a7a5d4081",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 3870,
+          "ports": [
+            {
+              "id": "2396caa7-449a-4ecd-b30c-e099dc6bf3d4",
+              "type": "default",
+              "x": 287.0000111251044,
+              "y": 3897.9999816729537,
+              "name": "out-1796511317693",
+              "alignment": "right",
+              "parentNode": "cc4dd5d9-c752-48e3-b34e-878a7a5d4081",
+              "links": [
+                "500ba011-4d62-4d1d-a450-70e2af90216a"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "2396caa7-449a-4ecd-b30c-e099dc6bf3d4"
+          ],
+          "locationType": "area",
+          "locations": [
+            "238, 67, -227, 0, 0",
+            "238, 69, -224, 0, 0"
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "notes": "DRAYNOR_MANOR_BOOKCASE (search: the secret door to Ava's room and the basement ladder)"
+        },
+        "aecc7745-d166-4fcd-9c78-9f3912af187f": {
+          "id": "aecc7745-d166-4fcd-9c78-9f3912af187f",
+          "type": "action",
+          "selected": false,
+          "x": 570,
+          "y": 3870,
+          "ports": [
+            {
+              "id": "77a6576f-0304-49a0-9c77-a98fe15041f3",
+              "type": "default",
+              "x": 556.9999445412973,
+              "y": 3897.9999705756527,
+              "name": "in-1795812797749 ",
+              "alignment": "left",
+              "parentNode": "aecc7745-d166-4fcd-9c78-9f3912af187f",
+              "links": [
+                "500ba011-4d62-4d1d-a450-70e2af90216a"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "51e424ed-1347-44bc-b747-2a25429c5625",
+              "type": "default",
+              "x": 1006.2187833197063,
+              "y": 3897.9999705756527,
+              "name": "out-1795812797749",
+              "alignment": "right",
+              "parentNode": "aecc7745-d166-4fcd-9c78-9f3912af187f",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "77a6576f-0304-49a0-9c77-a98fe15041f3"
+          ],
+          "portsOutOrder": [
+            "51e424ed-1347-44bc-b747-2a25429c5625"
+          ],
+          "actions": {
+            "actions": [
+              "message",
+              "teleport"
+            ],
+            "args": [
+              [
+                "You search the bookcase and find a secret door."
+              ],
+              [
+                "DRAYNOR_MANOR_SECRET_ROOM_INSIDE"
+              ]
+            ]
+          }
+        },
+        "155c06ab-4019-43de-a4ff-32fce7fee7df": {
+          "id": "155c06ab-4019-43de-a4ff-32fce7fee7df",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 3990,
+          "ports": [
+            {
+              "id": "e226d763-b549-4d13-9f57-b10ede249300",
+              "type": "default",
+              "x": 287.0000111251044,
+              "y": 4017.9999816729537,
+              "name": "out-1796511317693",
+              "alignment": "right",
+              "parentNode": "155c06ab-4019-43de-a4ff-32fce7fee7df",
+              "links": [
+                "b82ad083-3f27-4f75-b8ce-2da261fe96ab"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "e226d763-b549-4d13-9f57-b10ede249300"
+          ],
+          "locationType": "area",
+          "locations": [
+            "236, 68, -222, 0, 0",
+            "236, 68, -222, 0, 0"
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "notes": "DRAYNOR_MANOR_SECRET_ROOM_LEVER (pull: the secret door opens back to the library)"
+        },
+        "3c4aed50-b5de-41cf-a2ba-7ab1e8940500": {
+          "id": "3c4aed50-b5de-41cf-a2ba-7ab1e8940500",
+          "type": "action",
+          "selected": false,
+          "x": 570,
+          "y": 3990,
+          "ports": [
+            {
+              "id": "06155d5e-c65b-49c1-987a-b9d860eecad5",
+              "type": "default",
+              "x": 556.9999445412973,
+              "y": 4017.9999705756527,
+              "name": "in-1795812797749 ",
+              "alignment": "left",
+              "parentNode": "3c4aed50-b5de-41cf-a2ba-7ab1e8940500",
+              "links": [
+                "b82ad083-3f27-4f75-b8ce-2da261fe96ab"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "a0c1af70-ed25-4085-bc72-9c14572e35d3",
+              "type": "default",
+              "x": 1006.2187833197063,
+              "y": 4017.9999705756527,
+              "name": "out-1795812797749",
+              "alignment": "right",
+              "parentNode": "3c4aed50-b5de-41cf-a2ba-7ab1e8940500",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "06155d5e-c65b-49c1-987a-b9d860eecad5"
+          ],
+          "portsOutOrder": [
+            "a0c1af70-ed25-4085-bc72-9c14572e35d3"
+          ],
+          "actions": {
+            "actions": [
+              "message",
+              "teleport"
+            ],
+            "args": [
+              [
+                "You pull the lever and the secret door opens."
+              ],
+              [
+                "DRAYNOR_MANOR_SECRET_ROOM_OUTSIDE"
               ]
             ]
           }
