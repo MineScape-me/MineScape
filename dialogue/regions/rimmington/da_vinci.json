@@ -1,0 +1,182 @@
+{
+  "id": "6bf708c8-e8fb-4395-87bf-4d171b8a5d14",
+  "offsetX": 0,
+  "offsetY": -9,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "06db3d33-eaad-46b2-b8d1-2247cc37309d",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "ce5ae0fb-0997-4104-b358-d03bd31fdce9": {
+          "id": "ce5ae0fb-0997-4104-b358-d03bd31fdce9",
+          "type": "default",
+          "selected": false,
+          "source": "124c1dd5-c701-42a9-b061-f144389dd420",
+          "sourcePort": "ccf86321-fb1b-4527-b8fd-b53d19c372a1",
+          "target": "6212e121-a405-4dc2-b414-0513c307e761",
+          "targetPort": "dd1053f9-a620-4f78-a8f2-a27dfef2aea7",
+          "points": [
+            {
+              "id": "b775a257-e6e2-4717-9ba8-78ba3f42c478",
+              "type": "point",
+              "x": 274.296875,
+              "y": 80.5
+            },
+            {
+              "id": "06fdcf0d-edaf-4c14-a0d7-12a51f31b97a",
+              "type": "point",
+              "x": 320.5,
+              "y": 81.5
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "fdb066d5-de73-4c96-8827-7199ed3f2a2b",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "124c1dd5-c701-42a9-b061-f144389dd420": {
+          "id": "124c1dd5-c701-42a9-b061-f144389dd420",
+          "type": "start",
+          "x": 191,
+          "y": 66,
+          "ports": [
+            {
+              "id": "ccf86321-fb1b-4527-b8fd-b53d19c372a1",
+              "type": "default",
+              "x": 266.796875,
+              "y": 73,
+              "name": "out-1654603834272",
+              "alignment": "right",
+              "parentNode": "124c1dd5-c701-42a9-b061-f144389dd420",
+              "links": [
+                "ce5ae0fb-0997-4104-b358-d03bd31fdce9"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "ccf86321-fb1b-4527-b8fd-b53d19c372a1"
+          ]
+        },
+        "6212e121-a405-4dc2-b414-0513c307e761": {
+          "id": "6212e121-a405-4dc2-b414-0513c307e761",
+          "type": "dialogue",
+          "selected": false,
+          "x": 326,
+          "y": 43,
+          "ports": [
+            {
+              "id": "dd1053f9-a620-4f78-a8f2-a27dfef2aea7",
+              "type": "default",
+              "x": 313,
+              "y": 74,
+              "name": "in-1654603835062 ",
+              "alignment": "left",
+              "parentNode": "6212e121-a405-4dc2-b414-0513c307e761",
+              "links": [
+                "ce5ae0fb-0997-4104-b358-d03bd31fdce9"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "6c4892d2-4942-4a6d-a175-0160a5f3c53d",
+              "type": "default",
+              "x": 774.359375,
+              "y": 74,
+              "name": "out-1654603835062",
+              "alignment": "right",
+              "parentNode": "6212e121-a405-4dc2-b414-0513c307e761",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Da Vinci",
+          "color": "#dd341e",
+          "portsInOrder": [
+            "dd1053f9-a620-4f78-a8f2-a27dfef2aea7"
+          ],
+          "portsOutOrder": [
+            "6c4892d2-4942-4a6d-a175-0160a5f3c53d"
+          ],
+          "text": "Bah! A great artist such as myself should not have to\nsuffer the HUMILIATION of spending time where the\nlikes of you wander everywhere!"
+        },
+        "d29d9c65-eeae-4283-8263-c5c80d6e3d4b": {
+          "id": "d29d9c65-eeae-4283-8263-c5c80d6e3d4b",
+          "type": "npc",
+          "selected": false,
+          "x": 151,
+          "y": -246,
+          "ports": [
+            {
+              "id": "bf877ffb-91f4-4e7b-a6bf-ac4bd85c0df7",
+              "type": "default",
+              "x": 543,
+              "y": -218,
+              "name": "out-1780218321881-55258",
+              "alignment": "right",
+              "parentNode": "d29d9c65-eeae-4283-8263-c5c80d6e3d4b",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Da Vinci",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "bf877ffb-91f4-4e7b-a6bf-ac4bd85c0df7"
+          ],
+          "locations": [
+            "-273.50, 67.00, 200.50, 90.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "DA_VINCI"
+              }
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {},
+          "notes": "Biohazard errand boy outside the chemist's house in Rimmington, round the fire: here before, during and after the quest (OSRS wiki)."
+        }
+      }
+    }
+  ]
+}

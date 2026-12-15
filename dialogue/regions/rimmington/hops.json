@@ -1,0 +1,182 @@
+{
+  "id": "33fd361a-cd11-4d6e-9abe-8c5b084b926f",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "31c91b54-a14a-4cc1-a49b-53e4df690255",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "e9ae3c45-33ad-442a-9669-dbe174c673a9": {
+          "id": "e9ae3c45-33ad-442a-9669-dbe174c673a9",
+          "type": "default",
+          "selected": false,
+          "source": "6a4904f9-a22c-4f8c-b7f9-369126b53b87",
+          "sourcePort": "5882121d-dbeb-40f7-aa95-ab6c300ccdaf",
+          "target": "de83ce9f-e4ab-4b8f-b986-2ba56f16a66b",
+          "targetPort": "f9a94ed6-2ea9-480c-87a2-8ca298c7cda9",
+          "points": [
+            {
+              "id": "f4445600-086d-45f4-a036-765bcc41fbbb",
+              "type": "point",
+              "x": 287.296875,
+              "y": 75.5
+            },
+            {
+              "id": "db4a0441-1dc4-4182-8441-935890f39c12",
+              "type": "point",
+              "x": 343.5,
+              "y": 77.5
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "ffed6c11-8055-48f0-a475-9a1bf0452523",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "6a4904f9-a22c-4f8c-b7f9-369126b53b87": {
+          "id": "6a4904f9-a22c-4f8c-b7f9-369126b53b87",
+          "type": "start",
+          "x": 204,
+          "y": 61,
+          "ports": [
+            {
+              "id": "5882121d-dbeb-40f7-aa95-ab6c300ccdaf",
+              "type": "default",
+              "x": 279.796875,
+              "y": 68,
+              "name": "out-1654604268706",
+              "alignment": "right",
+              "parentNode": "6a4904f9-a22c-4f8c-b7f9-369126b53b87",
+              "links": [
+                "e9ae3c45-33ad-442a-9669-dbe174c673a9"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "5882121d-dbeb-40f7-aa95-ab6c300ccdaf"
+          ]
+        },
+        "de83ce9f-e4ab-4b8f-b986-2ba56f16a66b": {
+          "id": "de83ce9f-e4ab-4b8f-b986-2ba56f16a66b",
+          "type": "dialogue",
+          "selected": true,
+          "x": 349,
+          "y": 39,
+          "ports": [
+            {
+              "id": "f9a94ed6-2ea9-480c-87a2-8ca298c7cda9",
+              "type": "default",
+              "x": 336,
+              "y": 70,
+              "name": "in-1654604269468 ",
+              "alignment": "left",
+              "parentNode": "de83ce9f-e4ab-4b8f-b986-2ba56f16a66b",
+              "links": [
+                "e9ae3c45-33ad-442a-9669-dbe174c673a9"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "ea89760e-d372-470f-b318-c98fd3d8128d",
+              "type": "default",
+              "x": 599.484375,
+              "y": 70,
+              "name": "out-1654604269468",
+              "alignment": "right",
+              "parentNode": "de83ce9f-e4ab-4b8f-b986-2ba56f16a66b",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Hops",
+          "color": "#dd341e",
+          "portsInOrder": [
+            "f9a94ed6-2ea9-480c-87a2-8ca298c7cda9"
+          ],
+          "portsOutOrder": [
+            "ea89760e-d372-470f-b318-c98fd3d8128d"
+          ],
+          "text": "Hops don't wanna talk now."
+        },
+        "cfa33f1a-81df-4e9f-8d18-c4c7ef52884a": {
+          "id": "cfa33f1a-81df-4e9f-8d18-c4c7ef52884a",
+          "type": "npc",
+          "selected": false,
+          "x": 164,
+          "y": -251,
+          "ports": [
+            {
+              "id": "1a9ab58c-accc-4e9d-b8a1-568eae4c6764",
+              "type": "default",
+              "x": 556,
+              "y": -223,
+              "name": "out-1780218322184-10441",
+              "alignment": "right",
+              "parentNode": "cfa33f1a-81df-4e9f-8d18-c4c7ef52884a",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Hops",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "1a9ab58c-accc-4e9d-b8a1-568eae4c6764"
+          ],
+          "locations": [
+            "-262.50, 67.00, 194.50, 90.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "HOPS"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {},
+          "notes": "Biohazard errand boy outside the chemist's house in Rimmington, round the fire: here before, during and after the quest (OSRS wiki)."
+        }
+      }
+    }
+  ]
+}

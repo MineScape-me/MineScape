@@ -146,9 +146,13 @@
           ],
           "conditions": {
             "conditions": [
-              ""
+              "basicCondition"
             ],
-            "args": [],
+            "args": [
+              [
+                "false"
+              ]
+            ],
             "ors": [
               false
             ],
@@ -157,7 +161,8 @@
             ]
           },
           "entityType": "PLAYER",
-          "equipment": {}
+          "equipment": {},
+          "notes": "Biohazard: Da Vinci, Chancy and Hops are only in Rimmington before the quest; the inn versions appear once it is started (OSRS wiki). Biohazard isn't in MineScape yet, so they are hidden from everyone; when it is added, replace this with questStage BIOHAZARD > its not-started stage."
         },
         "e1511e74-6180-44f4-901e-da7e1085e0ad": {
           "id": "e1511e74-6180-44f4-901e-da7e1085e0ad",

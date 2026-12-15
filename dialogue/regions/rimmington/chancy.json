@@ -1,0 +1,256 @@
+{
+  "id": "d4c6c941-445a-43f2-ab4e-b641641db06c",
+  "offsetX": 0,
+  "offsetY": -9,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "dfe1ca49-ed2a-46a3-8bb4-fd11bdea3596",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "423fb5ab-d761-4645-9e20-b6853eeeeaa7": {
+          "id": "423fb5ab-d761-4645-9e20-b6853eeeeaa7",
+          "type": "default",
+          "selected": false,
+          "source": "0008dd67-1bfd-4c6e-8acc-47a3bb62cb2f",
+          "sourcePort": "08980e76-877a-4fdb-aa14-d33efe74dd49",
+          "target": "fae07d08-75c2-43c1-9f74-50c59bf37016",
+          "targetPort": "ebcdd05d-0a2f-47c7-a0fa-76a03452a3bd",
+          "points": [
+            {
+              "id": "786a68cc-f946-434d-a74e-c71587514609",
+              "type": "point",
+              "x": 274.296875,
+              "y": 80.5
+            },
+            {
+              "id": "b348e4bc-7557-44c2-a101-95180a7d11b1",
+              "type": "point",
+              "x": 320.5,
+              "y": 81.5
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "5cd372c9-6604-4e10-b591-5c6f8b1841f9": {
+          "id": "5cd372c9-6604-4e10-b591-5c6f8b1841f9",
+          "type": "default",
+          "selected": false,
+          "source": "fae07d08-75c2-43c1-9f74-50c59bf37016",
+          "sourcePort": "cdacdea7-61d9-404d-8073-c76977a86294",
+          "target": "4aad64df-0455-4486-be2c-7cf0be6a10a1",
+          "targetPort": "1ee652f3-7a78-44a1-9e2e-1251aeee7c06",
+          "points": [
+            {
+              "id": "7b529d83-6172-4c95-8cd9-891fbff63181",
+              "type": "point",
+              "x": 488.703125,
+              "y": 81.5
+            },
+            {
+              "id": "6cddc8f5-974c-4fbc-a434-dcdcff8aabe4",
+              "type": "point",
+              "x": 316.5,
+              "y": 146.5
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "727a57fe-01e1-4cd4-8fe4-25977363ad68",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "0008dd67-1bfd-4c6e-8acc-47a3bb62cb2f": {
+          "id": "0008dd67-1bfd-4c6e-8acc-47a3bb62cb2f",
+          "type": "start",
+          "x": 191,
+          "y": 66,
+          "ports": [
+            {
+              "id": "08980e76-877a-4fdb-aa14-d33efe74dd49",
+              "type": "default",
+              "x": 266.796875,
+              "y": 73,
+              "name": "out-1654603834272",
+              "alignment": "right",
+              "parentNode": "0008dd67-1bfd-4c6e-8acc-47a3bb62cb2f",
+              "links": [
+                "423fb5ab-d761-4645-9e20-b6853eeeeaa7"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "08980e76-877a-4fdb-aa14-d33efe74dd49"
+          ]
+        },
+        "0793aa2e-a62b-4c57-95c3-3bed9768f92d": {
+          "id": "0793aa2e-a62b-4c57-95c3-3bed9768f92d",
+          "type": "npc",
+          "selected": false,
+          "x": -289,
+          "y": 66,
+          "ports": [
+            {
+              "id": "ea8d00e3-f41e-4674-bb58-f86f3797f0e6",
+              "type": "default",
+              "x": -4.125,
+              "y": 94,
+              "name": "out-1796079078542-72494",
+              "alignment": "right",
+              "parentNode": "0793aa2e-a62b-4c57-95c3-3bed9768f92d",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Chancy",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "ea8d00e3-f41e-4674-bb58-f86f3797f0e6"
+          ],
+          "locations": [
+            "-269.50, 67.00, 189.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "lookclose",
+              "args": {}
+            },
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "CHANCY"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {},
+          "notes": "Biohazard errand boy outside the chemist's house in Rimmington, round the fire: here before, during and after the quest (OSRS wiki)."
+        },
+        "fae07d08-75c2-43c1-9f74-50c59bf37016": {
+          "id": "fae07d08-75c2-43c1-9f74-50c59bf37016",
+          "type": "dialogue",
+          "selected": false,
+          "x": 326,
+          "y": 43,
+          "ports": [
+            {
+              "id": "ebcdd05d-0a2f-47c7-a0fa-76a03452a3bd",
+              "type": "default",
+              "x": 313,
+              "y": 74,
+              "name": "in-1654603835062 ",
+              "alignment": "left",
+              "parentNode": "fae07d08-75c2-43c1-9f74-50c59bf37016",
+              "links": [
+                "423fb5ab-d761-4645-9e20-b6853eeeeaa7"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "cdacdea7-61d9-404d-8073-c76977a86294",
+              "type": "default",
+              "x": 481.203125,
+              "y": 74,
+              "name": "out-1654603835062",
+              "alignment": "right",
+              "parentNode": "fae07d08-75c2-43c1-9f74-50c59bf37016",
+              "links": [
+                "5cd372c9-6604-4e10-b591-5c6f8b1841f9"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341e",
+          "portsInOrder": [
+            "ebcdd05d-0a2f-47c7-a0fa-76a03452a3bd"
+          ],
+          "portsOutOrder": [
+            "cdacdea7-61d9-404d-8073-c76977a86294"
+          ],
+          "text": "Hello! Playing solitaire?"
+        },
+        "4aad64df-0455-4486-be2c-7cf0be6a10a1": {
+          "id": "4aad64df-0455-4486-be2c-7cf0be6a10a1",
+          "type": "dialogue",
+          "selected": true,
+          "x": 322,
+          "y": 108,
+          "ports": [
+            {
+              "id": "1ee652f3-7a78-44a1-9e2e-1251aeee7c06",
+              "type": "default",
+              "x": 309,
+              "y": 139,
+              "name": "in-1654603835062 ",
+              "alignment": "left",
+              "parentNode": "4aad64df-0455-4486-be2c-7cf0be6a10a1",
+              "links": [
+                "5cd372c9-6604-4e10-b591-5c6f8b1841f9"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "747402ac-b88d-4d5a-96c2-9811dab7ad5d",
+              "type": "default",
+              "x": 719.0625,
+              "y": 139,
+              "name": "out-1654603835062",
+              "alignment": "right",
+              "parentNode": "4aad64df-0455-4486-be2c-7cf0be6a10a1",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Chancy",
+          "color": "#dd341e",
+          "portsInOrder": [
+            "1ee652f3-7a78-44a1-9e2e-1251aeee7c06"
+          ],
+          "portsOutOrder": [
+            "747402ac-b88d-4d5a-96c2-9811dab7ad5d"
+          ],
+          "text": "Hush - I'm trying to perfect the art of dealing off the\nbottom of the deck."
+        }
+      }
+    }
+  ]
+}
