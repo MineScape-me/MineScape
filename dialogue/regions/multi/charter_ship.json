@@ -3077,6 +3077,70 @@
           },
           "entityType": "PLAYER",
           "equipment": {}
+        },
+        "f27e15de-dbc7-4744-b7cf-9155d46902a5": {
+          "id": "f27e15de-dbc7-4744-b7cf-9155d46902a5",
+          "type": "npc",
+          "selected": false,
+          "x": -1622.627256119841,
+          "y": 293.09911094872746,
+          "ports": [
+            {
+              "id": "79947d00-840d-4e7f-bc11-1212ace7766a",
+              "type": "default",
+              "x": -1262.6354044348402,
+              "y": 321.0937157443252,
+              "name": "out-1780218322653-31366",
+              "alignment": "right",
+              "parentNode": "f27e15de-dbc7-4744-b7cf-9155d46902a5",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eTrader Crewmember",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "79947d00-840d-4e7f-bc11-1212ace7766a"
+          ],
+          "locations": [
+            "-780.50, 67.00, 139.50, 180.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "CHARTER_CREWMEMBER_4"
+              }
+            },
+            {
+              "trait": "chartershiptrait",
+              "args": {
+                "ship": "BRIMHAVEN"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "HEAD": "BLUE_TOP_HAT"
+          }
         }
       }
     }
