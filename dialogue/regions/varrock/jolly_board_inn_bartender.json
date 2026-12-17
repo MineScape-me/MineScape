@@ -151,34 +151,6 @@
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
         },
-        "371ef745-f6f7-475c-b0a4-af223c1000c5": {
-          "id": "371ef745-f6f7-475c-b0a4-af223c1000c5",
-          "type": "default",
-          "selected": false,
-          "source": "7cfe9601-6540-4a1b-82aa-3a1f8c06999c",
-          "sourcePort": "567294c1-5169-4c84-b7f5-e4ae3edec946",
-          "target": "cb6af750-7cd5-404e-9aae-58a2fc18415d",
-          "targetPort": "11cd80fa-c530-4a45-a146-b21b0ddbc45f",
-          "points": [
-            {
-              "id": "a9198575-4305-455c-8e0d-f924096af952",
-              "type": "point",
-              "x": 967.90625,
-              "y": 429.5
-            },
-            {
-              "id": "89466a79-aa02-4ed1-8490-0063af7629ac",
-              "type": "point",
-              "x": 307.5,
-              "y": 208.5
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
         "b6662198-7b06-4a3c-a392-2e7320dad336": {
           "id": "b6662198-7b06-4a3c-a392-2e7320dad336",
           "type": "default",
@@ -430,6 +402,90 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "9aaa1d23-d2d5-4671-94e2-d015901f2c54": {
+          "id": "9aaa1d23-d2d5-4671-94e2-d015901f2c54",
+          "type": "default",
+          "selected": false,
+          "source": "7cfe9601-6540-4a1b-82aa-3a1f8c06999c",
+          "sourcePort": "567294c1-5169-4c84-b7f5-e4ae3edec946",
+          "target": "e7302c0c-ad8c-4023-a007-a0f019b4b282",
+          "targetPort": "14a9e872-962d-48f6-b6e2-1cee914388c1",
+          "points": [
+            {
+              "id": "d6599d0a-8af4-4cf1-a0d6-26520fca3abf",
+              "type": "point",
+              "x": 973.40625,
+              "y": 422
+            },
+            {
+              "id": "4ce3f3fe-0a23-4dc3-8329-bb5cfc1d7453",
+              "type": "point",
+              "x": 387.5,
+              "y": 930
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "853a3534-3dfd-470c-8c39-90809f21b0c1": {
+          "id": "853a3534-3dfd-470c-8c39-90809f21b0c1",
+          "type": "default",
+          "selected": false,
+          "source": "e7302c0c-ad8c-4023-a007-a0f019b4b282",
+          "sourcePort": "9fdcff2c-d673-4ffb-8d99-fa47d538e26d",
+          "target": "a6244d75-829b-4833-ba6d-8915ba5b5fd5",
+          "targetPort": "f727addf-6e23-42ad-ad4c-5e3f500964ee",
+          "points": [
+            {
+              "id": "09e7f47d-3d03-4c91-9928-5bf09700f1c3",
+              "type": "point",
+              "x": 833,
+              "y": 930
+            },
+            {
+              "id": "8c96a24f-bf6b-408d-812f-677bf9e23cf7",
+              "type": "point",
+              "x": -3.5,
+              "y": 312
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "51698f09-3376-4775-b917-7550f67d65a7": {
+          "id": "51698f09-3376-4775-b917-7550f67d65a7",
+          "type": "default",
+          "selected": false,
+          "source": "e7302c0c-ad8c-4023-a007-a0f019b4b282",
+          "sourcePort": "f197d2e3-5248-49fe-bd2e-f556c874107b",
+          "target": "918e9e43-137a-4535-96bf-3988f805884c",
+          "targetPort": "a705b258-7918-4a05-b938-aa9c6f7a03ae",
+          "points": [
+            {
+              "id": "d13baa19-6f0b-4f41-92ac-adb6953f842e",
+              "type": "point",
+              "x": 833,
+              "y": 947
+            },
+            {
+              "id": "c9d29e28-46e3-45e9-a8da-a0c8faf00e1f",
+              "type": "point",
+              "x": 306.5,
+              "y": 442
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -575,8 +631,7 @@
               "alignment": "left",
               "parentNode": "cb6af750-7cd5-404e-9aae-58a2fc18415d",
               "links": [
-                "ebdf2bae-afd6-46ac-bcd0-1b0823c01dbf",
-                "371ef745-f6f7-475c-b0a4-af223c1000c5"
+                "ebdf2bae-afd6-46ac-bcd0-1b0823c01dbf"
               ],
               "in": true,
               "label": "❯"
@@ -688,7 +743,7 @@
               "alignment": "right",
               "parentNode": "7cfe9601-6540-4a1b-82aa-3a1f8c06999c",
               "links": [
-                "371ef745-f6f7-475c-b0a4-af223c1000c5"
+                "9aaa1d23-d2d5-4671-94e2-d015901f2c54"
               ],
               "in": false,
               "label": "❯"
@@ -766,7 +821,8 @@
               "alignment": "left",
               "parentNode": "918e9e43-137a-4535-96bf-3988f805884c",
               "links": [
-                "b6662198-7b06-4a3c-a392-2e7320dad336"
+                "b6662198-7b06-4a3c-a392-2e7320dad336",
+                "51698f09-3376-4775-b917-7550f67d65a7"
               ],
               "in": true,
               "label": "❯"
@@ -856,7 +912,8 @@
               "alignment": "left",
               "parentNode": "a6244d75-829b-4833-ba6d-8915ba5b5fd5",
               "links": [
-                "91724407-5d89-4899-ad9b-ae4a202ae2dd"
+                "91724407-5d89-4899-ad9b-ae4a202ae2dd",
+                "853a3534-3dfd-470c-8c39-90809f21b0c1"
               ],
               "in": true,
               "label": "❯"
@@ -1233,7 +1290,7 @@
             {
               "trait": "skintrait",
               "args": {
-                "skin": "BARTENDER_BMI"
+                "skin": "BARTENDER_DANCING_DONKEY_INN"
               }
             },
             {
@@ -1255,6 +1312,93 @@
           },
           "entityType": "PLAYER",
           "equipment": {}
+        },
+        "e7302c0c-ad8c-4023-a007-a0f019b4b282": {
+          "id": "e7302c0c-ad8c-4023-a007-a0f019b4b282",
+          "type": "option",
+          "selected": false,
+          "x": 400,
+          "y": 899,
+          "ports": [
+            {
+              "id": "14a9e872-962d-48f6-b6e2-1cee914388c1",
+              "type": "default",
+              "x": 387,
+              "y": 930,
+              "name": "in-1797447526957 ",
+              "alignment": "left",
+              "parentNode": "e7302c0c-ad8c-4023-a007-a0f019b4b282",
+              "links": [
+                "9aaa1d23-d2d5-4671-94e2-d015901f2c54"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "9fdcff2c-d673-4ffb-8d99-fa47d538e26d",
+              "type": "default",
+              "x": 820,
+              "y": 930,
+              "name": "out-1797447526957",
+              "alignment": "right",
+              "parentNode": "e7302c0c-ad8c-4023-a007-a0f019b4b282",
+              "links": [
+                "853a3534-3dfd-470c-8c39-90809f21b0c1"
+              ],
+              "in": false,
+              "label": "❯"
+            },
+            {
+              "id": "f197d2e3-5248-49fe-bd2e-f556c874107b",
+              "type": "default",
+              "x": 820,
+              "y": 947,
+              "name": "out-17974475269571",
+              "alignment": "right",
+              "parentNode": "e7302c0c-ad8c-4023-a007-a0f019b4b282",
+              "links": [
+                "51698f09-3376-4775-b917-7550f67d65a7"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Select an option.",
+          "portsInOrder": [
+            "14a9e872-962d-48f6-b6e2-1cee914388c1"
+          ],
+          "portsOutOrder": [
+            "9fdcff2c-d673-4ffb-8d99-fa47d538e26d",
+            "f197d2e3-5248-49fe-bd2e-f556c874107b"
+          ],
+          "options": [
+            {
+              "conditions": [
+                ""
+              ],
+              "args": [],
+              "ors": [
+                false
+              ],
+              "negates": [
+                false
+              ],
+              "text": "Yes please!"
+            },
+            {
+              "conditions": [
+                ""
+              ],
+              "args": [],
+              "ors": [
+                false
+              ],
+              "negates": [
+                false
+              ],
+              "text": "No thanks."
+            }
+          ]
         }
       }
     }

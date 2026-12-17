@@ -94,6 +94,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "9f6954a8-8468-4620-ac7d-1bae8377f88d": {
+          "id": "9f6954a8-8468-4620-ac7d-1bae8377f88d",
+          "type": "default",
+          "selected": false,
+          "source": "9c6b3489-b9a1-4bc1-b3cf-d4efdf24cb32",
+          "sourcePort": "4347e61d-ce15-422f-a792-8c06009cfcfd",
+          "target": "094b8822-7b34-46c0-9520-b749a0f3e804",
+          "targetPort": "ebf81c08-0c07-4b7a-9c61-f3e4d09f7c61",
+          "points": [
+            {
+              "id": "c77f646d-fd51-4df9-9a49-f3fcc8df4791",
+              "type": "point",
+              "x": 833,
+              "y": 419
+            },
+            {
+              "id": "6365b6e6-cc78-46e3-a6d9-055aa3b678b8",
+              "type": "point",
+              "x": 387.5,
+              "y": 489
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -147,7 +175,7 @@
           "portsOutOrder": [
             "047fde5d-eedd-4380-b715-63ffbedaef27"
           ],
-          "text": "What?"
+          "text": "What do you want?"
         },
         "44c66219-11fe-4344-81aa-139fa8bde6a4": {
           "id": "44c66219-11fe-4344-81aa-139fa8bde6a4",
@@ -266,7 +294,7 @@
           "portsOutOrder": [
             "da0e3e32-dbcb-4fa4-8407-0008b7986a0f"
           ],
-          "text": "Actually I've got no time for this. I don't want to talk\nto you."
+          "text": "Actually, I've got no time for this. I don't want to talk\nto you."
         },
         "2b172d97-1e01-4332-9ca8-f6716de7771d": {
           "id": "2b172d97-1e01-4332-9ca8-f6716de7771d",
@@ -288,7 +316,7 @@
               "label": "❯"
             }
           ],
-          "title": "Hooknoosed Jack",
+          "title": "Hooknosed Jack",
           "color": "#6e4b1e",
           "portsInOrder": [],
           "portsOutOrder": [
@@ -323,6 +351,97 @@
           },
           "entityType": "PLAYER",
           "equipment": {}
+        },
+        "9c6b3489-b9a1-4bc1-b3cf-d4efdf24cb32": {
+          "id": "9c6b3489-b9a1-4bc1-b3cf-d4efdf24cb32",
+          "type": "location",
+          "selected": false,
+          "x": 400,
+          "y": 388,
+          "ports": [
+            {
+              "id": "4347e61d-ce15-422f-a792-8c06009cfcfd",
+              "type": "default",
+              "x": 820,
+              "y": 419,
+              "name": "out-1797447512963",
+              "alignment": "right",
+              "parentNode": "9c6b3489-b9a1-4bc1-b3cf-d4efdf24cb32",
+              "links": [
+                "9f6954a8-8468-4620-ac7d-1bae8377f88d"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "4347e61d-ce15-422f-a792-8c06009cfcfd"
+          ],
+          "locationType": "area",
+          "locations": [
+            "750, 68, -352, 0, 0",
+            "751, 68, -351, 0, 0"
+          ],
+          "notes": "The manhole beside Hooknosed Jack (iron trapdoors 750-751, 68, -352 to -351): the way to the rat pits, closed without Ratcatchers",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "094b8822-7b34-46c0-9520-b749a0f3e804": {
+          "id": "094b8822-7b34-46c0-9520-b749a0f3e804",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 458,
+          "ports": [
+            {
+              "id": "ebf81c08-0c07-4b7a-9c61-f3e4d09f7c61",
+              "type": "default",
+              "x": 387,
+              "y": 489,
+              "name": "in-1797447512964 ",
+              "alignment": "left",
+              "parentNode": "094b8822-7b34-46c0-9520-b749a0f3e804",
+              "links": [
+                "9f6954a8-8468-4620-ac7d-1bae8377f88d"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "08410e38-3791-40d3-9b23-ef657ae020e1",
+              "type": "default",
+              "x": 820,
+              "y": 489,
+              "name": "out-1797447512964",
+              "alignment": "right",
+              "parentNode": "094b8822-7b34-46c0-9520-b749a0f3e804",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Hooknosed Jack",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "ebf81c08-0c07-4b7a-9c61-f3e4d09f7c61"
+          ],
+          "portsOutOrder": [
+            "08410e38-3791-40d3-9b23-ef657ae020e1"
+          ],
+          "text": "Step away from that manhole, you've no business down\nthere."
         }
       }
     }

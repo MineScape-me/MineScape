@@ -103,6 +103,66 @@
           },
           "entityType": "PLAYER",
           "equipment": {}
+        },
+        "58655a51-0946-4c29-be98-d1fd4123b2bd": {
+          "id": "58655a51-0946-4c29-be98-d1fd4123b2bd",
+          "type": "npc",
+          "selected": false,
+          "x": 137,
+          "y": 172,
+          "ports": [
+            {
+              "id": "f8f1ca7d-c9db-4119-a10c-ecdae31d0c98",
+              "type": "default",
+              "x": 439.140625,
+              "y": 80,
+              "name": "out-1780263707262-76731",
+              "alignment": "right",
+              "parentNode": "58655a51-0946-4c29-be98-d1fd4123b2bd",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&6Banker",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "f8f1ca7d-c9db-4119-a10c-ecdae31d0c98"
+          ],
+          "locations": [
+            "393.01, 69.00, -498.48, 26.63, -2.88"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "FEMALE_BANKER"
+              }
+            },
+            {
+              "trait": "cookingguildbanktrait",
+              "args": {}
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
         }
       }
     }

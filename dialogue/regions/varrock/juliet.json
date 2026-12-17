@@ -262,6 +262,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "cc719871-576d-4552-acae-65aa37bbe79c": {
+          "id": "cc719871-576d-4552-acae-65aa37bbe79c",
+          "type": "default",
+          "selected": false,
+          "source": "978bf394-5ade-4fcd-ab3e-7e5daa4ca637",
+          "sourcePort": "482f716f-6661-47c2-9449-046b7d1a34ce",
+          "target": "8a0185bf-1c95-43a2-8b6e-fed94b771ada",
+          "targetPort": "d16dee6c-1266-4e62-b00a-2b7055207d47",
+          "points": [
+            {
+              "id": "7fb2a2f2-3cff-4437-accd-7dafe2cd80f2",
+              "type": "point",
+              "x": 513.609375,
+              "y": 207
+            },
+            {
+              "id": "f67e6698-084a-4c6a-8b61-6b0cd482d379",
+              "type": "point",
+              "x": 387.5,
+              "y": 482
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -452,7 +480,9 @@
               "name": "out-16707224310319",
               "alignment": "right",
               "parentNode": "978bf394-5ade-4fcd-ab3e-7e5daa4ca637",
-              "links": [],
+              "links": [
+                "cc719871-576d-4552-acae-65aa37bbe79c"
+              ],
               "in": false,
               "label": "FINISHED"
             }
@@ -677,6 +707,7 @@
           ],
           "conditions": {
             "conditions": [
+              "questStage",
               "questStage"
             ],
             "args": [
@@ -684,17 +715,54 @@
                 "ROMEO_AND_JULIET",
                 "<",
                 "CRYPT"
+              ],
+              [
+                "ROMEO_AND_JULIET",
+                "==",
+                "FINISHED"
               ]
             ],
             "ors": [
-              false
+              false,
+              true
             ],
             "negates": [
+              false,
               false
             ]
           },
           "entityType": "PLAYER",
           "equipment": {}
+        },
+        "8a0185bf-1c95-43a2-8b6e-fed94b771ada": {
+          "id": "8a0185bf-1c95-43a2-8b6e-fed94b771ada",
+          "type": "tree",
+          "selected": false,
+          "x": 400,
+          "y": 451,
+          "ports": [
+            {
+              "id": "d16dee6c-1266-4e62-b00a-2b7055207d47",
+              "type": "default",
+              "x": 387,
+              "y": 482,
+              "name": "in-1797447550234 ",
+              "alignment": "left",
+              "parentNode": "8a0185bf-1c95-43a2-8b6e-fed94b771ada",
+              "links": [
+                "cc719871-576d-4552-acae-65aa37bbe79c"
+              ],
+              "in": true,
+              "label": "❯"
+            }
+          ],
+          "title": "Tree",
+          "portsInOrder": [
+            "d16dee6c-1266-4e62-b00a-2b7055207d47"
+          ],
+          "portsOutOrder": [],
+          "tree": "romeo_after",
+          "start": "Start"
         }
       }
     }
@@ -2220,7 +2288,7 @@
               "portsOutOrder": [
                 "d64b4086-d2f3-41ab-90e4-d6726f8222f7"
               ],
-              "text": "Oh, he's so lovely...in his own soppy and confused way.\nYou should spot him easily! He's usually fending off the\nadvances of the Varrockian market women. Are you\nsure I couldn't persuade you to deliver my itsy bitsty"
+              "text": "Oh, he's so lovely...in his own soppy and confused way.\nYou should spot him easily! He's usually fending off the\nadvances of the Varrockian market women. Are you\nsure I couldn't persuade you to deliver my itsy bitsy"
             },
             "d23a7a51-2e3f-46d0-8a2e-ebcdf7466ed7": {
               "id": "d23a7a51-2e3f-46d0-8a2e-ebcdf7466ed7",
@@ -6891,6 +6959,354 @@
                   ]
                 ]
               }
+            }
+          }
+        }
+      ]
+    },
+    "romeo_after": {
+      "id": "2e8859b7-5bcf-4784-bc8f-9d8e1ad9dbd5",
+      "offsetX": 0,
+      "offsetY": 0,
+      "zoom": 100,
+      "gridSize": 0,
+      "layers": [
+        {
+          "id": "32b7e20f-541e-4c3d-8dac-c861f310e549",
+          "type": "diagram-links",
+          "isSvg": true,
+          "transformed": true,
+          "models": {
+            "331bdc35-e349-4cb8-88d3-3fecaae7b734": {
+              "id": "331bdc35-e349-4cb8-88d3-3fecaae7b734",
+              "type": "default",
+              "selected": false,
+              "source": "717c28d0-f301-4c4f-9c69-a8d0bfd68b7e",
+              "sourcePort": "4e54260c-71b1-496b-bf3b-4f8b87d445fe",
+              "target": "d381747c-a526-4202-9ae1-da98ce1af055",
+              "targetPort": "03a884a7-22b4-479e-a98e-f63dffd2d587",
+              "points": [
+                {
+                  "id": "d3e4940a-a68d-4f30-a6ee-6fbec36f6ff7",
+                  "type": "point",
+                  "x": 833,
+                  "y": 101
+                },
+                {
+                  "id": "c6d92793-d52a-4815-a2f1-91f13b85538f",
+                  "type": "point",
+                  "x": 387.5,
+                  "y": 171
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "3e68fbaa-352c-4332-9098-9e87be2c6f96": {
+              "id": "3e68fbaa-352c-4332-9098-9e87be2c6f96",
+              "type": "default",
+              "selected": false,
+              "source": "d381747c-a526-4202-9ae1-da98ce1af055",
+              "sourcePort": "7b9121e0-9149-45a1-a7ed-1f3f9824e9f1",
+              "target": "18d4ee58-3bbd-4745-ba8f-4c299ffbc0d5",
+              "targetPort": "b460dd6d-b712-4b52-93cf-bf713403c817",
+              "points": [
+                {
+                  "id": "952a60ac-8f89-402f-9f38-413a0372e965",
+                  "type": "point",
+                  "x": 833,
+                  "y": 171
+                },
+                {
+                  "id": "3ae248f6-6198-4e7d-abfa-5e3e5960a206",
+                  "type": "point",
+                  "x": 387.5,
+                  "y": 241
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "b261af9d-35de-4b67-b8d3-85d25408ec45": {
+              "id": "b261af9d-35de-4b67-b8d3-85d25408ec45",
+              "type": "default",
+              "selected": false,
+              "source": "18d4ee58-3bbd-4745-ba8f-4c299ffbc0d5",
+              "sourcePort": "8a5f6632-8a99-4a29-b109-cd804664118e",
+              "target": "236d9b18-ad55-4a64-9004-55fc1d60a547",
+              "targetPort": "be33006d-7ab3-46cd-8a45-412b12deccf5",
+              "points": [
+                {
+                  "id": "72f11dbd-920d-4d96-af13-3d94f295eee6",
+                  "type": "point",
+                  "x": 833,
+                  "y": 241
+                },
+                {
+                  "id": "e307b68e-2e5f-457d-ad9a-d22298f430bb",
+                  "type": "point",
+                  "x": 387.5,
+                  "y": 311
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "9e285f79-8892-4ba4-ba26-b2166f36ca70": {
+              "id": "9e285f79-8892-4ba4-ba26-b2166f36ca70",
+              "type": "default",
+              "selected": false,
+              "source": "236d9b18-ad55-4a64-9004-55fc1d60a547",
+              "sourcePort": "4c75ee46-7984-4f0e-b5d1-71d7e1f4e727",
+              "target": "088aa32a-7a7d-455f-8ef5-c730632b6315",
+              "targetPort": "42fa379d-f1fd-45c7-8a5a-dbec9f5eef87",
+              "points": [
+                {
+                  "id": "bf47c492-fabc-463e-8d21-37cbfd51cd18",
+                  "type": "point",
+                  "x": 833,
+                  "y": 311
+                },
+                {
+                  "id": "c522c93f-7c74-44cf-8035-78dd1660bf71",
+                  "type": "point",
+                  "x": 387.5,
+                  "y": 381
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            }
+          }
+        },
+        {
+          "id": "14ded332-e6ea-4517-b9bd-156375e9050d",
+          "type": "diagram-nodes",
+          "isSvg": false,
+          "transformed": true,
+          "models": {
+            "717c28d0-f301-4c4f-9c69-a8d0bfd68b7e": {
+              "id": "717c28d0-f301-4c4f-9c69-a8d0bfd68b7e",
+              "type": "start",
+              "selected": false,
+              "x": 400,
+              "y": 70,
+              "ports": [
+                {
+                  "id": "4e54260c-71b1-496b-bf3b-4f8b87d445fe",
+                  "type": "default",
+                  "x": 820,
+                  "y": 101,
+                  "name": "out-1797447550235",
+                  "alignment": "right",
+                  "parentNode": "717c28d0-f301-4c4f-9c69-a8d0bfd68b7e",
+                  "links": [
+                    "331bdc35-e349-4cb8-88d3-3fecaae7b734"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Start",
+              "color": "#16db26e6",
+              "portsInOrder": [],
+              "portsOutOrder": [
+                "4e54260c-71b1-496b-bf3b-4f8b87d445fe"
+              ]
+            },
+            "d381747c-a526-4202-9ae1-da98ce1af055": {
+              "id": "d381747c-a526-4202-9ae1-da98ce1af055",
+              "type": "dialogue",
+              "selected": false,
+              "x": 400,
+              "y": 140,
+              "ports": [
+                {
+                  "id": "03a884a7-22b4-479e-a98e-f63dffd2d587",
+                  "type": "default",
+                  "x": 387,
+                  "y": 171,
+                  "name": "in-1797447550236 ",
+                  "alignment": "left",
+                  "parentNode": "d381747c-a526-4202-9ae1-da98ce1af055",
+                  "links": [
+                    "331bdc35-e349-4cb8-88d3-3fecaae7b734"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "7b9121e0-9149-45a1-a7ed-1f3f9824e9f1",
+                  "type": "default",
+                  "x": 820,
+                  "y": 171,
+                  "name": "out-1797447550236",
+                  "alignment": "right",
+                  "parentNode": "d381747c-a526-4202-9ae1-da98ce1af055",
+                  "links": [
+                    "3e68fbaa-352c-4332-9098-9e87be2c6f96"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Juliet",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "03a884a7-22b4-479e-a98e-f63dffd2d587"
+              ],
+              "portsOutOrder": [
+                "7b9121e0-9149-45a1-a7ed-1f3f9824e9f1"
+              ],
+              "text": "I sat in that cold crypt for ages waiting for Romeo."
+            },
+            "18d4ee58-3bbd-4745-ba8f-4c299ffbc0d5": {
+              "id": "18d4ee58-3bbd-4745-ba8f-4c299ffbc0d5",
+              "type": "dialogue",
+              "selected": false,
+              "x": 400,
+              "y": 210,
+              "ports": [
+                {
+                  "id": "b460dd6d-b712-4b52-93cf-bf713403c817",
+                  "type": "default",
+                  "x": 387,
+                  "y": 241,
+                  "name": "in-1797447550237 ",
+                  "alignment": "left",
+                  "parentNode": "18d4ee58-3bbd-4745-ba8f-4c299ffbc0d5",
+                  "links": [
+                    "3e68fbaa-352c-4332-9098-9e87be2c6f96"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "8a5f6632-8a99-4a29-b109-cd804664118e",
+                  "type": "default",
+                  "x": 820,
+                  "y": 241,
+                  "name": "out-1797447550237",
+                  "alignment": "right",
+                  "parentNode": "18d4ee58-3bbd-4745-ba8f-4c299ffbc0d5",
+                  "links": [
+                    "b261af9d-35de-4b67-b8d3-85d25408ec45"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Juliet",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "b460dd6d-b712-4b52-93cf-bf713403c817"
+              ],
+              "portsOutOrder": [
+                "8a5f6632-8a99-4a29-b109-cd804664118e"
+              ],
+              "text": "That useless fool never showed up."
+            },
+            "236d9b18-ad55-4a64-9004-55fc1d60a547": {
+              "id": "236d9b18-ad55-4a64-9004-55fc1d60a547",
+              "type": "dialogue",
+              "selected": false,
+              "x": 400,
+              "y": 280,
+              "ports": [
+                {
+                  "id": "be33006d-7ab3-46cd-8a45-412b12deccf5",
+                  "type": "default",
+                  "x": 387,
+                  "y": 311,
+                  "name": "in-1797447550238 ",
+                  "alignment": "left",
+                  "parentNode": "236d9b18-ad55-4a64-9004-55fc1d60a547",
+                  "links": [
+                    "b261af9d-35de-4b67-b8d3-85d25408ec45"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "4c75ee46-7984-4f0e-b5d1-71d7e1f4e727",
+                  "type": "default",
+                  "x": 820,
+                  "y": 311,
+                  "name": "out-1797447550238",
+                  "alignment": "right",
+                  "parentNode": "236d9b18-ad55-4a64-9004-55fc1d60a547",
+                  "links": [
+                    "9e285f79-8892-4ba4-ba26-b2166f36ca70"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Juliet",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "be33006d-7ab3-46cd-8a45-412b12deccf5"
+              ],
+              "portsOutOrder": [
+                "4c75ee46-7984-4f0e-b5d1-71d7e1f4e727"
+              ],
+              "text": "And all I got was indigestion. I am done with men like\nhim."
+            },
+            "088aa32a-7a7d-455f-8ef5-c730632b6315": {
+              "id": "088aa32a-7a7d-455f-8ef5-c730632b6315",
+              "type": "dialogue",
+              "selected": false,
+              "x": 400,
+              "y": 350,
+              "ports": [
+                {
+                  "id": "42fa379d-f1fd-45c7-8a5a-dbec9f5eef87",
+                  "type": "default",
+                  "x": 387,
+                  "y": 381,
+                  "name": "in-1797447550239 ",
+                  "alignment": "left",
+                  "parentNode": "088aa32a-7a7d-455f-8ef5-c730632b6315",
+                  "links": [
+                    "9e285f79-8892-4ba4-ba26-b2166f36ca70"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "d952bdab-4d69-4719-833c-c20a0e1c395f",
+                  "type": "default",
+                  "x": 820,
+                  "y": 381,
+                  "name": "out-1797447550239",
+                  "alignment": "right",
+                  "parentNode": "088aa32a-7a7d-455f-8ef5-c730632b6315",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Juliet",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "42fa379d-f1fd-45c7-8a5a-dbec9f5eef87"
+              ],
+              "portsOutOrder": [
+                "d952bdab-4d69-4719-833c-c20a0e1c395f"
+              ],
+              "text": "Now go away before I call my father!"
             }
           }
         }

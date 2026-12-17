@@ -11,26 +11,82 @@
       "isSvg": true,
       "transformed": true,
       "models": {
-        "f5d31399-66a8-4b24-8e4d-9a577213d8ce": {
-          "id": "f5d31399-66a8-4b24-8e4d-9a577213d8ce",
+        "50bbaf6e-c048-441a-8be9-dac148ed3fae": {
+          "id": "50bbaf6e-c048-441a-8be9-dac148ed3fae",
           "type": "default",
           "selected": false,
           "source": "219452e6-18ca-4175-bcf2-46372c13d90a",
           "sourcePort": "5b1a5a42-94b1-4e57-8619-96d19b009dbf",
+          "target": "53307a6b-1c0f-4791-85c5-5fdb43d88d7e",
+          "targetPort": "3e6dbb53-f893-490b-8e09-d2acbdbd2a6a",
+          "points": [
+            {
+              "id": "a4c6c7b6-918b-4bd6-94e4-7e013aed2682",
+              "type": "point",
+              "x": 211.796875,
+              "y": 59
+            },
+            {
+              "id": "4be17f75-ce9d-496c-883a-171a58b558a1",
+              "type": "point",
+              "x": 410.5,
+              "y": 203
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "75459e0f-0dbd-43de-ba29-629dc456d553": {
+          "id": "75459e0f-0dbd-43de-ba29-629dc456d553",
+          "type": "default",
+          "selected": false,
+          "source": "53307a6b-1c0f-4791-85c5-5fdb43d88d7e",
+          "sourcePort": "c46e68a8-9eab-4275-9378-c11c029d10a6",
+          "target": "431a7e5e-7da8-4f7e-ba28-dddd0f696450",
+          "targetPort": "8a6562b2-054c-4185-8766-85a24c731bf2",
+          "points": [
+            {
+              "id": "f05e2362-29bd-4348-a074-bcb93441a0d0",
+              "type": "point",
+              "x": 856,
+              "y": 203
+            },
+            {
+              "id": "1fbf5e03-fba9-43d7-af2e-e149a864b170",
+              "type": "point",
+              "x": 890.5,
+              "y": 143
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "231e86e5-724f-4fc5-b4aa-76c29f8f6fdb": {
+          "id": "231e86e5-724f-4fc5-b4aa-76c29f8f6fdb",
+          "type": "default",
+          "selected": false,
+          "source": "53307a6b-1c0f-4791-85c5-5fdb43d88d7e",
+          "sourcePort": "92056948-9a97-46f5-b4db-8324cd4a69e4",
           "target": "80554e28-677d-44d7-979e-a429d6424eb1",
           "targetPort": "f986f42d-35d4-4669-a432-ab6076668374",
           "points": [
             {
-              "id": "bc9ac8b4-903e-42a3-8739-e66692584cf7",
+              "id": "bbe3c01c-30e0-4c56-97c5-d37d46ec8bd7",
               "type": "point",
-              "x": 206.296875,
-              "y": 66.5
+              "x": 856,
+              "y": 220
             },
             {
-              "id": "d5f56092-abb0-43a0-bead-d91456ad529c",
+              "id": "40f7d2b2-99d1-4af9-8abc-47b17061d7dd",
               "type": "point",
-              "x": 251.5,
-              "y": 67.5
+              "x": 244.5,
+              "y": 60
             }
           ],
           "labels": [],
@@ -62,7 +118,7 @@
               "alignment": "right",
               "parentNode": "219452e6-18ca-4175-bcf2-46372c13d90a",
               "links": [
-                "f5d31399-66a8-4b24-8e4d-9a577213d8ce"
+                "50bbaf6e-c048-441a-8be9-dac148ed3fae"
               ],
               "in": false,
               "label": "❯"
@@ -91,7 +147,7 @@
               "alignment": "left",
               "parentNode": "80554e28-677d-44d7-979e-a429d6424eb1",
               "links": [
-                "f5d31399-66a8-4b24-8e4d-9a577213d8ce"
+                "231e86e5-724f-4fc5-b4aa-76c29f8f6fdb"
               ],
               "in": true,
               "label": "❯"
@@ -186,6 +242,141 @@
           "equipment": {
             "HAND": "SPADE",
             "HEAD": "LEDERHOSEN_HAT"
+          }
+        },
+        "53307a6b-1c0f-4791-85c5-5fdb43d88d7e": {
+          "id": "53307a6b-1c0f-4791-85c5-5fdb43d88d7e",
+          "type": "condition",
+          "selected": false,
+          "x": 423,
+          "y": 172,
+          "ports": [
+            {
+              "id": "3e6dbb53-f893-490b-8e09-d2acbdbd2a6a",
+              "type": "default",
+              "x": 410,
+              "y": 203,
+              "name": "in-1797447996893 ",
+              "alignment": "left",
+              "parentNode": "53307a6b-1c0f-4791-85c5-5fdb43d88d7e",
+              "links": [
+                "50bbaf6e-c048-441a-8be9-dac148ed3fae"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "c46e68a8-9eab-4275-9378-c11c029d10a6",
+              "type": "default",
+              "x": 843,
+              "y": 203,
+              "name": "out-1797447996893",
+              "alignment": "right",
+              "parentNode": "53307a6b-1c0f-4791-85c5-5fdb43d88d7e",
+              "links": [
+                "75459e0f-0dbd-43de-ba29-629dc456d553"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "92056948-9a97-46f5-b4db-8324cd4a69e4",
+              "type": "default",
+              "x": 843,
+              "y": 220,
+              "name": "out-17974479968931",
+              "alignment": "right",
+              "parentNode": "53307a6b-1c0f-4791-85c5-5fdb43d88d7e",
+              "links": [
+                "231e86e5-724f-4fc5-b4aa-76c29f8f6fdb"
+              ],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "3e6dbb53-f893-490b-8e09-d2acbdbd2a6a"
+          ],
+          "portsOutOrder": [
+            "c46e68a8-9eab-4275-9378-c11c029d10a6",
+            "92056948-9a97-46f5-b4db-8324cd4a69e4"
+          ],
+          "conditions": {
+            "conditions": [
+              "npcInteraction",
+              "npcInteraction"
+            ],
+            "args": [
+              [
+                "SHIFT"
+              ],
+              [
+                "RIGHT_CLICK"
+              ]
+            ],
+            "ors": [
+              false,
+              false
+            ],
+            "negates": [
+              false,
+              false
+            ]
+          }
+        },
+        "431a7e5e-7da8-4f7e-ba28-dddd0f696450": {
+          "id": "431a7e5e-7da8-4f7e-ba28-dddd0f696450",
+          "type": "action",
+          "selected": false,
+          "x": 903,
+          "y": 112,
+          "ports": [
+            {
+              "id": "8a6562b2-054c-4185-8766-85a24c731bf2",
+              "type": "default",
+              "x": 890,
+              "y": 143,
+              "name": "in-1797447996894 ",
+              "alignment": "left",
+              "parentNode": "431a7e5e-7da8-4f7e-ba28-dddd0f696450",
+              "links": [
+                "75459e0f-0dbd-43de-ba29-629dc456d553"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "294f3d9a-8b67-4c2c-9d23-bf6300473b6a",
+              "type": "default",
+              "x": 1323,
+              "y": 143,
+              "name": "out-1797447996894",
+              "alignment": "right",
+              "parentNode": "431a7e5e-7da8-4f7e-ba28-dddd0f696450",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "8a6562b2-054c-4185-8766-85a24c731bf2"
+          ],
+          "portsOutOrder": [
+            "294f3d9a-8b67-4c2c-9d23-bf6300473b6a"
+          ],
+          "actions": {
+            "actions": [
+              "openShop"
+            ],
+            "args": [
+              [
+                "FarmingSupplies"
+              ]
+            ]
           }
         }
       }

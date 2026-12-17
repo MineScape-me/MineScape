@@ -820,6 +820,90 @@
               "color": "gray",
               "curvyness": 50,
               "selectedColor": "rgb(0,192,255)"
+            },
+            "b5ac3d8d-a141-412f-995a-54361e513c83": {
+              "id": "b5ac3d8d-a141-412f-995a-54361e513c83",
+              "type": "default",
+              "selected": false,
+              "source": "b3842c8d-7040-4928-b226-a7ccb240daab",
+              "sourcePort": "6f2bcd57-1287-441d-8610-e4a33bda5d38",
+              "target": "ec081db7-b0d3-4d5c-86ba-1bad5fd5088e",
+              "targetPort": "87379ea0-5150-4fbe-bbe5-ff759df45418",
+              "points": [
+                {
+                  "id": "f092eadc-0fe8-4102-8adb-8fad1207e33f",
+                  "type": "point",
+                  "x": 631.71875,
+                  "y": 214
+                },
+                {
+                  "id": "a98ee555-7d0c-4b9f-b7dc-77604f454296",
+                  "type": "point",
+                  "x": 387.5,
+                  "y": 434
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "f2e7338b-b1cf-4dd3-aded-b13619bc1eeb": {
+              "id": "f2e7338b-b1cf-4dd3-aded-b13619bc1eeb",
+              "type": "default",
+              "selected": false,
+              "source": "ec081db7-b0d3-4d5c-86ba-1bad5fd5088e",
+              "sourcePort": "03285258-b241-4dab-baef-a34fa7e616d4",
+              "target": "ab1036d6-01ca-43f9-9ea9-e6136eb3b0d6",
+              "targetPort": "3727121e-ac94-4d42-8d13-2d02e5485c51",
+              "points": [
+                {
+                  "id": "506ba047-e8c8-44b4-981a-78a9fc826964",
+                  "type": "point",
+                  "x": 833,
+                  "y": 434
+                },
+                {
+                  "id": "b589e96e-9578-4102-af7d-50df6d1b084f",
+                  "type": "point",
+                  "x": 387.5,
+                  "y": 504
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "e1751efd-cc79-4527-80f2-7e7ca36920b3": {
+              "id": "e1751efd-cc79-4527-80f2-7e7ca36920b3",
+              "type": "default",
+              "selected": false,
+              "source": "ab1036d6-01ca-43f9-9ea9-e6136eb3b0d6",
+              "sourcePort": "ca12e90b-f574-4e7d-b10f-44cf8ace8c71",
+              "target": "0cd240bb-1284-49cd-85e3-32097be88f0d",
+              "targetPort": "e376a370-95fc-4f77-8abe-8fc33838db69",
+              "points": [
+                {
+                  "id": "0fe06398-9e06-4ec8-92d5-ca8031d1e7e6",
+                  "type": "point",
+                  "x": 833,
+                  "y": 504
+                },
+                {
+                  "id": "bc210533-06a4-4d2b-b0ce-2b2595c497b7",
+                  "type": "point",
+                  "x": 387.5,
+                  "y": 574
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
             }
           }
         },
@@ -901,7 +985,7 @@
               "portsOutOrder": [
                 "78e1f63c-b1f8-4605-9a40-3688c05f3b67"
               ],
-              "text": "Hello"
+              "text": "Hello, who are you?"
             },
             "3338dd1b-422f-4d1c-bfe8-6037de4cfedd": {
               "id": "3338dd1b-422f-4d1c-bfe8-6037de4cfedd",
@@ -947,7 +1031,7 @@
               "portsOutOrder": [
                 "da7b4f5b-ba02-4338-9d5c-6433515f7fe9"
               ],
-              "text": "Hi, I'm Phillipa! Juliet's cousin? I like to keep an eye on\nher, make sure that dashing young Romeo doesn't just\nsteal away from here under our plain old noses!"
+              "text": "Hi, I'm Phillipa, Juliet's cousin. I like to keep an eye\non her, make sure that dashing young Romeo doesn't\njust steal her away under our plain old noses!"
             },
             "b3842c8d-7040-4928-b226-a7ccb240daab": {
               "id": "b3842c8d-7040-4928-b226-a7ccb240daab",
@@ -978,7 +1062,9 @@
                   "name": "out-1670882356063",
                   "alignment": "right",
                   "parentNode": "b3842c8d-7040-4928-b226-a7ccb240daab",
-                  "links": [],
+                  "links": [
+                    "b5ac3d8d-a141-412f-995a-54361e513c83"
+                  ],
                   "in": false,
                   "label": "❯"
                 }
@@ -991,7 +1077,143 @@
               "portsOutOrder": [
                 "6f2bcd57-1287-441d-8610-e4a33bda5d38"
               ],
-              "text": "He'd do it you know... he's ever so dashing, and\ncavalier, in a wet blanket sort of way."
+              "text": "He'd do it, you know - he's ever so dashing, and\ncavalier, in a wet blanket sort of way."
+            },
+            "ec081db7-b0d3-4d5c-86ba-1bad5fd5088e": {
+              "id": "ec081db7-b0d3-4d5c-86ba-1bad5fd5088e",
+              "type": "dialogue",
+              "selected": false,
+              "x": 400,
+              "y": 403,
+              "ports": [
+                {
+                  "id": "87379ea0-5150-4fbe-bbe5-ff759df45418",
+                  "type": "default",
+                  "x": 387,
+                  "y": 434,
+                  "name": "in-1797447562355 ",
+                  "alignment": "left",
+                  "parentNode": "ec081db7-b0d3-4d5c-86ba-1bad5fd5088e",
+                  "links": [
+                    "b5ac3d8d-a141-412f-995a-54361e513c83"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "03285258-b241-4dab-baef-a34fa7e616d4",
+                  "type": "default",
+                  "x": 820,
+                  "y": 434,
+                  "name": "out-1797447562355",
+                  "alignment": "right",
+                  "parentNode": "ec081db7-b0d3-4d5c-86ba-1bad5fd5088e",
+                  "links": [
+                    "f2e7338b-b1cf-4dd3-aded-b13619bc1eeb"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "<player>",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "87379ea0-5150-4fbe-bbe5-ff759df45418"
+              ],
+              "portsOutOrder": [
+                "03285258-b241-4dab-baef-a34fa7e616d4"
+              ],
+              "text": "Romeo? Where would I find him then?"
+            },
+            "ab1036d6-01ca-43f9-9ea9-e6136eb3b0d6": {
+              "id": "ab1036d6-01ca-43f9-9ea9-e6136eb3b0d6",
+              "type": "dialogue",
+              "selected": false,
+              "x": 400,
+              "y": 473,
+              "ports": [
+                {
+                  "id": "3727121e-ac94-4d42-8d13-2d02e5485c51",
+                  "type": "default",
+                  "x": 387,
+                  "y": 504,
+                  "name": "in-1797447562356 ",
+                  "alignment": "left",
+                  "parentNode": "ab1036d6-01ca-43f9-9ea9-e6136eb3b0d6",
+                  "links": [
+                    "f2e7338b-b1cf-4dd3-aded-b13619bc1eeb"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "ca12e90b-f574-4e7d-b10f-44cf8ace8c71",
+                  "type": "default",
+                  "x": 820,
+                  "y": 504,
+                  "name": "out-1797447562356",
+                  "alignment": "right",
+                  "parentNode": "ab1036d6-01ca-43f9-9ea9-e6136eb3b0d6",
+                  "links": [
+                    "e1751efd-cc79-4527-80f2-7e7ca36920b3"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Phillipa",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "3727121e-ac94-4d42-8d13-2d02e5485c51"
+              ],
+              "portsOutOrder": [
+                "ca12e90b-f574-4e7d-b10f-44cf8ace8c71"
+              ],
+              "text": "Well, that's a good question! Who knows where his\nhead's at most of the time? In the clouds, most likely!"
+            },
+            "0cd240bb-1284-49cd-85e3-32097be88f0d": {
+              "id": "0cd240bb-1284-49cd-85e3-32097be88f0d",
+              "type": "dialogue",
+              "selected": false,
+              "x": 400,
+              "y": 543,
+              "ports": [
+                {
+                  "id": "e376a370-95fc-4f77-8abe-8fc33838db69",
+                  "type": "default",
+                  "x": 387,
+                  "y": 574,
+                  "name": "in-1797447562357 ",
+                  "alignment": "left",
+                  "parentNode": "0cd240bb-1284-49cd-85e3-32097be88f0d",
+                  "links": [
+                    "e1751efd-cc79-4527-80f2-7e7ca36920b3"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "4e435ada-5acd-45a6-b654-edcebe2fa0ed",
+                  "type": "default",
+                  "x": 820,
+                  "y": 574,
+                  "name": "out-1797447562357",
+                  "alignment": "right",
+                  "parentNode": "0cd240bb-1284-49cd-85e3-32097be88f0d",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Phillipa",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "e376a370-95fc-4f77-8abe-8fc33838db69"
+              ],
+              "portsOutOrder": [
+                "4e435ada-5acd-45a6-b654-edcebe2fa0ed"
+              ],
+              "text": "But he's probably chasing the ladies who frequent\nVarrock market. He does like a bit of kiss chase, so\nI've heard!"
             }
           }
         }
@@ -1806,7 +2028,7 @@
               "portsOutOrder": [
                 "f91318d4-5e5a-4997-aa25-2b35beca7f73"
               ],
-              "text": "Hello, I seem to be getting on really well with that\ndashing lovely dovely, Romeo... Pity about poor Juliet...\nshe missed out there I reckon!"
+              "text": "Hello, I seem to be getting on really well with that\ndashing lovely dovely, Romeo. Pity about poor Juliet -\nshe missed out there I reckon!"
             }
           }
         }

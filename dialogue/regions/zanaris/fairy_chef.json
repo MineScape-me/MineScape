@@ -38,6 +38,90 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "2db23a99-9c5f-4473-9b09-fadf30058f1b": {
+          "id": "2db23a99-9c5f-4473-9b09-fadf30058f1b",
+          "type": "default",
+          "selected": false,
+          "source": "652ff1e8-ecf7-4090-883b-0a4b43a60c47",
+          "sourcePort": "c26eb054-1a5e-4a78-83c4-05b9c3ba5de2",
+          "target": "cf7bb9df-2c3d-43e8-8366-93efe19bc776",
+          "targetPort": "6ea1c3e3-edcf-462a-afa5-c54b8977be8b",
+          "points": [
+            {
+              "id": "0cc9d0a3-ef4c-4a96-b142-346ed21c7cf3",
+              "type": "point",
+              "x": 533,
+              "y": 380
+            },
+            {
+              "id": "c89b8ca8-b085-4c41-8479-eeb9c8f69189",
+              "type": "point",
+              "x": 557.5,
+              "y": 380
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "659eb2c1-b2e6-4d3b-93a2-8f6252c66b0e": {
+          "id": "659eb2c1-b2e6-4d3b-93a2-8f6252c66b0e",
+          "type": "default",
+          "selected": false,
+          "source": "cf7bb9df-2c3d-43e8-8366-93efe19bc776",
+          "sourcePort": "3448cb1e-84da-4988-b32a-251dc57b7040",
+          "target": "9e2dbdcc-bfe5-48da-8029-e06eaf1fdcad",
+          "targetPort": "d7910499-a520-4d0d-b106-976b4a1c304d",
+          "points": [
+            {
+              "id": "e050314d-22a5-4cce-8aaf-4d0abe21e4dc",
+              "type": "point",
+              "x": 1003,
+              "y": 380
+            },
+            {
+              "id": "9774e0b8-93f8-4310-b575-278bfbc93f5b",
+              "type": "point",
+              "x": 1027.5,
+              "y": 380
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "3de07454-9353-4e1c-a213-432ce9669361": {
+          "id": "3de07454-9353-4e1c-a213-432ce9669361",
+          "type": "default",
+          "selected": false,
+          "source": "9e2dbdcc-bfe5-48da-8029-e06eaf1fdcad",
+          "sourcePort": "ea254cec-08ea-4ae1-99f1-454d628a1f67",
+          "target": "0d6c3d69-0991-422c-825a-3e76a4983fc2",
+          "targetPort": "a1442b22-a16e-4278-a652-17d9d7efbf3e",
+          "points": [
+            {
+              "id": "b978d5eb-8fb2-4f67-9468-4895f901c06c",
+              "type": "point",
+              "x": 1473,
+              "y": 380
+            },
+            {
+              "id": "5904cd5d-ffe2-46d5-8ccb-85c8c84d6e29",
+              "type": "point",
+              "x": 1497.5,
+              "y": 380
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -171,6 +255,188 @@
             "HEAD": "IRON_AXE:118"
           },
           "animated": "fairy_chef"
+        },
+        "652ff1e8-ecf7-4090-883b-0a4b43a60c47": {
+          "id": "652ff1e8-ecf7-4090-883b-0a4b43a60c47",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 349,
+          "ports": [
+            {
+              "id": "c26eb054-1a5e-4a78-83c4-05b9c3ba5de2",
+              "type": "default",
+              "x": 520,
+              "y": 380,
+              "name": "out-1797448416247",
+              "alignment": "right",
+              "parentNode": "652ff1e8-ecf7-4090-883b-0a4b43a60c47",
+              "links": [
+                "2db23a99-9c5f-4473-9b09-fadf30058f1b"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "c26eb054-1a5e-4a78-83c4-05b9c3ba5de2"
+          ],
+          "locationType": "area",
+          "locations": [
+            "89, 13, -2770, 0, 0"
+          ],
+          "notes": "FAIRY_CHEF_CHOCOLATE_BAR (taking the chocolate bar from her counter: the spawn lies in this block)",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "cf7bb9df-2c3d-43e8-8366-93efe19bc776": {
+          "id": "cf7bb9df-2c3d-43e8-8366-93efe19bc776",
+          "type": "dialogue",
+          "selected": false,
+          "x": 570,
+          "y": 349,
+          "ports": [
+            {
+              "id": "6ea1c3e3-edcf-462a-afa5-c54b8977be8b",
+              "type": "default",
+              "x": 557,
+              "y": 380,
+              "name": "in-1797448416248 ",
+              "alignment": "left",
+              "parentNode": "cf7bb9df-2c3d-43e8-8366-93efe19bc776",
+              "links": [
+                "2db23a99-9c5f-4473-9b09-fadf30058f1b"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "3448cb1e-84da-4988-b32a-251dc57b7040",
+              "type": "default",
+              "x": 990,
+              "y": 380,
+              "name": "out-1797448416248",
+              "alignment": "right",
+              "parentNode": "cf7bb9df-2c3d-43e8-8366-93efe19bc776",
+              "links": [
+                "659eb2c1-b2e6-4d3b-93a2-8f6252c66b0e"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Fairy chef",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "6ea1c3e3-edcf-462a-afa5-c54b8977be8b"
+          ],
+          "portsOutOrder": [
+            "3448cb1e-84da-4988-b32a-251dc57b7040"
+          ],
+          "text": "Oi you! Did you think I didn't see that? That's my\nchocolate bar, that is!"
+        },
+        "9e2dbdcc-bfe5-48da-8029-e06eaf1fdcad": {
+          "id": "9e2dbdcc-bfe5-48da-8029-e06eaf1fdcad",
+          "type": "dialogue",
+          "selected": false,
+          "x": 1040,
+          "y": 349,
+          "ports": [
+            {
+              "id": "d7910499-a520-4d0d-b106-976b4a1c304d",
+              "type": "default",
+              "x": 1027,
+              "y": 380,
+              "name": "in-1797448416249 ",
+              "alignment": "left",
+              "parentNode": "9e2dbdcc-bfe5-48da-8029-e06eaf1fdcad",
+              "links": [
+                "659eb2c1-b2e6-4d3b-93a2-8f6252c66b0e"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "ea254cec-08ea-4ae1-99f1-454d628a1f67",
+              "type": "default",
+              "x": 1460,
+              "y": 380,
+              "name": "out-1797448416249",
+              "alignment": "right",
+              "parentNode": "9e2dbdcc-bfe5-48da-8029-e06eaf1fdcad",
+              "links": [
+                "3de07454-9353-4e1c-a213-432ce9669361"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "d7910499-a520-4d0d-b106-976b4a1c304d"
+          ],
+          "portsOutOrder": [
+            "ea254cec-08ea-4ae1-99f1-454d628a1f67"
+          ],
+          "text": "Oh, sorry. I didn't realise it belonged to anybody."
+        },
+        "0d6c3d69-0991-422c-825a-3e76a4983fc2": {
+          "id": "0d6c3d69-0991-422c-825a-3e76a4983fc2",
+          "type": "dialogue",
+          "selected": false,
+          "x": 1510,
+          "y": 349,
+          "ports": [
+            {
+              "id": "a1442b22-a16e-4278-a652-17d9d7efbf3e",
+              "type": "default",
+              "x": 1497,
+              "y": 380,
+              "name": "in-1797448416250 ",
+              "alignment": "left",
+              "parentNode": "0d6c3d69-0991-422c-825a-3e76a4983fc2",
+              "links": [
+                "3de07454-9353-4e1c-a213-432ce9669361"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "3c1b5a79-c2ed-4bce-9842-426edf677a46",
+              "type": "default",
+              "x": 1930,
+              "y": 380,
+              "name": "out-1797448416250",
+              "alignment": "right",
+              "parentNode": "0d6c3d69-0991-422c-825a-3e76a4983fc2",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Fairy chef",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "a1442b22-a16e-4278-a652-17d9d7efbf3e"
+          ],
+          "portsOutOrder": [
+            "3c1b5a79-c2ed-4bce-9842-426edf677a46"
+          ],
+          "text": "That's alright, honey. You look a bit thin anyway. Take it\nif you need it."
         }
       }
     }

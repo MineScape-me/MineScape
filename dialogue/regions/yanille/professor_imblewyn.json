@@ -122,62 +122,6 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
-        },
-        "4826fe7c-48b7-47f0-b2fa-6c005432045a": {
-          "id": "4826fe7c-48b7-47f0-b2fa-6c005432045a",
-          "type": "default",
-          "selected": false,
-          "source": "2222dbd6-504c-4f00-943f-a776720c1d8a",
-          "sourcePort": "e2d47188-21c4-4644-8564-afa2dfcf9074",
-          "target": "8f28d1f2-c991-4035-b029-4b34ff6d1d5d",
-          "targetPort": "63ef5b63-998f-4e2d-8ea3-82f9bdcdc054",
-          "points": [
-            {
-              "id": "e0c80b8c-f2e7-4c43-ab19-82b605fc78f5",
-              "type": "point",
-              "x": 837.359375,
-              "y": 287.5
-            },
-            {
-              "id": "4c6c162a-52b5-40e3-93c1-938942485311",
-              "type": "point",
-              "x": 436.5,
-              "y": 386.5
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
-        "2189e826-7d74-438e-8e9f-b75992e702b0": {
-          "id": "2189e826-7d74-438e-8e9f-b75992e702b0",
-          "type": "default",
-          "selected": false,
-          "source": "8f28d1f2-c991-4035-b029-4b34ff6d1d5d",
-          "sourcePort": "85338aac-dd22-48ef-97c7-b75fd55ca53d",
-          "target": "2061e22e-8927-4926-9500-ecd82f49347f",
-          "targetPort": "a46fca4b-a1b8-43f6-b32c-6ae0dc2efb65",
-          "points": [
-            {
-              "id": "14774562-9e4c-4a79-8258-c0eed622670e",
-              "type": "point",
-              "x": 735.484375,
-              "y": 386.5
-            },
-            {
-              "id": "39843399-df49-4242-b859-019a434e0d07",
-              "type": "point",
-              "x": 435.5,
-              "y": 450.5
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -305,7 +249,7 @@
           "portsOutOrder": [
             "a2621825-bc00-409f-9892-306019f2e01d"
           ],
-          "text": "Gnomes are interested in everthing lad."
+          "text": "Gnomes are interested in everything, lad."
         },
         "756396e8-7322-4cc4-ae91-85595dd7d09b": {
           "id": "756396e8-7322-4cc4-ae91-85595dd7d09b",
@@ -382,9 +326,7 @@
               "name": "out-1653393656119",
               "alignment": "right",
               "parentNode": "2222dbd6-504c-4f00-943f-a776720c1d8a",
-              "links": [
-                "4826fe7c-48b7-47f0-b2fa-6c005432045a"
-              ],
+              "links": [],
               "in": false,
               "label": "❯"
             }
@@ -398,96 +340,6 @@
             "e2d47188-21c4-4644-8564-afa2dfcf9074"
           ],
           "text": "We have a saying, 'Curiosity killed the cat'. But cats\naren't clever enough to understand what they find.\nGnomes are."
-        },
-        "8f28d1f2-c991-4035-b029-4b34ff6d1d5d": {
-          "id": "8f28d1f2-c991-4035-b029-4b34ff6d1d5d",
-          "type": "dialogue",
-          "selected": false,
-          "x": 442,
-          "y": 351,
-          "ports": [
-            {
-              "id": "63ef5b63-998f-4e2d-8ea3-82f9bdcdc054",
-              "type": "default",
-              "x": 429,
-              "y": 379,
-              "name": "in-1653393654084 ",
-              "alignment": "left",
-              "parentNode": "8f28d1f2-c991-4035-b029-4b34ff6d1d5d",
-              "links": [
-                "4826fe7c-48b7-47f0-b2fa-6c005432045a"
-              ],
-              "in": true,
-              "label": "❯"
-            },
-            {
-              "id": "85338aac-dd22-48ef-97c7-b75fd55ca53d",
-              "type": "default",
-              "x": 727.984375,
-              "y": 379,
-              "name": "out-1653393654084",
-              "alignment": "right",
-              "parentNode": "8f28d1f2-c991-4035-b029-4b34ff6d1d5d",
-              "links": [
-                "2189e826-7d74-438e-8e9f-b75992e702b0"
-              ],
-              "in": false,
-              "label": "❯"
-            }
-          ],
-          "title": "<player>",
-          "color": "#dd341ee6",
-          "portsInOrder": [
-            "63ef5b63-998f-4e2d-8ea3-82f9bdcdc054"
-          ],
-          "portsOutOrder": [
-            "85338aac-dd22-48ef-97c7-b75fd55ca53d"
-          ],
-          "text": "Hey! Some of my best friends are cats!"
-        },
-        "2061e22e-8927-4926-9500-ecd82f49347f": {
-          "id": "2061e22e-8927-4926-9500-ecd82f49347f",
-          "type": "dialogue",
-          "selected": false,
-          "x": 441,
-          "y": 415,
-          "ports": [
-            {
-              "id": "a46fca4b-a1b8-43f6-b32c-6ae0dc2efb65",
-              "type": "default",
-              "x": 428,
-              "y": 443,
-              "name": "in-1653393656119 ",
-              "alignment": "left",
-              "parentNode": "2061e22e-8927-4926-9500-ecd82f49347f",
-              "links": [
-                "2189e826-7d74-438e-8e9f-b75992e702b0"
-              ],
-              "in": true,
-              "label": "❯"
-            },
-            {
-              "id": "01c1acad-923e-412e-8c35-730da280f440",
-              "type": "default",
-              "x": 757.5625,
-              "y": 443,
-              "name": "out-1653393656119",
-              "alignment": "right",
-              "parentNode": "2061e22e-8927-4926-9500-ecd82f49347f",
-              "links": [],
-              "in": false,
-              "label": "❯"
-            }
-          ],
-          "title": "Professor Imblewyn",
-          "color": "#dd341ee6",
-          "portsInOrder": [
-            "a46fca4b-a1b8-43f6-b32c-6ae0dc2efb65"
-          ],
-          "portsOutOrder": [
-            "01c1acad-923e-412e-8c35-730da280f440"
-          ],
-          "text": "I think that says more about you than cats."
         },
         "69d0ded2-b1ef-4b39-b5aa-ed6713f5e393": {
           "id": "69d0ded2-b1ef-4b39-b5aa-ed6713f5e393",

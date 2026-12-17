@@ -1412,7 +1412,7 @@
                     ""
                   ],
                   "args": [],
-                  "text": "Ok, thanks."
+                  "text": "Ok, thanks"
                 }
               ]
             },
@@ -1734,7 +1734,7 @@
               "portsOutOrder": [
                 "20fb25af-475e-40cc-8900-a7be9b3881ad"
               ],
-              "text": "Ok, thanks."
+              "text": "Ok, thanks"
             },
             "2318c17a-e106-419f-9f23-aacfeaad151b": {
               "id": "2318c17a-e106-419f-9f23-aacfeaad151b",
@@ -3123,7 +3123,7 @@
               "portsOutOrder": [
                 "8e2d5f36-2439-424a-857d-ee82404b5271"
               ],
-              "text": "hen Romeo can collect her from the crypt! Go to the\nApothecary, tell him I sent you and that you'll need a\n'Cadava' potion."
+              "text": "Then Romeo can collect her from the crypt! Go to the\nApothecary, tell him I sent you and that you'll need a\n'Cadava' potion."
             },
             "c06f761e-61fb-4611-aecd-f2d484533bdb": {
               "id": "c06f761e-61fb-4611-aecd-f2d484533bdb",
@@ -3695,25 +3695,110 @@
               "curvyness": 50,
               "selectedColor": "rgb(0,192,255)"
             },
-            "f02a27f2-9965-4d32-bfe3-963a5cb6c6c7": {
-              "id": "f02a27f2-9965-4d32-bfe3-963a5cb6c6c7",
+            "2dac46bf-3e5d-4df0-ac08-de3297ac4c54": {
+              "id": "2dac46bf-3e5d-4df0-ac08-de3297ac4c54",
               "type": "default",
+              "selected": false,
               "source": "bd75f9df-c866-44cf-aae1-f19035bea982",
               "sourcePort": "a053ac5c-a1da-4ec9-ac0c-51d1ec051717",
+              "target": "758d6ada-d07a-4829-85a9-8787f695a813",
+              "targetPort": "67726f1f-23ad-4a18-9117-e2bf51e1b757",
+              "points": [
+                {
+                  "id": "50aa1ae6-ae53-4dc4-8498-355e19781cd3",
+                  "type": "point",
+                  "x": 585.40625,
+                  "y": 122
+                },
+                {
+                  "id": "e26e9069-6756-4c83-8251-b35cd14398c1",
+                  "type": "point",
+                  "x": 387.5,
+                  "y": 405
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "e8fee09e-a26c-40b9-b869-829516d505c9": {
+              "id": "e8fee09e-a26c-40b9-b869-829516d505c9",
+              "type": "default",
+              "selected": false,
+              "source": "758d6ada-d07a-4829-85a9-8787f695a813",
+              "sourcePort": "13978896-2224-4dd7-9df9-ac5e583e5497",
               "target": "b0cd813f-5384-41a5-a509-9695dca6744e",
               "targetPort": "6b6a2645-c481-4bad-b1e2-14b0c7723daa",
               "points": [
                 {
-                  "id": "a9e20263-09a5-40f8-80c1-871ac846d61b",
+                  "id": "ba1a5fdd-99f3-4171-85e3-fc7189681cdc",
                   "type": "point",
-                  "x": 579.90625,
-                  "y": 129.5
+                  "x": 833,
+                  "y": 405
                 },
                 {
-                  "id": "5705e712-1b8c-47f2-abc3-b72ad0c073c2",
+                  "id": "54b828b8-fd9e-41eb-bad7-9ca4c45412ae",
                   "type": "point",
-                  "x": 184.5,
-                  "y": 192.5
+                  "x": 177.5,
+                  "y": 185
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "2fab4977-09b8-4fe5-81dc-3e90223141b1": {
+              "id": "2fab4977-09b8-4fe5-81dc-3e90223141b1",
+              "type": "default",
+              "selected": false,
+              "source": "758d6ada-d07a-4829-85a9-8787f695a813",
+              "sourcePort": "dbca1ce3-e2f6-4dbf-b9e9-18d5cb590e35",
+              "target": "e6e4a70f-087f-468e-bd0c-89d56a91b309",
+              "targetPort": "848d4094-429d-4ded-bb11-9e276f016797",
+              "points": [
+                {
+                  "id": "ac0c608f-2fe3-4e04-95a7-ac87ea4f1b19",
+                  "type": "point",
+                  "x": 833,
+                  "y": 422
+                },
+                {
+                  "id": "3fb62217-9314-4518-b726-6339f5659432",
+                  "type": "point",
+                  "x": 387.5,
+                  "y": 475
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "ce6cbd61-2ea6-4654-aaad-254f2bc59aec": {
+              "id": "ce6cbd61-2ea6-4654-aaad-254f2bc59aec",
+              "type": "default",
+              "selected": false,
+              "source": "e6e4a70f-087f-468e-bd0c-89d56a91b309",
+              "sourcePort": "851cdfd5-0632-4966-bfe9-992e8533139b",
+              "target": "fb0d5d05-40a5-46a7-9e03-29141b2cb83a",
+              "targetPort": "29d1162d-5a37-4213-b739-47388d200476",
+              "points": [
+                {
+                  "id": "bb518233-9760-4650-87a4-c4261f1ba4f6",
+                  "type": "point",
+                  "x": 833,
+                  "y": 475
+                },
+                {
+                  "id": "19b00b21-b2bc-4936-bdaa-735350759e0d",
+                  "type": "point",
+                  "x": 387.5,
+                  "y": 545
                 }
               ],
               "labels": [],
@@ -3834,7 +3919,7 @@
                   "alignment": "right",
                   "parentNode": "bd75f9df-c866-44cf-aae1-f19035bea982",
                   "links": [
-                    "f02a27f2-9965-4d32-bfe3-963a5cb6c6c7"
+                    "2dac46bf-3e5d-4df0-ac08-de3297ac4c54"
                   ],
                   "in": false,
                   "label": "❯"
@@ -3866,7 +3951,7 @@
                   "alignment": "left",
                   "parentNode": "b0cd813f-5384-41a5-a509-9695dca6744e",
                   "links": [
-                    "f02a27f2-9965-4d32-bfe3-963a5cb6c6c7"
+                    "e8fee09e-a26c-40b9-b869-829516d505c9"
                   ],
                   "in": true,
                   "label": "❯"
@@ -3893,6 +3978,155 @@
                 "ed7be3d6-062e-4f23-94c0-8fab3bb5b43b"
               ],
               "text": "Top of the morning to you."
+            },
+            "758d6ada-d07a-4829-85a9-8787f695a813": {
+              "id": "758d6ada-d07a-4829-85a9-8787f695a813",
+              "type": "random",
+              "selected": false,
+              "x": 400,
+              "y": 374,
+              "ports": [
+                {
+                  "id": "67726f1f-23ad-4a18-9117-e2bf51e1b757",
+                  "type": "default",
+                  "x": 387,
+                  "y": 405,
+                  "name": "in-1797447402774 ",
+                  "alignment": "left",
+                  "parentNode": "758d6ada-d07a-4829-85a9-8787f695a813",
+                  "links": [
+                    "2dac46bf-3e5d-4df0-ac08-de3297ac4c54"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "13978896-2224-4dd7-9df9-ac5e583e5497",
+                  "type": "default",
+                  "x": 820,
+                  "y": 405,
+                  "name": "out-1797447402774",
+                  "alignment": "right",
+                  "parentNode": "758d6ada-d07a-4829-85a9-8787f695a813",
+                  "links": [
+                    "e8fee09e-a26c-40b9-b869-829516d505c9"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                },
+                {
+                  "id": "dbca1ce3-e2f6-4dbf-b9e9-18d5cb590e35",
+                  "type": "default",
+                  "x": 820,
+                  "y": 422,
+                  "name": "out-17974474027741",
+                  "alignment": "right",
+                  "parentNode": "758d6ada-d07a-4829-85a9-8787f695a813",
+                  "links": [
+                    "2fab4977-09b8-4fe5-81dc-3e90223141b1"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Random",
+              "portsInOrder": [
+                "67726f1f-23ad-4a18-9117-e2bf51e1b757"
+              ],
+              "portsOutOrder": [
+                "13978896-2224-4dd7-9df9-ac5e583e5497",
+                "dbca1ce3-e2f6-4dbf-b9e9-18d5cb590e35"
+              ]
+            },
+            "e6e4a70f-087f-468e-bd0c-89d56a91b309": {
+              "id": "e6e4a70f-087f-468e-bd0c-89d56a91b309",
+              "type": "dialogue",
+              "selected": false,
+              "x": 400,
+              "y": 444,
+              "ports": [
+                {
+                  "id": "848d4094-429d-4ded-bb11-9e276f016797",
+                  "type": "default",
+                  "x": 387,
+                  "y": 475,
+                  "name": "in-1797447402775 ",
+                  "alignment": "left",
+                  "parentNode": "e6e4a70f-087f-468e-bd0c-89d56a91b309",
+                  "links": [
+                    "2fab4977-09b8-4fe5-81dc-3e90223141b1"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "851cdfd5-0632-4966-bfe9-992e8533139b",
+                  "type": "default",
+                  "x": 820,
+                  "y": 475,
+                  "name": "out-1797447402775",
+                  "alignment": "right",
+                  "parentNode": "e6e4a70f-087f-468e-bd0c-89d56a91b309",
+                  "links": [
+                    "ce6cbd61-2ea6-4654-aaad-254f2bc59aec"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Father Lawrence",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "848d4094-429d-4ded-bb11-9e276f016797"
+              ],
+              "portsOutOrder": [
+                "851cdfd5-0632-4966-bfe9-992e8533139b"
+              ],
+              "text": "To err is human, to forgive, quite difficult."
+            },
+            "fb0d5d05-40a5-46a7-9e03-29141b2cb83a": {
+              "id": "fb0d5d05-40a5-46a7-9e03-29141b2cb83a",
+              "type": "dialogue",
+              "selected": false,
+              "x": 400,
+              "y": 514,
+              "ports": [
+                {
+                  "id": "29d1162d-5a37-4213-b739-47388d200476",
+                  "type": "default",
+                  "x": 387,
+                  "y": 545,
+                  "name": "in-1797447402776 ",
+                  "alignment": "left",
+                  "parentNode": "fb0d5d05-40a5-46a7-9e03-29141b2cb83a",
+                  "links": [
+                    "ce6cbd61-2ea6-4654-aaad-254f2bc59aec"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "c7082846-b72d-4f63-b654-8c743c8e62ae",
+                  "type": "default",
+                  "x": 820,
+                  "y": 545,
+                  "name": "out-1797447402776",
+                  "alignment": "right",
+                  "parentNode": "fb0d5d05-40a5-46a7-9e03-29141b2cb83a",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Father Lawrence",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "29d1162d-5a37-4213-b739-47388d200476"
+              ],
+              "portsOutOrder": [
+                "c7082846-b72d-4f63-b654-8c743c8e62ae"
+              ],
+              "text": "I need a think I drink."
             }
           }
         }

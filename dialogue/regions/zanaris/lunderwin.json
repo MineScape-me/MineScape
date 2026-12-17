@@ -319,26 +319,110 @@
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
         },
-        "1c0bbacb-6e80-426c-b471-3489d6749382": {
-          "id": "1c0bbacb-6e80-426c-b471-3489d6749382",
+        "22da11b7-2b96-40e8-a0fc-85958f1dca17": {
+          "id": "22da11b7-2b96-40e8-a0fc-85958f1dca17",
           "type": "default",
           "selected": false,
           "source": "32a2c202-9ec3-4a75-8995-bc74db5ecffb",
           "sourcePort": "c1dd8c09-4f38-4c3f-b8c4-1f45ffba7b36",
+          "target": "7f389d06-c4b3-4414-a72d-266bf0aff442",
+          "targetPort": "760ce22a-82d7-434c-a8d5-4dae6607a54a",
+          "points": [
+            {
+              "id": "99907812-930f-44a5-aeaa-3e9a038d8bfa",
+              "type": "point",
+              "x": 464.125,
+              "y": 511
+            },
+            {
+              "id": "f9259104-9ddf-4f70-b05e-3fcc74059534",
+              "type": "point",
+              "x": 630.5,
+              "y": 835
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "98a484c8-5055-4bd0-a6a8-7929d47cfd7f": {
+          "id": "98a484c8-5055-4bd0-a6a8-7929d47cfd7f",
+          "type": "default",
+          "selected": false,
+          "source": "7f389d06-c4b3-4414-a72d-266bf0aff442",
+          "sourcePort": "5fdd2a2a-765b-41b9-96ce-f06d7054194d",
+          "target": "52a2f4a2-afc4-4a4a-a3d5-6bac7d18d041",
+          "targetPort": "446db2d8-c4ab-4354-8d71-538700103054",
+          "points": [
+            {
+              "id": "4c349c42-1c2c-4c79-b49a-3847ea8d3f89",
+              "type": "point",
+              "x": 1076,
+              "y": 835
+            },
+            {
+              "id": "a07448c9-94b4-4df6-9778-2d3f7c474442",
+              "type": "point",
+              "x": 1100.5,
+              "y": 835
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "61c5c06d-554e-4f67-8bbd-2341aaeb31cc": {
+          "id": "61c5c06d-554e-4f67-8bbd-2341aaeb31cc",
+          "type": "default",
+          "selected": false,
+          "source": "7f389d06-c4b3-4414-a72d-266bf0aff442",
+          "sourcePort": "d5b833f7-0b77-4dd8-a5a2-d330f227b08e",
           "target": "248126f2-9271-47da-b780-796ba5ab046f",
           "targetPort": "f4987e5d-863e-4db1-a8c1-e1b344c172cc",
           "points": [
             {
-              "id": "e1428d89-7514-414e-9677-e625dd7a3916",
+              "id": "81678ec7-9fea-420b-9d64-5f2fe024567d",
               "type": "point",
-              "x": 458.625,
-              "y": 518.5
+              "x": 1076,
+              "y": 852
             },
             {
-              "id": "857656bf-6157-4b2c-9542-63db5e42bcdd",
+              "id": "0dcc3e38-e231-4e30-9f7b-9a4597283a1c",
               "type": "point",
-              "x": 637.5,
-              "y": 579.5
+              "x": 630.5,
+              "y": 572
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "ca3b730b-2e90-49ad-8b9f-71c6313470ad": {
+          "id": "ca3b730b-2e90-49ad-8b9f-71c6313470ad",
+          "type": "default",
+          "selected": false,
+          "source": "52a2f4a2-afc4-4a4a-a3d5-6bac7d18d041",
+          "sourcePort": "5f836b93-5ed8-4074-a02e-908f5d5a25c4",
+          "target": "32a2c202-9ec3-4a75-8995-bc74db5ecffb",
+          "targetPort": "2c12620d-69a9-4581-b6e9-f6fef4038eff",
+          "points": [
+            {
+              "id": "77c58f8f-2bcb-4a6b-a7fe-b1d92e2e3b91",
+              "type": "point",
+              "x": 1546,
+              "y": 835
+            },
+            {
+              "id": "894c4aed-48a6-4784-9cc3-438ec89e5255",
+              "type": "point",
+              "x": 61.5,
+              "y": 494
             }
           ],
           "labels": [],
@@ -536,6 +620,7 @@
           ],
           "conditions": {
             "conditions": [
+              "hasItem",
               "hasItem"
             ],
             "args": [
@@ -543,12 +628,19 @@
                 "CABBAGE",
                 "1",
                 "false"
+              ],
+              [
+                "CABBAGE_DRAYNOR_MANOR",
+                "1",
+                "false"
               ]
             ],
             "ors": [
-              false
+              false,
+              true
             ],
             "negates": [
+              false,
               false
             ]
           }
@@ -727,7 +819,7 @@
               "negates": [
                 false
               ],
-              "text": "No, I will keep my cabbbages."
+              "text": "No, I will keep my cabbages."
             }
           ]
         },
@@ -773,7 +865,7 @@
           "portsOutOrder": [
             "90c8196e-4600-4279-a690-024053ea3e4b"
           ],
-          "text": "No, I will keep my cabbbages."
+          "text": "No, I will keep my cabbages."
         },
         "1d993301-8517-4004-8c57-83b8de1e235b": {
           "id": "1d993301-8517-4004-8c57-83b8de1e235b",
@@ -838,7 +930,8 @@
               "parentNode": "32a2c202-9ec3-4a75-8995-bc74db5ecffb",
               "links": [
                 "a6a4fd20-c620-43c7-b929-805413eab4f0",
-                "a574de10-6667-4544-bec9-6089b00cd8db"
+                "a574de10-6667-4544-bec9-6089b00cd8db",
+                "ca3b730b-2e90-49ad-8b9f-71c6313470ad"
               ],
               "in": true,
               "label": "❯"
@@ -866,7 +959,7 @@
               "alignment": "right",
               "parentNode": "32a2c202-9ec3-4a75-8995-bc74db5ecffb",
               "links": [
-                "1c0bbacb-6e80-426c-b471-3489d6749382"
+                "22da11b7-2b96-40e8-a0fc-85958f1dca17"
               ],
               "in": false,
               "label": "false"
@@ -978,7 +1071,7 @@
               "alignment": "left",
               "parentNode": "248126f2-9271-47da-b780-796ba5ab046f",
               "links": [
-                "1c0bbacb-6e80-426c-b471-3489d6749382"
+                "61c5c06d-554e-4f67-8bbd-2341aaeb31cc"
               ],
               "in": true,
               "label": "❯"
@@ -1058,6 +1151,146 @@
             "HEAD": "IRON_AXE:128"
           },
           "animated": "lunderwin"
+        },
+        "7f389d06-c4b3-4414-a72d-266bf0aff442": {
+          "id": "7f389d06-c4b3-4414-a72d-266bf0aff442",
+          "type": "condition",
+          "selected": false,
+          "x": 643,
+          "y": 804,
+          "ports": [
+            {
+              "id": "760ce22a-82d7-434c-a8d5-4dae6607a54a",
+              "type": "default",
+              "x": 630,
+              "y": 835,
+              "name": "in-1797448416251 ",
+              "alignment": "left",
+              "parentNode": "7f389d06-c4b3-4414-a72d-266bf0aff442",
+              "links": [
+                "22da11b7-2b96-40e8-a0fc-85958f1dca17"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "5fdd2a2a-765b-41b9-96ce-f06d7054194d",
+              "type": "default",
+              "x": 1063,
+              "y": 835,
+              "name": "out-1797448416251",
+              "alignment": "right",
+              "parentNode": "7f389d06-c4b3-4414-a72d-266bf0aff442",
+              "links": [
+                "98a484c8-5055-4bd0-a6a8-7929d47cfd7f"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "d5b833f7-0b77-4dd8-a5a2-d330f227b08e",
+              "type": "default",
+              "x": 1063,
+              "y": 852,
+              "name": "out-17974484162511",
+              "alignment": "right",
+              "parentNode": "7f389d06-c4b3-4414-a72d-266bf0aff442",
+              "links": [
+                "61c5c06d-554e-4f67-8bbd-2341aaeb31cc"
+              ],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "760ce22a-82d7-434c-a8d5-4dae6607a54a"
+          ],
+          "portsOutOrder": [
+            "5fdd2a2a-765b-41b9-96ce-f06d7054194d",
+            "d5b833f7-0b77-4dd8-a5a2-d330f227b08e"
+          ],
+          "conditions": {
+            "conditions": [
+              "hasItem"
+            ],
+            "args": [
+              [
+                "CABBAGE_DRAYNOR_MANOR",
+                "1",
+                "false"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "52a2f4a2-afc4-4a4a-a3d5-6bac7d18d041": {
+          "id": "52a2f4a2-afc4-4a4a-a3d5-6bac7d18d041",
+          "type": "action",
+          "selected": false,
+          "x": 1113,
+          "y": 804,
+          "ports": [
+            {
+              "id": "446db2d8-c4ab-4354-8d71-538700103054",
+              "type": "default",
+              "x": 1100,
+              "y": 835,
+              "name": "in-1797448416252 ",
+              "alignment": "left",
+              "parentNode": "52a2f4a2-afc4-4a4a-a3d5-6bac7d18d041",
+              "links": [
+                "98a484c8-5055-4bd0-a6a8-7929d47cfd7f"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "5f836b93-5ed8-4074-a02e-908f5d5a25c4",
+              "type": "default",
+              "x": 1533,
+              "y": 835,
+              "name": "out-1797448416252",
+              "alignment": "right",
+              "parentNode": "52a2f4a2-afc4-4a4a-a3d5-6bac7d18d041",
+              "links": [
+                "ca3b730b-2e90-49ad-8b9f-71c6313470ad"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "446db2d8-c4ab-4354-8d71-538700103054"
+          ],
+          "portsOutOrder": [
+            "5f836b93-5ed8-4074-a02e-908f5d5a25c4"
+          ],
+          "actions": {
+            "actions": [
+              "takeItem",
+              "giveItem"
+            ],
+            "args": [
+              [
+                "CABBAGE_DRAYNOR_MANOR",
+                "1",
+                "false"
+              ],
+              [
+                "COINS",
+                "100"
+              ]
+            ]
+          }
         }
       }
     }

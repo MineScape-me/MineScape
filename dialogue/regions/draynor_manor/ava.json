@@ -16077,60 +16077,6 @@
               "curvyness": 50,
               "selectedColor": "rgb(0,192,255)"
             },
-            "cc28bd93-21fa-4c51-a253-d431a7e8f94f": {
-              "id": "cc28bd93-21fa-4c51-a253-d431a7e8f94f",
-              "type": "default",
-              "source": "30622961-4224-453a-9b88-84c3ac0fcdce",
-              "sourcePort": "54126c9e-0392-472e-b047-c74c260800b7",
-              "target": "53e0fcc7-bb28-495f-abb3-68d204f6ac34",
-              "targetPort": "7faf7a50-38fe-450a-9ed7-d0f90db90050",
-              "points": [
-                {
-                  "id": "e81c263a-e97e-44f7-88c0-b457adb0aa7e",
-                  "type": "point",
-                  "x": 344.3906092424178,
-                  "y": 878.5468862368789
-                },
-                {
-                  "id": "6a194552-5c64-4f28-8567-3e45af3b4e7b",
-                  "type": "point",
-                  "x": 110.21875643701996,
-                  "y": 941.5468862368789
-                }
-              ],
-              "labels": [],
-              "width": 3,
-              "color": "gray",
-              "curvyness": 50,
-              "selectedColor": "rgb(0,192,255)"
-            },
-            "9dda5bc9-9d52-43f5-912b-446fa06d5e49": {
-              "id": "9dda5bc9-9d52-43f5-912b-446fa06d5e49",
-              "type": "default",
-              "source": "53e0fcc7-bb28-495f-abb3-68d204f6ac34",
-              "sourcePort": "55688b2b-f690-43c5-aa39-7611437ddcdf",
-              "target": "5fb2b5e9-3504-4fed-9d94-b79541650762",
-              "targetPort": "668196e2-d880-4be3-81ab-58af97ceb4e4",
-              "points": [
-                {
-                  "id": "a02eb425-4308-4f60-b6ab-837ad94aeeba",
-                  "type": "point",
-                  "x": 564.2500730208269,
-                  "y": 941.5468862368789
-                },
-                {
-                  "id": "d24ffb4b-827f-4c68-ae99-4a853db87a17",
-                  "type": "point",
-                  "x": 110.21875643701996,
-                  "y": 1034.546886236879
-                }
-              ],
-              "labels": [],
-              "width": 3,
-              "color": "gray",
-              "curvyness": 50,
-              "selectedColor": "rgb(0,192,255)"
-            },
             "127a7426-b935-4029-b8d9-e9f6f426efb3": {
               "id": "127a7426-b935-4029-b8d9-e9f6f426efb3",
               "type": "default",
@@ -16322,6 +16268,34 @@
               "color": "gray",
               "curvyness": 50,
               "selectedColor": "rgb(0,192,255)"
+            },
+            "9ede0445-da8d-4703-be6c-a83b3d0683e5": {
+              "id": "9ede0445-da8d-4703-be6c-a83b3d0683e5",
+              "type": "default",
+              "selected": false,
+              "source": "30622961-4224-453a-9b88-84c3ac0fcdce",
+              "sourcePort": "54126c9e-0392-472e-b047-c74c260800b7",
+              "target": "5fb2b5e9-3504-4fed-9d94-b79541650762",
+              "targetPort": "668196e2-d880-4be3-81ab-58af97ceb4e4",
+              "points": [
+                {
+                  "id": "4e560370-e891-41b6-9af5-882fcb3fce72",
+                  "type": "point",
+                  "x": 349.8906092424178,
+                  "y": 871.0468862368789
+                },
+                {
+                  "id": "76c2b7b3-71be-49df-8e56-703edc90931a",
+                  "type": "point",
+                  "x": 103.21875643701996,
+                  "y": 1027.046886236879
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
             }
           }
         },
@@ -16404,7 +16378,7 @@
               "portsOutOrder": [
                 "49ccd0f4-a90b-4d54-a626-6f60a92836f7"
               ],
-              "text": "Hello again. Are you after an upgrade to your device,\nor a new device, or some information, or would you like\nto see my goods for sale?"
+              "text": "Hello again. Are you after another device, or some\ninformation, or would you like to see my goods for\nsale?"
             },
             "8567118e-eca2-4328-8939-ff334520cc54": {
               "id": "8567118e-eca2-4328-8939-ff334520cc54",
@@ -16955,7 +16929,7 @@
                   "alignment": "right",
                   "parentNode": "30622961-4224-453a-9b88-84c3ac0fcdce",
                   "links": [
-                    "cc28bd93-21fa-4c51-a253-d431a7e8f94f"
+                    "9ede0445-da8d-4703-be6c-a83b3d0683e5"
                   ],
                   "in": false,
                   "label": "❯"
@@ -16970,52 +16944,6 @@
                 "54126c9e-0392-472e-b047-c74c260800b7"
               ],
               "text": "fired by nearby folks."
-            },
-            "53e0fcc7-bb28-495f-abb3-68d204f6ac34": {
-              "id": "53e0fcc7-bb28-495f-abb3-68d204f6ac34",
-              "type": "dialogue",
-              "selected": false,
-              "x": 115.72360822909361,
-              "y": 903.0531914893618,
-              "ports": [
-                {
-                  "id": "7faf7a50-38fe-450a-9ed7-d0f90db90050",
-                  "type": "default",
-                  "x": 102.71875643701996,
-                  "y": 934.0468862368789,
-                  "name": "in-1659298658900 ",
-                  "alignment": "left",
-                  "parentNode": "53e0fcc7-bb28-495f-abb3-68d204f6ac34",
-                  "links": [
-                    "cc28bd93-21fa-4c51-a253-d431a7e8f94f"
-                  ],
-                  "in": true,
-                  "label": "❯"
-                },
-                {
-                  "id": "55688b2b-f690-43c5-aa39-7611437ddcdf",
-                  "type": "default",
-                  "x": 556.7500730208269,
-                  "y": 934.0468862368789,
-                  "name": "out-1659298658900",
-                  "alignment": "right",
-                  "parentNode": "53e0fcc7-bb28-495f-abb3-68d204f6ac34",
-                  "links": [
-                    "9dda5bc9-9d52-43f5-912b-446fa06d5e49"
-                  ],
-                  "in": false,
-                  "label": "❯"
-                }
-              ],
-              "title": "Ava",
-              "color": "#dd341ee6",
-              "portsInOrder": [
-                "7faf7a50-38fe-450a-9ed7-d0f90db90050"
-              ],
-              "portsOutOrder": [
-                "55688b2b-f690-43c5-aa39-7611437ddcdf"
-              ],
-              "text": "Thirdly, there is an upgraded version available when\nyour Ranged level is 50 or greater, so visit me when\nyou have had more practice."
             },
             "5fb2b5e9-3504-4fed-9d94-b79541650762": {
               "id": "5fb2b5e9-3504-4fed-9d94-b79541650762",
@@ -17033,7 +16961,7 @@
                   "alignment": "left",
                   "parentNode": "5fb2b5e9-3504-4fed-9d94-b79541650762",
                   "links": [
-                    "9dda5bc9-9d52-43f5-912b-446fa06d5e49"
+                    "9ede0445-da8d-4703-be6c-a83b3d0683e5"
                   ],
                   "in": true,
                   "label": "❯"

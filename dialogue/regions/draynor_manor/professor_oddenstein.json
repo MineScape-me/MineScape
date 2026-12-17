@@ -3664,6 +3664,118 @@
               "color": "gray",
               "curvyness": 50,
               "selectedColor": "rgb(0,192,255)"
+            },
+            "9fe4625c-73c3-4d97-898f-c00a4bf11e9e": {
+              "id": "9fe4625c-73c3-4d97-898f-c00a4bf11e9e",
+              "type": "default",
+              "selected": false,
+              "source": "40aa74f3-07b1-4e10-8bfb-ac81ebe3313b",
+              "sourcePort": "a8467bea-93e4-4d13-aedc-2ab07aff875c",
+              "target": "6d141f1d-dc2f-4882-9918-76a1aac99b7e",
+              "targetPort": "72998cef-9488-4e14-9cdc-3dbb88deadc2",
+              "points": [
+                {
+                  "id": "04ccfb7d-5131-4084-8f1d-0053afadf836",
+                  "type": "point",
+                  "x": 614.578125,
+                  "y": 173
+                },
+                {
+                  "id": "3812ffd9-f644-4acb-a36c-044b24d98689",
+                  "type": "point",
+                  "x": 704.5,
+                  "y": 828
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "192f276f-5775-4bea-8e6c-fa9b0ba4a37a": {
+              "id": "192f276f-5775-4bea-8e6c-fa9b0ba4a37a",
+              "type": "default",
+              "selected": false,
+              "source": "6d141f1d-dc2f-4882-9918-76a1aac99b7e",
+              "sourcePort": "d0fd434b-0250-4672-925e-ceab65140007",
+              "target": "ee4bd76b-3d3b-452d-aa71-39525cdc6518",
+              "targetPort": "152483a4-6a3b-4527-9302-61034ab8183b",
+              "points": [
+                {
+                  "id": "f9f7141a-3764-428b-8af0-269b2dcd4fa5",
+                  "type": "point",
+                  "x": 1150,
+                  "y": 828
+                },
+                {
+                  "id": "4102820a-ab4a-4c41-b884-c0f1cb633793",
+                  "type": "point",
+                  "x": 1204.5,
+                  "y": 828
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "9ede1232-938e-46ed-b263-ae681a4bfe20": {
+              "id": "9ede1232-938e-46ed-b263-ae681a4bfe20",
+              "type": "default",
+              "selected": false,
+              "source": "ee4bd76b-3d3b-452d-aa71-39525cdc6518",
+              "sourcePort": "a43f38fc-7bdd-40bb-9265-46358f9d8cc8",
+              "target": "a83bdb2b-cc06-4b37-90e0-1c999ed6ac47",
+              "targetPort": "2c640710-8331-48e8-aa88-ebe73b8e575b",
+              "points": [
+                {
+                  "id": "145c4ee6-661c-40c2-b3ba-4bf03598faa9",
+                  "type": "point",
+                  "x": 1650,
+                  "y": 828
+                },
+                {
+                  "id": "25ae2df6-580f-4712-b6f1-2030ab2c56b1",
+                  "type": "point",
+                  "x": 1704.5,
+                  "y": 828
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "4a0b29fa-36c3-463e-937a-38d9a0a8ee0e": {
+              "id": "4a0b29fa-36c3-463e-937a-38d9a0a8ee0e",
+              "type": "default",
+              "selected": false,
+              "source": "a83bdb2b-cc06-4b37-90e0-1c999ed6ac47",
+              "sourcePort": "6254b2fc-a833-453c-b279-ef002a5be776",
+              "target": "3e0eba7d-81c7-4f37-9de8-6df7a3613f9d",
+              "targetPort": "2dd35972-9683-4eee-9419-e5d5a1611fcc",
+              "points": [
+                {
+                  "id": "d64e462d-79ee-45f2-a3c1-c91673dfd1c5",
+                  "type": "point",
+                  "x": 2150,
+                  "y": 828
+                },
+                {
+                  "id": "831683b7-d45d-4c8e-99f8-2bd210a3f260",
+                  "type": "point",
+                  "x": 2204.5,
+                  "y": 828
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
             }
           }
         },
@@ -3787,7 +3899,7 @@
                   "id": "5ddceb68-75b4-430b-8017-d569bdb401b6",
                   "type": "default",
                   "x": 527.453125,
-                  "y": 173,
+                  "y": 209,
                   "name": "out-1659747260593",
                   "alignment": "right",
                   "parentNode": "40aa74f3-07b1-4e10-8bfb-ac81ebe3313b",
@@ -3801,11 +3913,13 @@
                   "id": "a8467bea-93e4-4d13-aedc-2ab07aff875c",
                   "type": "default",
                   "x": 601.578125,
-                  "y": 209,
+                  "y": 173,
                   "name": "out-1659747264832",
                   "alignment": "right",
                   "parentNode": "40aa74f3-07b1-4e10-8bfb-ac81ebe3313b",
-                  "links": [],
+                  "links": [
+                    "9fe4625c-73c3-4d97-898f-c00a4bf11e9e"
+                  ],
                   "in": false,
                   "label": "❯"
                 }
@@ -3817,22 +3931,43 @@
               ],
               "portsOutOrder": [
                 "11f850e0-5f5a-4f93-bc92-c502f697d0c5",
-                "5ddceb68-75b4-430b-8017-d569bdb401b6",
-                "a8467bea-93e4-4d13-aedc-2ab07aff875c"
+                "a8467bea-93e4-4d13-aedc-2ab07aff875c",
+                "5ddceb68-75b4-430b-8017-d569bdb401b6"
               ],
               "options": [
                 {
                   "conditions": [
-                    ""
+                    "hasQuestCompleted"
                   ],
-                  "args": [],
+                  "args": [
+                    [
+                      "ERNEST_THE_CHICKEN"
+                    ]
+                  ],
+                  "ors": [
+                    false
+                  ],
+                  "negates": [
+                    true
+                  ],
+                  "text": "What does this machine do?"
+                },
+                {
+                  "conditions": [
+                    "hasQuestCompleted"
+                  ],
+                  "args": [
+                    [
+                      "ERNEST_THE_CHICKEN"
+                    ]
+                  ],
                   "ors": [
                     false
                   ],
                   "negates": [
                     false
                   ],
-                  "text": "What does this machine do?"
+                  "text": "What does the portal machine do?"
                 },
                 {
                   "conditions": [
@@ -4074,6 +4209,188 @@
                 "71140a18-5a55-4dbc-8168-3301684c109f"
               ],
               "text": "It has also spent time as a time travel machine, and a\ndramatic lightning generator, and a thing for generating\nmonsters."
+            },
+            "6d141f1d-dc2f-4882-9918-76a1aac99b7e": {
+              "id": "6d141f1d-dc2f-4882-9918-76a1aac99b7e",
+              "type": "dialogue",
+              "selected": false,
+              "x": 717,
+              "y": 797,
+              "ports": [
+                {
+                  "id": "72998cef-9488-4e14-9cdc-3dbb88deadc2",
+                  "type": "default",
+                  "x": 704,
+                  "y": 828,
+                  "name": "in-1797448198884 ",
+                  "alignment": "left",
+                  "parentNode": "6d141f1d-dc2f-4882-9918-76a1aac99b7e",
+                  "links": [
+                    "9fe4625c-73c3-4d97-898f-c00a4bf11e9e"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "d0fd434b-0250-4672-925e-ceab65140007",
+                  "type": "default",
+                  "x": 1137,
+                  "y": 828,
+                  "name": "out-1797448198885",
+                  "alignment": "right",
+                  "parentNode": "6d141f1d-dc2f-4882-9918-76a1aac99b7e",
+                  "links": [
+                    "192f276f-5775-4bea-8e6c-fa9b0ba4a37a"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "<player>",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "72998cef-9488-4e14-9cdc-3dbb88deadc2"
+              ],
+              "portsOutOrder": [
+                "d0fd434b-0250-4672-925e-ceab65140007"
+              ],
+              "text": "What does the portal machine do?"
+            },
+            "ee4bd76b-3d3b-452d-aa71-39525cdc6518": {
+              "id": "ee4bd76b-3d3b-452d-aa71-39525cdc6518",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1217,
+              "y": 797,
+              "ports": [
+                {
+                  "id": "152483a4-6a3b-4527-9302-61034ab8183b",
+                  "type": "default",
+                  "x": 1204,
+                  "y": 828,
+                  "name": "in-1797448198886 ",
+                  "alignment": "left",
+                  "parentNode": "ee4bd76b-3d3b-452d-aa71-39525cdc6518",
+                  "links": [
+                    "192f276f-5775-4bea-8e6c-fa9b0ba4a37a"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "a43f38fc-7bdd-40bb-9265-46358f9d8cc8",
+                  "type": "default",
+                  "x": 1637,
+                  "y": 828,
+                  "name": "out-1797448198887",
+                  "alignment": "right",
+                  "parentNode": "ee4bd76b-3d3b-452d-aa71-39525cdc6518",
+                  "links": [
+                    "9ede1232-938e-46ed-b263-ae681a4bfe20"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Professor Oddenstein",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "152483a4-6a3b-4527-9302-61034ab8183b"
+              ],
+              "portsOutOrder": [
+                "a43f38fc-7bdd-40bb-9265-46358f9d8cc8"
+              ],
+              "text": "Ah, an interesting question! I believe it should create\na rift in the very fabric of space! Opening a portal\nto some, hitherto undiscovered plane that exists\nparallel to our own."
+            },
+            "a83bdb2b-cc06-4b37-90e0-1c999ed6ac47": {
+              "id": "a83bdb2b-cc06-4b37-90e0-1c999ed6ac47",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1717,
+              "y": 797,
+              "ports": [
+                {
+                  "id": "2c640710-8331-48e8-aa88-ebe73b8e575b",
+                  "type": "default",
+                  "x": 1704,
+                  "y": 828,
+                  "name": "in-1797448198888 ",
+                  "alignment": "left",
+                  "parentNode": "a83bdb2b-cc06-4b37-90e0-1c999ed6ac47",
+                  "links": [
+                    "9ede1232-938e-46ed-b263-ae681a4bfe20"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "6254b2fc-a833-453c-b279-ef002a5be776",
+                  "type": "default",
+                  "x": 2137,
+                  "y": 828,
+                  "name": "out-1797448198889",
+                  "alignment": "right",
+                  "parentNode": "a83bdb2b-cc06-4b37-90e0-1c999ed6ac47",
+                  "links": [
+                    "4a0b29fa-36c3-463e-937a-38d9a0a8ee0e"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "<player>",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "2c640710-8331-48e8-aa88-ebe73b8e575b"
+              ],
+              "portsOutOrder": [
+                "6254b2fc-a833-453c-b279-ef002a5be776"
+              ],
+              "text": "Huh?"
+            },
+            "3e0eba7d-81c7-4f37-9de8-6df7a3613f9d": {
+              "id": "3e0eba7d-81c7-4f37-9de8-6df7a3613f9d",
+              "type": "dialogue",
+              "selected": false,
+              "x": 2217,
+              "y": 797,
+              "ports": [
+                {
+                  "id": "2dd35972-9683-4eee-9419-e5d5a1611fcc",
+                  "type": "default",
+                  "x": 2204,
+                  "y": 828,
+                  "name": "in-1797448198890 ",
+                  "alignment": "left",
+                  "parentNode": "3e0eba7d-81c7-4f37-9de8-6df7a3613f9d",
+                  "links": [
+                    "4a0b29fa-36c3-463e-937a-38d9a0a8ee0e"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "7f68f590-38a9-4f7f-986f-aaa88c2defe5",
+                  "type": "default",
+                  "x": 2637,
+                  "y": 828,
+                  "name": "out-1797448198891",
+                  "alignment": "right",
+                  "parentNode": "3e0eba7d-81c7-4f37-9de8-6df7a3613f9d",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Professor Oddenstein",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "2dd35972-9683-4eee-9419-e5d5a1611fcc"
+              ],
+              "portsOutOrder": [
+                "7f68f590-38a9-4f7f-986f-aaa88c2defe5"
+              ],
+              "text": "It's a teleport machine."
             }
           }
         }

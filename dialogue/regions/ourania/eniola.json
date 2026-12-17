@@ -1754,7 +1754,7 @@
           "portsOutOrder": [
             "74682496-26b5-4792-84ac-3768fe38cd1f"
           ],
-          "text": " So that is why I am here."
+          "text": "So that is why I am here."
         },
         "72a71df9-bfdd-4632-b00e-20a8ff7b4f89": {
           "id": "72a71df9-bfdd-4632-b00e-20a8ff7b4f89",
@@ -2539,7 +2539,7 @@
           "portsOutOrder": [
             "866463ea-58ab-4db6-9af1-8ba9e5a3d6c1"
           ],
-          "text": "It's not that I don't trust you, but as the old\nadage goes: 'Payment comes before friends.'"
+          "text": "It's not that I don't trust you, old girl, but as the\nold adage goes: 'Payment comes before friends.'"
         },
         "162318d6-e964-4b8e-bafc-ec9c3caf16a2": {
           "id": "162318d6-e964-4b8e-bafc-ec9c3caf16a2",
@@ -2781,17 +2781,23 @@
           ],
           "conditions": {
             "conditions": [
+              "npcInteraction",
               "npcInteraction"
             ],
             "args": [
+              [
+                "SHIFT"
+              ],
               [
                 "RIGHT_CLICK"
               ]
             ],
             "ors": [
+              false,
               false
             ],
             "negates": [
+              false,
               false
             ]
           }

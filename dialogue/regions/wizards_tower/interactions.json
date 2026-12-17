@@ -101,8 +101,8 @@
           "selected": false,
           "source": "2db9ccce-15ec-4e70-bbfc-39b285cce441",
           "sourcePort": "10773df0-9c7b-419a-ab0f-3a947e7106bf",
-          "target": "26512e84-1dc0-427b-af7b-053e7f0eac60",
-          "targetPort": "dfe5d928-545a-4cef-b065-d75732ee524f",
+          "target": "ade1cc9e-c17c-4342-98a6-74c6004f4933",
+          "targetPort": "75fdc86a-45e9-46bf-bb93-27005ddb4dd3",
           "points": [
             {
               "id": "9e411c13-c487-4093-aeb1-8f8d66b2b685",
@@ -114,6 +114,34 @@
               "id": "962b8577-b407-4144-93ed-3bd5b06398f2",
               "type": "point",
               "x": 1497,
+              "y": 301
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "2ccaa50c-b65d-49ea-9800-32e61cd764c8": {
+          "id": "2ccaa50c-b65d-49ea-9800-32e61cd764c8",
+          "type": "default",
+          "selected": false,
+          "source": "ade1cc9e-c17c-4342-98a6-74c6004f4933",
+          "sourcePort": "cc636810-57f7-4993-9819-7485fb0eda24",
+          "target": "26512e84-1dc0-427b-af7b-053e7f0eac60",
+          "targetPort": "dfe5d928-545a-4cef-b065-d75732ee524f",
+          "points": [
+            {
+              "id": "afd6cde9-1dab-4036-815a-3c793857bb2b",
+              "type": "point",
+              "x": 1890,
+              "y": 318
+            },
+            {
+              "id": "b8e464f9-e53b-4ec6-a278-dc854d21cc8d",
+              "type": "point",
+              "x": 1917,
               "y": 301
             }
           ],
@@ -415,7 +443,8 @@
           "actions": {
             "actions": [
               "setQuest",
-              "giveItem"
+              "giveItem",
+              "basicAction"
             ],
             "args": [
               [
@@ -425,25 +454,28 @@
               [
                 "GHOSTS_SKULL",
                 "1"
+              ],
+              [
+                "RESTLESS_GHOST_SKELETON"
               ]
             ]
           }
         },
-        "26512e84-1dc0-427b-af7b-053e7f0eac60": {
-          "id": "26512e84-1dc0-427b-af7b-053e7f0eac60",
-          "type": "action",
+        "ade1cc9e-c17c-4342-98a6-74c6004f4933": {
+          "id": "ade1cc9e-c17c-4342-98a6-74c6004f4933",
+          "type": "condition",
           "selected": false,
           "x": 1510,
           "y": 270,
           "ports": [
             {
-              "id": "dfe5d928-545a-4cef-b065-d75732ee524f",
+              "id": "75fdc86a-45e9-46bf-bb93-27005ddb4dd3",
               "type": "default",
               "x": 1497,
               "y": 301,
-              "name": "in-1795812797743 ",
+              "name": "in-1797900000001 ",
               "alignment": "left",
-              "parentNode": "26512e84-1dc0-427b-af7b-053e7f0eac60",
+              "parentNode": "ade1cc9e-c17c-4342-98a6-74c6004f4933",
               "links": [
                 "c60a3f0f-767f-4a8d-9ce1-b82f8ae0bd9e"
               ],
@@ -451,9 +483,85 @@
               "label": "❯"
             },
             {
-              "id": "caa0b7d2-03d7-4c98-9761-6b7e13db040f",
+              "id": "f7e1f524-25cf-492b-9772-6cb956e7db26",
               "type": "default",
               "x": 1890,
+              "y": 301,
+              "name": "out-1797900000001",
+              "alignment": "right",
+              "parentNode": "ade1cc9e-c17c-4342-98a6-74c6004f4933",
+              "links": [],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "cc636810-57f7-4993-9819-7485fb0eda24",
+              "type": "default",
+              "x": 1890,
+              "y": 318,
+              "name": "out-17979000000011",
+              "alignment": "right",
+              "parentNode": "ade1cc9e-c17c-4342-98a6-74c6004f4933",
+              "links": [
+                "2ccaa50c-b65d-49ea-9800-32e61cd764c8"
+              ],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "75fdc86a-45e9-46bf-bb93-27005ddb4dd3"
+          ],
+          "portsOutOrder": [
+            "f7e1f524-25cf-492b-9772-6cb956e7db26",
+            "cc636810-57f7-4993-9819-7485fb0eda24"
+          ],
+          "conditions": {
+            "conditions": [
+              "hasItem"
+            ],
+            "args": [
+              [
+                "GHOSTS_SKULL",
+                "1",
+                "false"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "26512e84-1dc0-427b-af7b-053e7f0eac60": {
+          "id": "26512e84-1dc0-427b-af7b-053e7f0eac60",
+          "type": "action",
+          "selected": false,
+          "x": 1930,
+          "y": 270,
+          "ports": [
+            {
+              "id": "dfe5d928-545a-4cef-b065-d75732ee524f",
+              "type": "default",
+              "x": 1917,
+              "y": 301,
+              "name": "in-1795812797743 ",
+              "alignment": "left",
+              "parentNode": "26512e84-1dc0-427b-af7b-053e7f0eac60",
+              "links": [
+                "2ccaa50c-b65d-49ea-9800-32e61cd764c8"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "caa0b7d2-03d7-4c98-9761-6b7e13db040f",
+              "type": "default",
+              "x": 2310,
               "y": 301,
               "name": "out-1795812797743",
               "alignment": "right",
@@ -473,12 +581,16 @@
           ],
           "actions": {
             "actions": [
-              "giveItem"
+              "giveItem",
+              "basicAction"
             ],
             "args": [
               [
                 "GHOSTS_SKULL",
                 "1"
+              ],
+              [
+                "RESTLESS_GHOST_SKELETON"
               ]
             ]
           }

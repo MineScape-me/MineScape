@@ -296,7 +296,7 @@
             "ad629b92-475b-4cc2-a0f5-9104f639bf0d"
           ],
           "locations": [
-            "669.50, 68.00, -566.50, 135.00, 0.00",
+            "673.50, 68.00, -580.50, 0.00, 0.00",
             "-106.50, 69.00, -257.50, 0.00, 0.00",
             "-848, 66, -659, 0, 0"
           ],
@@ -309,6 +309,12 @@
               "trait": "skintrait",
               "args": {
                 "skin": "ESTATE_AGENT"
+              }
+            },
+            {
+              "trait": "capetrait",
+              "args": {
+                "itemStack": "CONSTRUCT_CAPE"
               }
             }
           ],
@@ -1268,7 +1274,7 @@
               "portsOutOrder": [
                 "167a95ab-7b34-4e3d-ab2a-357e7202920f"
               ],
-              "text": "They created several folded-space regions across\"\nGielinor. Each one contains hundreds of small plots\nwhere people can build houses."
+              "text": "They created several folded-space regions across\nGielinor. Each one contains hundreds of small plots\nwhere people can build houses."
             },
             "2d9b6413-710c-4810-8477-4814a25a6075": {
               "id": "2d9b6413-710c-4810-8477-4814a25a6075",
@@ -1674,7 +1680,7 @@
                   "negates": [
                     false
                   ],
-                  "text": "No thanks."
+                  "text": "No thanks"
                 }
               ]
             },
@@ -2128,7 +2134,7 @@
                   "label": "❯"
                 }
               ],
-              "title": "<player>",
+              "title": "Estate agent",
               "color": "#dd341ee6",
               "portsInOrder": [
                 "29fe8303-2e5f-4f8d-adb9-8cdaa24f1e17"
@@ -2603,62 +2609,6 @@
               "curvyness": 50,
               "selectedColor": "rgb(0,192,255)"
             },
-            "a533e24d-6fbb-41bd-941a-63b3479ec559": {
-              "id": "a533e24d-6fbb-41bd-941a-63b3479ec559",
-              "type": "default",
-              "selected": false,
-              "source": "0006cfc9-a56b-4cb9-8899-252b50a18b47",
-              "sourcePort": "3510e323-0108-41d1-8e0b-cb6a82934b09",
-              "target": "2e34f769-ddfd-4d0a-891e-4777c5367f6d",
-              "targetPort": "26475d6d-27cd-4578-8081-90f7e2b16d84",
-              "points": [
-                {
-                  "id": "57b7bafb-ff80-48d3-b19c-e002586a6023",
-                  "type": "point",
-                  "x": 732.5937852553172,
-                  "y": 509.03123757631374
-                },
-                {
-                  "id": "01d67058-6b26-4717-adaa-9765d157d79f",
-                  "type": "point",
-                  "x": 272.5781403254707,
-                  "y": 586.7187400675446
-                }
-              ],
-              "labels": [],
-              "width": 3,
-              "color": "gray",
-              "curvyness": 50,
-              "selectedColor": "rgb(0,192,255)"
-            },
-            "89870428-3e06-4fbc-a62b-4e1643a0bd50": {
-              "id": "89870428-3e06-4fbc-a62b-4e1643a0bd50",
-              "type": "default",
-              "selected": false,
-              "source": "0006cfc9-a56b-4cb9-8899-252b50a18b47",
-              "sourcePort": "ead16136-9a37-4cd8-a315-0cc80f332fd3",
-              "target": "d9712757-2b7a-495b-b825-ce8122e78071",
-              "targetPort": "9d75ca67-fd6b-4e91-b0b1-7cbe583f2bc0",
-              "points": [
-                {
-                  "id": "fe8dba2b-a71b-497b-a037-ee3d6076b7e8",
-                  "type": "point",
-                  "x": 734.7344002903938,
-                  "y": 526.0312350850829
-                },
-                {
-                  "id": "d403bc5d-0a85-4fb5-a01c-e38be1be52ae",
-                  "type": "point",
-                  "x": 530.9531104307001,
-                  "y": 581.6249701376976
-                }
-              ],
-              "labels": [],
-              "width": 3,
-              "color": "gray",
-              "curvyness": 50,
-              "selectedColor": "rgb(0,192,255)"
-            },
             "677441a5-ad4d-41f2-9a73-040a07a7854e": {
               "id": "677441a5-ad4d-41f2-9a73-040a07a7854e",
               "type": "default",
@@ -2819,6 +2769,482 @@
                   "type": "point",
                   "x": -546.9687546043756,
                   "y": 538.2187350850828
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "d297d108-8409-4f69-b4b4-75b44c7c8c8f": {
+              "id": "d297d108-8409-4f69-b4b4-75b44c7c8c8f",
+              "type": "default",
+              "selected": false,
+              "source": "0006cfc9-a56b-4cb9-8899-252b50a18b47",
+              "sourcePort": "3510e323-0108-41d1-8e0b-cb6a82934b09",
+              "target": "d9712757-2b7a-495b-b825-ce8122e78071",
+              "targetPort": "9d75ca67-fd6b-4e91-b0b1-7cbe583f2bc0",
+              "points": [
+                {
+                  "id": "9a918692-d3b2-4f17-826f-2a4823a05a47",
+                  "type": "point",
+                  "x": 738.0937852553172,
+                  "y": 501.53123757631374
+                },
+                {
+                  "id": "21294cf5-f26f-47f8-a17d-4acac06b1809",
+                  "type": "point",
+                  "x": 523.9531104307001,
+                  "y": 574.1249701376976
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "57696b15-de01-4126-8b7a-60269aace378": {
+              "id": "57696b15-de01-4126-8b7a-60269aace378",
+              "type": "default",
+              "selected": false,
+              "source": "0006cfc9-a56b-4cb9-8899-252b50a18b47",
+              "sourcePort": "ead16136-9a37-4cd8-a315-0cc80f332fd3",
+              "target": "b01d1ac2-bfe0-4474-96ab-7e4c65c22ed6",
+              "targetPort": "b49e41a7-4bd9-4f5e-8c23-6af40de7d360",
+              "points": [
+                {
+                  "id": "ae2ce4ac-824e-4990-9a06-d1eb9af1caad",
+                  "type": "point",
+                  "x": 740.2344002903938,
+                  "y": 518.5312350850829
+                },
+                {
+                  "id": "54253a75-8c1e-45b9-b243-343eec3062b5",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 1139.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "73ee2a54-b618-4a3d-9a38-06d5202e9619": {
+              "id": "73ee2a54-b618-4a3d-9a38-06d5202e9619",
+              "type": "default",
+              "selected": false,
+              "source": "b01d1ac2-bfe0-4474-96ab-7e4c65c22ed6",
+              "sourcePort": "51618671-53fd-4533-81a7-af69d821ea8f",
+              "target": "2e34f769-ddfd-4d0a-891e-4777c5367f6d",
+              "targetPort": "26475d6d-27cd-4578-8081-90f7e2b16d84",
+              "points": [
+                {
+                  "id": "cf3f53eb-60d5-4dfa-a249-a19bd4ba3480",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 1139.708894878706
+                },
+                {
+                  "id": "e7d93a88-2062-468a-a4b7-a19ec210c8c6",
+                  "type": "point",
+                  "x": 265.5781403254707,
+                  "y": 579.2187400675446
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "2872621e-9b4c-4dc4-af10-693667d309ed": {
+              "id": "2872621e-9b4c-4dc4-af10-693667d309ed",
+              "type": "default",
+              "selected": false,
+              "source": "b01d1ac2-bfe0-4474-96ab-7e4c65c22ed6",
+              "sourcePort": "101879f8-590c-4dc0-9c71-64d2d0c7677b",
+              "target": "ec4188f7-c8d7-4a59-9887-9b139b10b9a3",
+              "targetPort": "7315b02b-f3da-4afb-a3e1-ea04988debad",
+              "points": [
+                {
+                  "id": "ea2b3501-52fc-4dc8-b68d-51627819b07b",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 1156.708894878706
+                },
+                {
+                  "id": "26d53bf6-ba84-49f5-9c44-f42334b57bc8",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 1259.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "9bf5553f-9c95-4ed2-9aed-01c92d61a8dc": {
+              "id": "9bf5553f-9c95-4ed2-9aed-01c92d61a8dc",
+              "type": "default",
+              "selected": false,
+              "source": "43184692-2ea9-44cb-8386-5cab4c032673",
+              "sourcePort": "15b906dc-7b6a-44c1-bd19-40157e9e7fed",
+              "target": "260293f5-e619-4e66-9548-d2a3b4686d22",
+              "targetPort": "5e7f1804-3a11-4b2a-bb5f-171d0eaca988",
+              "points": [
+                {
+                  "id": "2c8e7b12-c11b-4a4f-a1be-ab6c3be9096a",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 1379.708894878706
+                },
+                {
+                  "id": "b4b9054b-47b1-4d05-bc8f-acb13bb69616",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 1499.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "42957b44-5f43-44f1-9156-ad9fc308fe3a": {
+              "id": "42957b44-5f43-44f1-9156-ad9fc308fe3a",
+              "type": "default",
+              "selected": false,
+              "source": "4aa4b0d1-673a-4d16-b437-40b392c5110a",
+              "sourcePort": "bb90af35-470d-4ef9-afe3-a056cae891b7",
+              "target": "43184692-2ea9-44cb-8386-5cab4c032673",
+              "targetPort": "2f4d0ccc-d322-4558-b5bf-ff99f8218278",
+              "points": [
+                {
+                  "id": "2eab8a04-8124-45d1-9ffe-e57776f14335",
+                  "type": "point",
+                  "x": 651.8905705710062,
+                  "y": 309.00002494477695
+                },
+                {
+                  "id": "30976d9b-fa1e-42c2-bce2-9ad8b7a143a5",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 1379.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "d1b7c04a-be56-4bd8-a4b3-ca56f0e16555": {
+              "id": "d1b7c04a-be56-4bd8-a4b3-ca56f0e16555",
+              "type": "default",
+              "selected": false,
+              "source": "260293f5-e619-4e66-9548-d2a3b4686d22",
+              "sourcePort": "24232d10-11d1-42ed-b7ed-014f744e0c04",
+              "target": "8e822e78-4062-45cc-b512-dc742853b8f9",
+              "targetPort": "6a564bc8-d455-4255-92bf-a35d4a595025",
+              "points": [
+                {
+                  "id": "dd65bfeb-13e2-4dbc-bda9-21a3396e5c8d",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 1499.708894878706
+                },
+                {
+                  "id": "b0d8a443-00db-4204-a7a3-bf65ed0ffe0c",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 1619.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "6c911254-1046-4c99-ba3a-532923794d07": {
+              "id": "6c911254-1046-4c99-ba3a-532923794d07",
+              "type": "default",
+              "selected": false,
+              "source": "c51f6250-1cae-44f1-aa6b-e86868a42363",
+              "sourcePort": "4e999772-c0f5-4872-9b65-b545d49f2863",
+              "target": "896321a0-a3b7-40dd-a929-53b01dce7ee7",
+              "targetPort": "98127e9e-6ebc-4f0e-9084-f938cb3af9a6",
+              "points": [
+                {
+                  "id": "07a22358-1c46-40ae-b29a-411d104d1df7",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 1739.708894878706
+                },
+                {
+                  "id": "cc26c684-c3a0-45b2-9896-7b14df7a6d35",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 1859.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "95ee639a-0d9b-4983-a673-94c951e29f34": {
+              "id": "95ee639a-0d9b-4983-a673-94c951e29f34",
+              "type": "default",
+              "selected": false,
+              "source": "8e822e78-4062-45cc-b512-dc742853b8f9",
+              "sourcePort": "1500d306-fb94-40b9-b05c-f421c4af203e",
+              "target": "c51f6250-1cae-44f1-aa6b-e86868a42363",
+              "targetPort": "417dfdcd-f17a-4a34-8985-36ce58b04c1d",
+              "points": [
+                {
+                  "id": "74eb7db0-a334-4120-b2ee-cdfcbff5cdd9",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 1619.708894878706
+                },
+                {
+                  "id": "c4d65691-48e4-4be7-92ac-8044017ad57a",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 1739.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "8ef8193b-4efc-46c1-8baa-02b5a25f3a98": {
+              "id": "8ef8193b-4efc-46c1-8baa-02b5a25f3a98",
+              "type": "default",
+              "selected": false,
+              "source": "8e822e78-4062-45cc-b512-dc742853b8f9",
+              "sourcePort": "5089685f-53c1-49b3-816e-3af39f2a54e6",
+              "target": "921a332c-0b0f-4de7-a6b5-7cf2c1a30835",
+              "targetPort": "370cde69-1ccd-4fc9-8244-3cf458047f29",
+              "points": [
+                {
+                  "id": "aef1c188-5097-453e-b705-0811972f0166",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 1636.708894878706
+                },
+                {
+                  "id": "4a5f5e9f-f937-44c5-89ce-8e4c289eaba3",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 1979.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "fa53d35e-946a-4e53-bfd4-c56f4ebf9cba": {
+              "id": "fa53d35e-946a-4e53-bfd4-c56f4ebf9cba",
+              "type": "default",
+              "selected": false,
+              "source": "921a332c-0b0f-4de7-a6b5-7cf2c1a30835",
+              "sourcePort": "4582e21f-8a6d-492c-8f76-809c00d0008a",
+              "target": "df45e6a9-6750-4463-84ce-429ccc162d3e",
+              "targetPort": "ce01da94-1d1c-4233-ac5d-6a91a0f78bb9",
+              "points": [
+                {
+                  "id": "661b5607-bd03-4dc2-97b7-5ecd7b9c4a07",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 1979.708894878706
+                },
+                {
+                  "id": "d43e7578-8f64-431d-9b47-c4f78cc51e1d",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 2099.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "231aceae-1525-4168-a6ea-5767bd7c9746": {
+              "id": "231aceae-1525-4168-a6ea-5767bd7c9746",
+              "type": "default",
+              "selected": false,
+              "source": "3ebcb52f-a44b-453d-a6b8-1040f8999221",
+              "sourcePort": "1f011242-7502-40e6-b0e1-b64eca1b9756",
+              "target": "5f1464f6-6bf1-4c09-b6d6-f3359f3c784e",
+              "targetPort": "5e003bf0-a00e-408d-8a22-adf7ea913ff1",
+              "points": [
+                {
+                  "id": "73a17516-0811-488d-94a8-799fbf841c34",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 2219.708894878706
+                },
+                {
+                  "id": "cb14df0b-0369-49a4-9773-dbb7e4eac161",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 2339.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "7384e7d5-d606-4ec4-b53b-d8682f8c6639": {
+              "id": "7384e7d5-d606-4ec4-b53b-d8682f8c6639",
+              "type": "default",
+              "selected": false,
+              "source": "df45e6a9-6750-4463-84ce-429ccc162d3e",
+              "sourcePort": "4a5fcd72-46f8-4d1b-9ea7-ac894228b405",
+              "target": "3ebcb52f-a44b-453d-a6b8-1040f8999221",
+              "targetPort": "7c8ec042-60e0-4236-93a8-a7ab8842a5a4",
+              "points": [
+                {
+                  "id": "26eb9f07-171b-4e77-8b8b-6c1f809aa825",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 2116.708894878706
+                },
+                {
+                  "id": "9c7daedd-3f71-4715-a2a1-6e5c33bafe4e",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 2219.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "d3853152-6928-4cb8-ac49-f8704437c05a": {
+              "id": "d3853152-6928-4cb8-ac49-f8704437c05a",
+              "type": "default",
+              "selected": false,
+              "source": "df45e6a9-6750-4463-84ce-429ccc162d3e",
+              "sourcePort": "2fc1c942-147f-4655-84e5-ad78374ca2ed",
+              "target": "d4e7bb3f-a4bf-44ae-a300-1a9ffe78371c",
+              "targetPort": "67705f38-25bf-4fc4-addc-a27e8b9f2ea1",
+              "points": [
+                {
+                  "id": "1fbd5588-f0f7-4eb8-bd46-efe64ac83501",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 2099.708894878706
+                },
+                {
+                  "id": "ceafb5a7-f41d-4ecd-ab3b-20329a9260e2",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 2459.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "f3866857-f123-434a-b371-b56d747d1b81": {
+              "id": "f3866857-f123-434a-b371-b56d747d1b81",
+              "type": "default",
+              "selected": false,
+              "source": "d4e7bb3f-a4bf-44ae-a300-1a9ffe78371c",
+              "sourcePort": "f66edfce-3d15-4dde-a999-ceafbbcb65dd",
+              "target": "e38ce23f-7fce-4e25-ba86-d778a25f9d3c",
+              "targetPort": "4906d3fe-d0aa-4d87-a745-dcc25557c7fb",
+              "points": [
+                {
+                  "id": "9bb3e5f8-298f-4298-ae47-e500785c4d9a",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 2476.708894878706
+                },
+                {
+                  "id": "201411d5-b6bb-4341-9802-afc1c519dc6d",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 2579.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "5d31e0aa-0053-416a-bfb5-1c27417d6612": {
+              "id": "5d31e0aa-0053-416a-bfb5-1c27417d6612",
+              "type": "default",
+              "selected": false,
+              "source": "d4e7bb3f-a4bf-44ae-a300-1a9ffe78371c",
+              "sourcePort": "c0e78511-3f98-4e7b-8d29-fd0600c96bef",
+              "target": "9ed9c779-fa53-4705-92ca-87b5c122ffdf",
+              "targetPort": "369488e3-9c13-4a70-813e-6414be8dc720",
+              "points": [
+                {
+                  "id": "a0f2532f-14f8-4353-b4cc-88a9a90669f9",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 2459.708894878706
+                },
+                {
+                  "id": "d0956fb0-fe80-4b7c-8ed9-dbc9d86400f1",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 2699.708894878706
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "597cb9ac-53d9-448e-afc8-5aad25036615": {
+              "id": "597cb9ac-53d9-448e-afc8-5aad25036615",
+              "type": "default",
+              "selected": false,
+              "source": "9ed9c779-fa53-4705-92ca-87b5c122ffdf",
+              "sourcePort": "9064d38e-dbe9-4e43-a049-c6f17de1c898",
+              "target": "4c3d368f-31b8-47fd-8dc3-7525b715196c",
+              "targetPort": "764b3d2e-7076-4293-b295-48b72192c679",
+              "points": [
+                {
+                  "id": "d98878de-8878-40e9-b029-8478fb6e28cf",
+                  "type": "point",
+                  "x": 3433,
+                  "y": 2699.708894878706
+                },
+                {
+                  "id": "73cf138c-4508-4f3a-88b2-34f405552dc2",
+                  "type": "point",
+                  "x": 2987.5,
+                  "y": 2819.708894878706
                 }
               ],
               "labels": [],
@@ -3000,6 +3426,20 @@
                   ],
                   "in": false,
                   "label": "❯"
+                },
+                {
+                  "id": "bb90af35-470d-4ef9-afe3-a056cae891b7",
+                  "type": "default",
+                  "x": 638.8905705710062,
+                  "y": 309.00002494477695,
+                  "name": "out-1797447985327",
+                  "alignment": "right",
+                  "parentNode": "4aa4b0d1-673a-4d16-b437-40b392c5110a",
+                  "links": [
+                    "42957b44-5f43-44f1-9156-ad9fc308fe3a"
+                  ],
+                  "in": false,
+                  "label": "❯"
                 }
               ],
               "title": "Select an option.",
@@ -3012,7 +3452,8 @@
                 "9d7395c9-f5d1-49db-b82f-78391c190070",
                 "e89c8c57-2293-4888-a48f-54987dc3e99a",
                 "f389a085-5a3c-46d5-95e3-4c8deedd110d",
-                "f69795a5-54e0-4c79-ae0a-a187c35ea2cf"
+                "f69795a5-54e0-4c79-ae0a-a187c35ea2cf",
+                "bb90af35-470d-4ef9-afe3-a056cae891b7"
               ],
               "options": [
                 {
@@ -3052,7 +3493,7 @@
                   "negates": [
                     false
                   ],
-                  "text": "Could I have a Construction guidebook?"
+                  "text": "Could I have a Construction guide book?"
                 },
                 {
                   "conditions": [
@@ -3069,9 +3510,15 @@
                 },
                 {
                   "conditions": [
-                    ""
+                    "skillLevel"
                   ],
-                  "args": [],
+                  "args": [
+                    [
+                      "CONSTRUCTION",
+                      "<",
+                      "99"
+                    ]
+                  ],
                   "ors": [
                     false
                   ],
@@ -3079,6 +3526,25 @@
                     false
                   ],
                   "text": "Tell me about that skillcape you're wearing."
+                },
+                {
+                  "conditions": [
+                    "skillLevel"
+                  ],
+                  "args": [
+                    [
+                      "CONSTRUCTION",
+                      ">=",
+                      "99"
+                    ]
+                  ],
+                  "ors": [
+                    false
+                  ],
+                  "negates": [
+                    false
+                  ],
+                  "text": "Can you sell me a Skillcape of Construction?"
                 }
               ]
             },
@@ -3218,7 +3684,7 @@
               "portsOutOrder": [
                 "167a95ab-7b34-4e3d-ab2a-357e7202920f"
               ],
-              "text": "They created several folded-space regions across\"\nGielinor. Each one contains hundreds of small plots\nwhere people can build houses."
+              "text": "They created several folded-space regions across\nGielinor. Each one contains hundreds of small plots\nwhere people can build houses."
             },
             "048f651f-8d80-41ed-8881-68c38d582cd8": {
               "id": "048f651f-8d80-41ed-8881-68c38d582cd8",
@@ -3700,7 +4166,7 @@
                   "alignment": "left",
                   "parentNode": "2e34f769-ddfd-4d0a-891e-4777c5367f6d",
                   "links": [
-                    "a533e24d-6fbb-41bd-941a-63b3479ec559"
+                    "73ee2a54-b618-4a3d-9a38-06d5202e9619"
                   ],
                   "in": true,
                   "label": "❯"
@@ -3760,7 +4226,7 @@
                   "alignment": "right",
                   "parentNode": "0006cfc9-a56b-4cb9-8899-252b50a18b47",
                   "links": [
-                    "a533e24d-6fbb-41bd-941a-63b3479ec559"
+                    "d297d108-8409-4f69-b4b4-75b44c7c8c8f"
                   ],
                   "in": false,
                   "label": "true"
@@ -3774,7 +4240,7 @@
                   "alignment": "right",
                   "parentNode": "0006cfc9-a56b-4cb9-8899-252b50a18b47",
                   "links": [
-                    "89870428-3e06-4fbc-a62b-4e1643a0bd50"
+                    "57696b15-de01-4126-8b7a-60269aace378"
                   ],
                   "in": false,
                   "label": "false"
@@ -3824,7 +4290,7 @@
                   "alignment": "left",
                   "parentNode": "d9712757-2b7a-495b-b825-ce8122e78071",
                   "links": [
-                    "89870428-3e06-4fbc-a62b-4e1643a0bd50"
+                    "d297d108-8409-4f69-b4b4-75b44c7c8c8f"
                   ],
                   "in": true,
                   "label": "❯"
@@ -4141,6 +4607,835 @@
                   ]
                 ]
               }
+            },
+            "b01d1ac2-bfe0-4474-96ab-7e4c65c22ed6": {
+              "id": "b01d1ac2-bfe0-4474-96ab-7e4c65c22ed6",
+              "type": "condition",
+              "selected": false,
+              "x": 3000,
+              "y": 1108.708894878706,
+              "ports": [
+                {
+                  "id": "b49e41a7-4bd9-4f5e-8c23-6af40de7d360",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 1139.708894878706,
+                  "name": "in-1797447985325 ",
+                  "alignment": "left",
+                  "parentNode": "b01d1ac2-bfe0-4474-96ab-7e4c65c22ed6",
+                  "links": [
+                    "57696b15-de01-4126-8b7a-60269aace378"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "51618671-53fd-4533-81a7-af69d821ea8f",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 1139.708894878706,
+                  "name": "out-1797447985325",
+                  "alignment": "right",
+                  "parentNode": "b01d1ac2-bfe0-4474-96ab-7e4c65c22ed6",
+                  "links": [
+                    "73ee2a54-b618-4a3d-9a38-06d5202e9619"
+                  ],
+                  "in": false,
+                  "label": "true"
+                },
+                {
+                  "id": "101879f8-590c-4dc0-9c71-64d2d0c7677b",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 1156.708894878706,
+                  "name": "out-17974479853251",
+                  "alignment": "right",
+                  "parentNode": "b01d1ac2-bfe0-4474-96ab-7e4c65c22ed6",
+                  "links": [
+                    "2872621e-9b4c-4dc4-af10-693667d309ed"
+                  ],
+                  "in": false,
+                  "label": "false"
+                }
+              ],
+              "title": "Condition",
+              "color": "#02630ae6",
+              "portsInOrder": [
+                "b49e41a7-4bd9-4f5e-8c23-6af40de7d360"
+              ],
+              "portsOutOrder": [
+                "51618671-53fd-4533-81a7-af69d821ea8f",
+                "101879f8-590c-4dc0-9c71-64d2d0c7677b"
+              ],
+              "conditions": {
+                "conditions": [
+                  "hasInventorySpace"
+                ],
+                "args": [
+                  [
+                    "1"
+                  ]
+                ],
+                "ors": [
+                  false
+                ],
+                "negates": [
+                  false
+                ]
+              }
+            },
+            "ec4188f7-c8d7-4a59-9887-9b139b10b9a3": {
+              "id": "ec4188f7-c8d7-4a59-9887-9b139b10b9a3",
+              "type": "dialogue",
+              "selected": false,
+              "x": 3000,
+              "y": 1228.708894878706,
+              "ports": [
+                {
+                  "id": "7315b02b-f3da-4afb-a3e1-ea04988debad",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 1259.708894878706,
+                  "name": "in-1797447985326 ",
+                  "alignment": "left",
+                  "parentNode": "ec4188f7-c8d7-4a59-9887-9b139b10b9a3",
+                  "links": [
+                    "2872621e-9b4c-4dc4-af10-693667d309ed"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "29b742fb-e457-4c75-b056-aa67711ca91e",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 1259.708894878706,
+                  "name": "out-1797447985326",
+                  "alignment": "right",
+                  "parentNode": "ec4188f7-c8d7-4a59-9887-9b139b10b9a3",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Estate agent",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "7315b02b-f3da-4afb-a3e1-ea04988debad"
+              ],
+              "portsOutOrder": [
+                "29b742fb-e457-4c75-b056-aa67711ca91e"
+              ],
+              "text": "Not until you free up some inventory space."
+            },
+            "43184692-2ea9-44cb-8386-5cab4c032673": {
+              "id": "43184692-2ea9-44cb-8386-5cab4c032673",
+              "type": "dialogue",
+              "selected": false,
+              "x": 3000,
+              "y": 1348.708894878706,
+              "ports": [
+                {
+                  "id": "2f4d0ccc-d322-4558-b5bf-ff99f8218278",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 1379.708894878706,
+                  "name": "in-1797447985328 ",
+                  "alignment": "left",
+                  "parentNode": "43184692-2ea9-44cb-8386-5cab4c032673",
+                  "links": [
+                    "42957b44-5f43-44f1-9156-ad9fc308fe3a"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "15b906dc-7b6a-44c1-bd19-40157e9e7fed",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 1379.708894878706,
+                  "name": "out-1797447985328",
+                  "alignment": "right",
+                  "parentNode": "43184692-2ea9-44cb-8386-5cab4c032673",
+                  "links": [
+                    "9bf5553f-9c95-4ed2-9aed-01c92d61a8dc"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "<player>",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "2f4d0ccc-d322-4558-b5bf-ff99f8218278"
+              ],
+              "portsOutOrder": [
+                "15b906dc-7b6a-44c1-bd19-40157e9e7fed"
+              ],
+              "text": "Can you sell me a Skillcape of Construction?"
+            },
+            "260293f5-e619-4e66-9548-d2a3b4686d22": {
+              "id": "260293f5-e619-4e66-9548-d2a3b4686d22",
+              "type": "dialogue",
+              "selected": false,
+              "x": 3000,
+              "y": 1468.708894878706,
+              "ports": [
+                {
+                  "id": "5e7f1804-3a11-4b2a-bb5f-171d0eaca988",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 1499.708894878706,
+                  "name": "in-1797447985329 ",
+                  "alignment": "left",
+                  "parentNode": "260293f5-e619-4e66-9548-d2a3b4686d22",
+                  "links": [
+                    "9bf5553f-9c95-4ed2-9aed-01c92d61a8dc"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "24232d10-11d1-42ed-b7ed-014f744e0c04",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 1499.708894878706,
+                  "name": "out-1797447985329",
+                  "alignment": "right",
+                  "parentNode": "260293f5-e619-4e66-9548-d2a3b4686d22",
+                  "links": [
+                    "d1b7c04a-be56-4bd8-a4b3-ca56f0e16555"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Estate agent",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "5e7f1804-3a11-4b2a-bb5f-171d0eaca988"
+              ],
+              "portsOutOrder": [
+                "24232d10-11d1-42ed-b7ed-014f744e0c04"
+              ],
+              "text": "Alright, that'll be 99000 coins, please. A small price\nto pay for such an illustrious cape that can teleport\nyou to any of the house portals or even directly inside\nyour house!"
+            },
+            "8e822e78-4062-45cc-b512-dc742853b8f9": {
+              "id": "8e822e78-4062-45cc-b512-dc742853b8f9",
+              "type": "option",
+              "selected": false,
+              "x": 3000,
+              "y": 1588.708894878706,
+              "ports": [
+                {
+                  "id": "6a564bc8-d455-4255-92bf-a35d4a595025",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 1619.708894878706,
+                  "name": "in-1797447985330 ",
+                  "alignment": "left",
+                  "parentNode": "8e822e78-4062-45cc-b512-dc742853b8f9",
+                  "links": [
+                    "d1b7c04a-be56-4bd8-a4b3-ca56f0e16555"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "1500d306-fb94-40b9-b05c-f421c4af203e",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 1619.708894878706,
+                  "name": "out-1797447985330",
+                  "alignment": "right",
+                  "parentNode": "8e822e78-4062-45cc-b512-dc742853b8f9",
+                  "links": [
+                    "95ee639a-0d9b-4983-a673-94c951e29f34"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                },
+                {
+                  "id": "5089685f-53c1-49b3-816e-3af39f2a54e6",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 1636.708894878706,
+                  "name": "out-17974479853301",
+                  "alignment": "right",
+                  "parentNode": "8e822e78-4062-45cc-b512-dc742853b8f9",
+                  "links": [
+                    "8ef8193b-4efc-46c1-8baa-02b5a25f3a98"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Select an option.",
+              "color": "#0756b1e6",
+              "portsInOrder": [
+                "6a564bc8-d455-4255-92bf-a35d4a595025"
+              ],
+              "portsOutOrder": [
+                "1500d306-fb94-40b9-b05c-f421c4af203e",
+                "5089685f-53c1-49b3-816e-3af39f2a54e6"
+              ],
+              "options": [
+                {
+                  "conditions": [
+                    ""
+                  ],
+                  "args": [],
+                  "ors": [
+                    false
+                  ],
+                  "negates": [
+                    false
+                  ],
+                  "text": "I'm not paying that!"
+                },
+                {
+                  "conditions": [
+                    ""
+                  ],
+                  "args": [],
+                  "ors": [
+                    false
+                  ],
+                  "negates": [
+                    false
+                  ],
+                  "text": "Certainly, that sounds fair."
+                }
+              ]
+            },
+            "c51f6250-1cae-44f1-aa6b-e86868a42363": {
+              "id": "c51f6250-1cae-44f1-aa6b-e86868a42363",
+              "type": "dialogue",
+              "selected": false,
+              "x": 3000,
+              "y": 1708.708894878706,
+              "ports": [
+                {
+                  "id": "417dfdcd-f17a-4a34-8985-36ce58b04c1d",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 1739.708894878706,
+                  "name": "in-1797447985331 ",
+                  "alignment": "left",
+                  "parentNode": "c51f6250-1cae-44f1-aa6b-e86868a42363",
+                  "links": [
+                    "95ee639a-0d9b-4983-a673-94c951e29f34"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "4e999772-c0f5-4872-9b65-b545d49f2863",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 1739.708894878706,
+                  "name": "out-1797447985331",
+                  "alignment": "right",
+                  "parentNode": "c51f6250-1cae-44f1-aa6b-e86868a42363",
+                  "links": [
+                    "6c911254-1046-4c99-ba3a-532923794d07"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "<player>",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "417dfdcd-f17a-4a34-8985-36ce58b04c1d"
+              ],
+              "portsOutOrder": [
+                "4e999772-c0f5-4872-9b65-b545d49f2863"
+              ],
+              "text": "I'm not paying that!"
+            },
+            "896321a0-a3b7-40dd-a929-53b01dce7ee7": {
+              "id": "896321a0-a3b7-40dd-a929-53b01dce7ee7",
+              "type": "dialogue",
+              "selected": false,
+              "x": 3000,
+              "y": 1828.708894878706,
+              "ports": [
+                {
+                  "id": "98127e9e-6ebc-4f0e-9084-f938cb3af9a6",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 1859.708894878706,
+                  "name": "in-1797447985332 ",
+                  "alignment": "left",
+                  "parentNode": "896321a0-a3b7-40dd-a929-53b01dce7ee7",
+                  "links": [
+                    "6c911254-1046-4c99-ba3a-532923794d07"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "ded625d4-6e61-40c8-bf49-7dd353dd6c7e",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 1859.708894878706,
+                  "name": "out-1797447985332",
+                  "alignment": "right",
+                  "parentNode": "896321a0-a3b7-40dd-a929-53b01dce7ee7",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Estate agent",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "98127e9e-6ebc-4f0e-9084-f938cb3af9a6"
+              ],
+              "portsOutOrder": [
+                "ded625d4-6e61-40c8-bf49-7dd353dd6c7e"
+              ],
+              "text": "Suit yourself. There are many other heroes who would\nlove the opportunity to purchase one. You can find me\nhere if you change your mind."
+            },
+            "921a332c-0b0f-4de7-a6b5-7cf2c1a30835": {
+              "id": "921a332c-0b0f-4de7-a6b5-7cf2c1a30835",
+              "type": "dialogue",
+              "selected": false,
+              "x": 3000,
+              "y": 1948.708894878706,
+              "ports": [
+                {
+                  "id": "370cde69-1ccd-4fc9-8244-3cf458047f29",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 1979.708894878706,
+                  "name": "in-1797447985333 ",
+                  "alignment": "left",
+                  "parentNode": "921a332c-0b0f-4de7-a6b5-7cf2c1a30835",
+                  "links": [
+                    "8ef8193b-4efc-46c1-8baa-02b5a25f3a98"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "4582e21f-8a6d-492c-8f76-809c00d0008a",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 1979.708894878706,
+                  "name": "out-1797447985333",
+                  "alignment": "right",
+                  "parentNode": "921a332c-0b0f-4de7-a6b5-7cf2c1a30835",
+                  "links": [
+                    "fa53d35e-946a-4e53-bfd4-c56f4ebf9cba"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "<player>",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "370cde69-1ccd-4fc9-8244-3cf458047f29"
+              ],
+              "portsOutOrder": [
+                "4582e21f-8a6d-492c-8f76-809c00d0008a"
+              ],
+              "text": "Certainly, that sounds fair."
+            },
+            "df45e6a9-6750-4463-84ce-429ccc162d3e": {
+              "id": "df45e6a9-6750-4463-84ce-429ccc162d3e",
+              "type": "condition",
+              "selected": false,
+              "x": 3000,
+              "y": 2068.708894878706,
+              "ports": [
+                {
+                  "id": "ce01da94-1d1c-4233-ac5d-6a91a0f78bb9",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 2099.708894878706,
+                  "name": "in-1797447985334 ",
+                  "alignment": "left",
+                  "parentNode": "df45e6a9-6750-4463-84ce-429ccc162d3e",
+                  "links": [
+                    "fa53d35e-946a-4e53-bfd4-c56f4ebf9cba"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "2fc1c942-147f-4655-84e5-ad78374ca2ed",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 2099.708894878706,
+                  "name": "out-1797447985334",
+                  "alignment": "right",
+                  "parentNode": "df45e6a9-6750-4463-84ce-429ccc162d3e",
+                  "links": [
+                    "d3853152-6928-4cb8-ac49-f8704437c05a"
+                  ],
+                  "in": false,
+                  "label": "true"
+                },
+                {
+                  "id": "4a5fcd72-46f8-4d1b-9ea7-ac894228b405",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 2116.708894878706,
+                  "name": "out-17974479853341",
+                  "alignment": "right",
+                  "parentNode": "df45e6a9-6750-4463-84ce-429ccc162d3e",
+                  "links": [
+                    "7384e7d5-d606-4ec4-b53b-d8682f8c6639"
+                  ],
+                  "in": false,
+                  "label": "false"
+                }
+              ],
+              "title": "Condition",
+              "color": "#02630ae6",
+              "portsInOrder": [
+                "ce01da94-1d1c-4233-ac5d-6a91a0f78bb9"
+              ],
+              "portsOutOrder": [
+                "2fc1c942-147f-4655-84e5-ad78374ca2ed",
+                "4a5fcd72-46f8-4d1b-9ea7-ac894228b405"
+              ],
+              "conditions": {
+                "conditions": [
+                  "hasItem"
+                ],
+                "args": [
+                  [
+                    "COINS",
+                    "99000",
+                    "false"
+                  ]
+                ],
+                "ors": [
+                  false
+                ],
+                "negates": [
+                  false
+                ]
+              }
+            },
+            "3ebcb52f-a44b-453d-a6b8-1040f8999221": {
+              "id": "3ebcb52f-a44b-453d-a6b8-1040f8999221",
+              "type": "dialogue",
+              "selected": false,
+              "x": 3000,
+              "y": 2188.708894878706,
+              "ports": [
+                {
+                  "id": "7c8ec042-60e0-4236-93a8-a7ab8842a5a4",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 2219.708894878706,
+                  "name": "in-1797447985335 ",
+                  "alignment": "left",
+                  "parentNode": "3ebcb52f-a44b-453d-a6b8-1040f8999221",
+                  "links": [
+                    "7384e7d5-d606-4ec4-b53b-d8682f8c6639"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "1f011242-7502-40e6-b0e1-b64eca1b9756",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 2219.708894878706,
+                  "name": "out-1797447985335",
+                  "alignment": "right",
+                  "parentNode": "3ebcb52f-a44b-453d-a6b8-1040f8999221",
+                  "links": [
+                    "231aceae-1525-4168-a6ea-5767bd7c9746"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "<player>",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "7c8ec042-60e0-4236-93a8-a7ab8842a5a4"
+              ],
+              "portsOutOrder": [
+                "1f011242-7502-40e6-b0e1-b64eca1b9756"
+              ],
+              "text": "But, unfortunately, I don't have enough money with me."
+            },
+            "5f1464f6-6bf1-4c09-b6d6-f3359f3c784e": {
+              "id": "5f1464f6-6bf1-4c09-b6d6-f3359f3c784e",
+              "type": "dialogue",
+              "selected": false,
+              "x": 3000,
+              "y": 2308.708894878706,
+              "ports": [
+                {
+                  "id": "5e003bf0-a00e-408d-8a22-adf7ea913ff1",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 2339.708894878706,
+                  "name": "in-1797447985336 ",
+                  "alignment": "left",
+                  "parentNode": "5f1464f6-6bf1-4c09-b6d6-f3359f3c784e",
+                  "links": [
+                    "231aceae-1525-4168-a6ea-5767bd7c9746"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "e45f5db5-8c1f-4c10-839b-c0ea56124814",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 2339.708894878706,
+                  "name": "out-1797447985336",
+                  "alignment": "right",
+                  "parentNode": "5f1464f6-6bf1-4c09-b6d6-f3359f3c784e",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Estate agent",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "5e003bf0-a00e-408d-8a22-adf7ea913ff1"
+              ],
+              "portsOutOrder": [
+                "e45f5db5-8c1f-4c10-839b-c0ea56124814"
+              ],
+              "text": "Well, come back and see me when you do."
+            },
+            "d4e7bb3f-a4bf-44ae-a300-1a9ffe78371c": {
+              "id": "d4e7bb3f-a4bf-44ae-a300-1a9ffe78371c",
+              "type": "condition",
+              "selected": false,
+              "x": 3000,
+              "y": 2428.708894878706,
+              "ports": [
+                {
+                  "id": "67705f38-25bf-4fc4-addc-a27e8b9f2ea1",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 2459.708894878706,
+                  "name": "in-1797447985337 ",
+                  "alignment": "left",
+                  "parentNode": "d4e7bb3f-a4bf-44ae-a300-1a9ffe78371c",
+                  "links": [
+                    "d3853152-6928-4cb8-ac49-f8704437c05a"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "c0e78511-3f98-4e7b-8d29-fd0600c96bef",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 2459.708894878706,
+                  "name": "out-1797447985337",
+                  "alignment": "right",
+                  "parentNode": "d4e7bb3f-a4bf-44ae-a300-1a9ffe78371c",
+                  "links": [
+                    "5d31e0aa-0053-416a-bfb5-1c27417d6612"
+                  ],
+                  "in": false,
+                  "label": "true"
+                },
+                {
+                  "id": "f66edfce-3d15-4dde-a999-ceafbbcb65dd",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 2476.708894878706,
+                  "name": "out-17974479853371",
+                  "alignment": "right",
+                  "parentNode": "d4e7bb3f-a4bf-44ae-a300-1a9ffe78371c",
+                  "links": [
+                    "f3866857-f123-434a-b371-b56d747d1b81"
+                  ],
+                  "in": false,
+                  "label": "false"
+                }
+              ],
+              "title": "Condition",
+              "color": "#02630ae6",
+              "portsInOrder": [
+                "67705f38-25bf-4fc4-addc-a27e8b9f2ea1"
+              ],
+              "portsOutOrder": [
+                "c0e78511-3f98-4e7b-8d29-fd0600c96bef",
+                "f66edfce-3d15-4dde-a999-ceafbbcb65dd"
+              ],
+              "conditions": {
+                "conditions": [
+                  "hasInventorySpace"
+                ],
+                "args": [
+                  [
+                    "2"
+                  ]
+                ],
+                "ors": [
+                  false
+                ],
+                "negates": [
+                  false
+                ]
+              }
+            },
+            "e38ce23f-7fce-4e25-ba86-d778a25f9d3c": {
+              "id": "e38ce23f-7fce-4e25-ba86-d778a25f9d3c",
+              "type": "dialogue",
+              "selected": false,
+              "x": 3000,
+              "y": 2548.708894878706,
+              "ports": [
+                {
+                  "id": "4906d3fe-d0aa-4d87-a745-dcc25557c7fb",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 2579.708894878706,
+                  "name": "in-1797447985338 ",
+                  "alignment": "left",
+                  "parentNode": "e38ce23f-7fce-4e25-ba86-d778a25f9d3c",
+                  "links": [
+                    "f3866857-f123-434a-b371-b56d747d1b81"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "adea174b-ce1c-4973-bf94-26bdb5d05287",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 2579.708894878706,
+                  "name": "out-1797447985338",
+                  "alignment": "right",
+                  "parentNode": "e38ce23f-7fce-4e25-ba86-d778a25f9d3c",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Estate agent",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "4906d3fe-d0aa-4d87-a745-dcc25557c7fb"
+              ],
+              "portsOutOrder": [
+                "adea174b-ce1c-4973-bf94-26bdb5d05287"
+              ],
+              "text": "Unfortunately all Skillcapes are only available with a\nfree hood, it's part of a skill promotion deal; buy one\nget one free, you know. So you'll need to free up some\ninventory space before I can sell you one."
+            },
+            "9ed9c779-fa53-4705-92ca-87b5c122ffdf": {
+              "id": "9ed9c779-fa53-4705-92ca-87b5c122ffdf",
+              "type": "action",
+              "selected": false,
+              "x": 3000,
+              "y": 2668.708894878706,
+              "ports": [
+                {
+                  "id": "369488e3-9c13-4a70-813e-6414be8dc720",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 2699.708894878706,
+                  "name": "in-1797447985339 ",
+                  "alignment": "left",
+                  "parentNode": "9ed9c779-fa53-4705-92ca-87b5c122ffdf",
+                  "links": [
+                    "5d31e0aa-0053-416a-bfb5-1c27417d6612"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "9064d38e-dbe9-4e43-a049-c6f17de1c898",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 2699.708894878706,
+                  "name": "out-1797447985339",
+                  "alignment": "right",
+                  "parentNode": "9ed9c779-fa53-4705-92ca-87b5c122ffdf",
+                  "links": [
+                    "597cb9ac-53d9-448e-afc8-5aad25036615"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Action",
+              "color": "#3e077ee6",
+              "portsInOrder": [
+                "369488e3-9c13-4a70-813e-6414be8dc720"
+              ],
+              "portsOutOrder": [
+                "9064d38e-dbe9-4e43-a049-c6f17de1c898"
+              ],
+              "actions": {
+                "actions": [
+                  "takeItem",
+                  "basicAction"
+                ],
+                "args": [
+                  [
+                    "COINS",
+                    "99000",
+                    "false"
+                  ],
+                  [
+                    "GIVE_SKILLCAPE_CONSTRUCTION"
+                  ]
+                ]
+              }
+            },
+            "4c3d368f-31b8-47fd-8dc3-7525b715196c": {
+              "id": "4c3d368f-31b8-47fd-8dc3-7525b715196c",
+              "type": "dialogue",
+              "selected": false,
+              "x": 3000,
+              "y": 2788.708894878706,
+              "ports": [
+                {
+                  "id": "764b3d2e-7076-4293-b295-48b72192c679",
+                  "type": "default",
+                  "x": 2987,
+                  "y": 2819.708894878706,
+                  "name": "in-1797447985340 ",
+                  "alignment": "left",
+                  "parentNode": "4c3d368f-31b8-47fd-8dc3-7525b715196c",
+                  "links": [
+                    "597cb9ac-53d9-448e-afc8-5aad25036615"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "f34ca572-5130-496d-a5b7-877ea788cb94",
+                  "type": "default",
+                  "x": 3420,
+                  "y": 2819.708894878706,
+                  "name": "out-1797447985340",
+                  "alignment": "right",
+                  "parentNode": "4c3d368f-31b8-47fd-8dc3-7525b715196c",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Estate agent",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "764b3d2e-7076-4293-b295-48b72192c679"
+              ],
+              "portsOutOrder": [
+                "f34ca572-5130-496d-a5b7-877ea788cb94"
+              ],
+              "text": "Excellent! Wear that cape with pride my friend."
             }
           }
         }
