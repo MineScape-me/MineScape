@@ -1,0 +1,182 @@
+{
+  "id": "4406452a-e796-4746-a651-5b401f150cc7",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "0c1f383e-d0f6-435a-8817-a5f805f471cc",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "bc3bcf52-2122-4534-9d62-b8034d682382": {
+          "id": "bc3bcf52-2122-4534-9d62-b8034d682382",
+          "type": "default",
+          "selected": false,
+          "source": "2e221815-30a3-4cf1-8318-396a3b200242",
+          "sourcePort": "596d69ce-748a-4ddb-9a4f-96e33d2a8797",
+          "target": "a757d980-c3d2-400b-87b0-b6653d94cbd3",
+          "targetPort": "f9726137-d3c2-4d46-a3af-28d0e70bbaa4",
+          "points": [
+            {
+              "id": "493837d7-39db-4383-98ca-082d545ecc0c",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "7a08adeb-7ab2-48c0-b105-b29cdde53dbd",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "8bae4a28-a101-4e96-ad37-e2fb7473d9f2",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "2e221815-30a3-4cf1-8318-396a3b200242": {
+          "id": "2e221815-30a3-4cf1-8318-396a3b200242",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "596d69ce-748a-4ddb-9a4f-96e33d2a8797",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569561558",
+              "alignment": "right",
+              "parentNode": "2e221815-30a3-4cf1-8318-396a3b200242",
+              "links": [
+                "bc3bcf52-2122-4534-9d62-b8034d682382"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "596d69ce-748a-4ddb-9a4f-96e33d2a8797"
+          ]
+        },
+        "5efd5461-b5d2-41a3-a014-5addc8dabea2": {
+          "id": "5efd5461-b5d2-41a3-a014-5addc8dabea2",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "c1097461-dcf0-4abb-b849-e15a351f31cd",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569561559-25505",
+              "alignment": "right",
+              "parentNode": "5efd5461-b5d2-41a3-a014-5addc8dabea2",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Tau",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "c1097461-dcf0-4abb-b849-e15a351f31cd"
+          ],
+          "locations": [
+            "82.50, 69.00, -180.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "TAU"
+              }
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "a757d980-c3d2-400b-87b0-b6653d94cbd3": {
+          "id": "a757d980-c3d2-400b-87b0-b6653d94cbd3",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "f9726137-d3c2-4d46-a3af-28d0e70bbaa4",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569561560 ",
+              "alignment": "left",
+              "parentNode": "a757d980-c3d2-400b-87b0-b6653d94cbd3",
+              "links": [
+                "bc3bcf52-2122-4534-9d62-b8034d682382"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "4ef4900c-f097-489a-ba32-2fcf5a8a9e25",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569561560",
+              "alignment": "right",
+              "parentNode": "a757d980-c3d2-400b-87b0-b6653d94cbd3",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Tau",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "f9726137-d3c2-4d46-a3af-28d0e70bbaa4"
+          ],
+          "portsOutOrder": [
+            "4ef4900c-f097-489a-ba32-2fcf5a8a9e25"
+          ],
+          "text": "Please excuse me, I'm rather busy."
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

@@ -1,0 +1,108 @@
+{
+  "id": "a864ea52-b0d1-4d91-a99c-bf18e7f71af1",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "e9c866c4-636a-4ffd-b38a-9ead2d3a6ad1",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {}
+    },
+    {
+      "id": "6271de7f-0dbf-4691-ab46-4247f933e8c8",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "f036a9fe-11db-4e36-8e96-f1f99106e7df": {
+          "id": "f036a9fe-11db-4e36-8e96-f1f99106e7df",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "5880712e-ccb1-4d1c-be02-76ea0bae0abe",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569747926",
+              "alignment": "right",
+              "parentNode": "f036a9fe-11db-4e36-8e96-f1f99106e7df",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "5880712e-ccb1-4d1c-be02-76ea0bae0abe"
+          ]
+        },
+        "a1c75e71-bd12-4b31-a91f-3bc4b4f01d0a": {
+          "id": "a1c75e71-bd12-4b31-a91f-3bc4b4f01d0a",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "1627e61d-6a32-4b06-83ff-6b0acfe1c2ba",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569747927-93921",
+              "alignment": "right",
+              "parentNode": "a1c75e71-bd12-4b31-a91f-3bc4b4f01d0a",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Farmer",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "1627e61d-6a32-4b06-83ff-6b0acfe1c2ba"
+          ],
+          "locations": [
+            "386.50, 67.00, 3.50, 0.00, 0.00",
+            "712.50, 67.00, -73.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "FARMER"
+              }
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

@@ -1,0 +1,176 @@
+{
+  "id": "17d0a010-3400-41e6-8069-a11a51be59fb",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "5393d3ec-3475-4b38-a88d-2d933e0dcf8c",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "f05c2a92-e7a1-43c9-861f-a30e55443569": {
+          "id": "f05c2a92-e7a1-43c9-861f-a30e55443569",
+          "type": "default",
+          "selected": false,
+          "source": "5d73ef46-4035-4bdc-8297-c048020c6930",
+          "sourcePort": "d53427aa-f684-4a7c-b45a-e8220d3c47ca",
+          "target": "39dd74c5-2c03-465e-88d5-f6541acd6ce0",
+          "targetPort": "1689c419-af01-4e48-a855-13535fdb9041",
+          "points": [
+            {
+              "id": "a787f305-8586-4ab2-b49a-4fb56fdc1ef9",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "036754b4-f96e-4d2d-b0c0-de3259a5891d",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "76fb74ca-52f8-4770-a746-fe86b5693c9d",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "5d73ef46-4035-4bdc-8297-c048020c6930": {
+          "id": "5d73ef46-4035-4bdc-8297-c048020c6930",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "d53427aa-f684-4a7c-b45a-e8220d3c47ca",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569645054",
+              "alignment": "right",
+              "parentNode": "5d73ef46-4035-4bdc-8297-c048020c6930",
+              "links": [
+                "f05c2a92-e7a1-43c9-861f-a30e55443569"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d53427aa-f684-4a7c-b45a-e8220d3c47ca"
+          ]
+        },
+        "09df1671-8255-4f49-a9f9-866588e4d43e": {
+          "id": "09df1671-8255-4f49-a9f9-866588e4d43e",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "c1d5cddb-9e5f-49ae-8d97-73d90dacd014",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569645055-31443",
+              "alignment": "right",
+              "parentNode": "09df1671-8255-4f49-a9f9-866588e4d43e",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Hammerspike Stoutbeard",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "c1d5cddb-9e5f-49ae-8d97-73d90dacd014"
+          ],
+          "locations": [
+            "-158.50, 42.00, -377.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "39dd74c5-2c03-465e-88d5-f6541acd6ce0": {
+          "id": "39dd74c5-2c03-465e-88d5-f6541acd6ce0",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "1689c419-af01-4e48-a855-13535fdb9041",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569645056 ",
+              "alignment": "left",
+              "parentNode": "39dd74c5-2c03-465e-88d5-f6541acd6ce0",
+              "links": [
+                "f05c2a92-e7a1-43c9-861f-a30e55443569"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "518a01eb-5b4e-47a2-bcad-514c0e7cbff3",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569645056",
+              "alignment": "right",
+              "parentNode": "39dd74c5-2c03-465e-88d5-f6541acd6ce0",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Hammerspike Stoutbeard",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "1689c419-af01-4e48-a855-13535fdb9041"
+          ],
+          "portsOutOrder": [
+            "518a01eb-5b4e-47a2-bcad-514c0e7cbff3"
+          ],
+          "text": "You looking at me? I don't see nobody else here!"
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

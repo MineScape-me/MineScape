@@ -1,0 +1,182 @@
+{
+  "id": "f7ea7307-1e5f-4ae9-8383-8ac409d3db00",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "33fc0de6-c8f0-4c42-96e8-c31fbdbc2c24",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "7c743d13-b4ee-40cf-9119-4bf70755dfd5": {
+          "id": "7c743d13-b4ee-40cf-9119-4bf70755dfd5",
+          "type": "default",
+          "selected": false,
+          "source": "6f419064-6473-4836-a36a-303343ca8d6e",
+          "sourcePort": "36bbce42-9461-4915-aac7-634957d49593",
+          "target": "32c387d6-ff95-41e3-a40a-372b7fd326ba",
+          "targetPort": "99c9f787-fc20-471e-b140-35684f9b080a",
+          "points": [
+            {
+              "id": "71212d5e-428a-42cc-8a5e-f8378ef0631a",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "fe11a551-57fa-400e-9eab-5ff01b99c5dd",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "20bf397c-96e9-48bd-973d-490f6f4eef2e",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "6f419064-6473-4836-a36a-303343ca8d6e": {
+          "id": "6f419064-6473-4836-a36a-303343ca8d6e",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "36bbce42-9461-4915-aac7-634957d49593",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569747982",
+              "alignment": "right",
+              "parentNode": "6f419064-6473-4836-a36a-303343ca8d6e",
+              "links": [
+                "7c743d13-b4ee-40cf-9119-4bf70755dfd5"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "36bbce42-9461-4915-aac7-634957d49593"
+          ]
+        },
+        "937bd550-c8ce-4da6-93d6-4369403142b6": {
+          "id": "937bd550-c8ce-4da6-93d6-4369403142b6",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "639fbbd2-5f13-4642-9fde-de2b1017730d",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569747983-61920",
+              "alignment": "right",
+              "parentNode": "937bd550-c8ce-4da6-93d6-4369403142b6",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Jimmy the Chisel",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "639fbbd2-5f13-4642-9fde-de2b1017730d"
+          ],
+          "locations": [
+            "545.50, 35.00, 218.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "JIMMY_THE_CHISEL"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "32c387d6-ff95-41e3-a40a-372b7fd326ba": {
+          "id": "32c387d6-ff95-41e3-a40a-372b7fd326ba",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "99c9f787-fc20-471e-b140-35684f9b080a",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569747984 ",
+              "alignment": "left",
+              "parentNode": "32c387d6-ff95-41e3-a40a-372b7fd326ba",
+              "links": [
+                "7c743d13-b4ee-40cf-9119-4bf70755dfd5"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "6e78bd6c-e341-4678-89cc-ae061fcc1fea",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569747984",
+              "alignment": "right",
+              "parentNode": "32c387d6-ff95-41e3-a40a-372b7fd326ba",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Jimmy the Chisel",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "99c9f787-fc20-471e-b140-35684f9b080a"
+          ],
+          "portsOutOrder": [
+            "6e78bd6c-e341-4678-89cc-ae061fcc1fea"
+          ],
+          "text": "Hello mate!"
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

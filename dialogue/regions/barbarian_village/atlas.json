@@ -1,0 +1,404 @@
+{
+  "id": "0d8f6b51-649f-4be1-8330-fb8052ef9f95",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "bd98ef8f-76a7-4365-8d83-70f1847f4be8",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "1c123563-f341-4212-9937-ef1335f8d251": {
+          "id": "1c123563-f341-4212-9937-ef1335f8d251",
+          "type": "default",
+          "selected": false,
+          "source": "a2e381a1-b54e-410a-a89c-735f59b9ba8b",
+          "sourcePort": "c757eb5b-969c-4e17-b179-9f304500b9f5",
+          "target": "03e2a3f0-bbf9-4ad6-8f4f-2da6a72eed70",
+          "targetPort": "c6f65e82-cfa8-4269-82f1-15580865571f",
+          "points": [
+            {
+              "id": "dc84c53b-0fd4-49ce-ab9b-2736ae7b8ab0",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "b9f7724f-d1f6-4a61-8446-3850400a9e2d",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "b7d68ca5-b805-4be0-ad04-0ca9976246de": {
+          "id": "b7d68ca5-b805-4be0-ad04-0ca9976246de",
+          "type": "default",
+          "selected": false,
+          "source": "03e2a3f0-bbf9-4ad6-8f4f-2da6a72eed70",
+          "sourcePort": "3eec94ac-dfa9-43c3-8b7c-f06d899b2d1d",
+          "target": "918e90c2-8f98-4c5f-bdab-75530651c7d1",
+          "targetPort": "702c94f7-35bb-41ff-9951-893e18a9c2d9",
+          "points": [
+            {
+              "id": "fced0372-76a6-42dc-8679-87b792a5b66e",
+              "type": "point",
+              "x": 833,
+              "y": 88
+            },
+            {
+              "id": "2ed35c0e-7952-499f-8905-4c42ba5a4311",
+              "type": "point",
+              "x": 387,
+              "y": 158
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "d3ecb481-ec22-4cf7-a280-487f6c7feec6": {
+          "id": "d3ecb481-ec22-4cf7-a280-487f6c7feec6",
+          "type": "default",
+          "selected": false,
+          "source": "918e90c2-8f98-4c5f-bdab-75530651c7d1",
+          "sourcePort": "9924c9d7-77ca-4960-9803-4f67ade497c2",
+          "target": "f30601f3-25fa-46ee-9660-9e2d2c633101",
+          "targetPort": "588c2e7d-a31b-47eb-afcf-5b073166bca3",
+          "points": [
+            {
+              "id": "73edbdd2-b3aa-4aec-84ce-957c620046e8",
+              "type": "point",
+              "x": 833,
+              "y": 158
+            },
+            {
+              "id": "ecec771e-a147-4171-8319-492f82b656b6",
+              "type": "point",
+              "x": 387,
+              "y": 228
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "fba7b681-c3f5-4460-98f2-ac76042dfa5c": {
+          "id": "fba7b681-c3f5-4460-98f2-ac76042dfa5c",
+          "type": "default",
+          "selected": false,
+          "source": "f30601f3-25fa-46ee-9660-9e2d2c633101",
+          "sourcePort": "01ffc9d3-acf3-41e7-bd99-5611a9bc94cf",
+          "target": "74ef1802-4d96-403c-b9db-1a334986d5f6",
+          "targetPort": "82dc6b3b-a8b1-4686-b15c-0b0ceb890016",
+          "points": [
+            {
+              "id": "5631120e-01ed-4021-ad76-00fb857e4449",
+              "type": "point",
+              "x": 833,
+              "y": 228
+            },
+            {
+              "id": "ec099c42-088c-4cb0-a7db-c5b94e663460",
+              "type": "point",
+              "x": 387,
+              "y": 298
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "2c292fac-2248-442f-8df8-e707960a7f0f",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "a2e381a1-b54e-410a-a89c-735f59b9ba8b": {
+          "id": "a2e381a1-b54e-410a-a89c-735f59b9ba8b",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "c757eb5b-969c-4e17-b179-9f304500b9f5",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569540496",
+              "alignment": "right",
+              "parentNode": "a2e381a1-b54e-410a-a89c-735f59b9ba8b",
+              "links": [
+                "1c123563-f341-4212-9937-ef1335f8d251"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "c757eb5b-969c-4e17-b179-9f304500b9f5"
+          ]
+        },
+        "3599aa41-7296-447a-9f3f-f3bcf1f8b8e8": {
+          "id": "3599aa41-7296-447a-9f3f-f3bcf1f8b8e8",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "b68f6fcf-0104-4f69-a2b5-4c2601963878",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569540497-13756",
+              "alignment": "right",
+              "parentNode": "3599aa41-7296-447a-9f3f-f3bcf1f8b8e8",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Atlas",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "b68f6fcf-0104-4f69-a2b5-4c2601963878"
+          ],
+          "locations": [
+            "174.50, 72.00, -471.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "ATLAS"
+              }
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "03e2a3f0-bbf9-4ad6-8f4f-2da6a72eed70": {
+          "id": "03e2a3f0-bbf9-4ad6-8f4f-2da6a72eed70",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "c6f65e82-cfa8-4269-82f1-15580865571f",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569540498 ",
+              "alignment": "left",
+              "parentNode": "03e2a3f0-bbf9-4ad6-8f4f-2da6a72eed70",
+              "links": [
+                "1c123563-f341-4212-9937-ef1335f8d251"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "3eec94ac-dfa9-43c3-8b7c-f06d899b2d1d",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569540498",
+              "alignment": "right",
+              "parentNode": "03e2a3f0-bbf9-4ad6-8f4f-2da6a72eed70",
+              "links": [
+                "b7d68ca5-b805-4be0-ad04-0ca9976246de"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Atlas",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "c6f65e82-cfa8-4269-82f1-15580865571f"
+          ],
+          "portsOutOrder": [
+            "3eec94ac-dfa9-43c3-8b7c-f06d899b2d1d"
+          ],
+          "text": "What do you want, little one?"
+        },
+        "918e90c2-8f98-4c5f-bdab-75530651c7d1": {
+          "id": "918e90c2-8f98-4c5f-bdab-75530651c7d1",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 120,
+          "ports": [
+            {
+              "id": "702c94f7-35bb-41ff-9951-893e18a9c2d9",
+              "type": "default",
+              "x": 387,
+              "y": 151,
+              "name": "in-1797569540499 ",
+              "alignment": "left",
+              "parentNode": "918e90c2-8f98-4c5f-bdab-75530651c7d1",
+              "links": [
+                "b7d68ca5-b805-4be0-ad04-0ca9976246de"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "9924c9d7-77ca-4960-9803-4f67ade497c2",
+              "type": "default",
+              "x": 820,
+              "y": 151,
+              "name": "out-1797569540499",
+              "alignment": "right",
+              "parentNode": "918e90c2-8f98-4c5f-bdab-75530651c7d1",
+              "links": [
+                "d3ecb481-ec22-4cf7-a280-487f6c7feec6"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "702c94f7-35bb-41ff-9951-893e18a9c2d9"
+          ],
+          "portsOutOrder": [
+            "9924c9d7-77ca-4960-9803-4f67ade497c2"
+          ],
+          "text": "Nothing. Just thought I'd try to strike up a conversation."
+        },
+        "f30601f3-25fa-46ee-9660-9e2d2c633101": {
+          "id": "f30601f3-25fa-46ee-9660-9e2d2c633101",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 190,
+          "ports": [
+            {
+              "id": "588c2e7d-a31b-47eb-afcf-5b073166bca3",
+              "type": "default",
+              "x": 387,
+              "y": 221,
+              "name": "in-1797569540500 ",
+              "alignment": "left",
+              "parentNode": "f30601f3-25fa-46ee-9660-9e2d2c633101",
+              "links": [
+                "d3ecb481-ec22-4cf7-a280-487f6c7feec6"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "01ffc9d3-acf3-41e7-bd99-5611a9bc94cf",
+              "type": "default",
+              "x": 820,
+              "y": 221,
+              "name": "out-1797569540500",
+              "alignment": "right",
+              "parentNode": "f30601f3-25fa-46ee-9660-9e2d2c633101",
+              "links": [
+                "fba7b681-c3f5-4460-98f2-ac76042dfa5c"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Atlas",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "588c2e7d-a31b-47eb-afcf-5b073166bca3"
+          ],
+          "portsOutOrder": [
+            "01ffc9d3-acf3-41e7-bd99-5611a9bc94cf"
+          ],
+          "text": "Not now little one, I'm busy."
+        },
+        "74ef1802-4d96-403c-b9db-1a334986d5f6": {
+          "id": "74ef1802-4d96-403c-b9db-1a334986d5f6",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 260,
+          "ports": [
+            {
+              "id": "82dc6b3b-a8b1-4686-b15c-0b0ceb890016",
+              "type": "default",
+              "x": 387,
+              "y": 291,
+              "name": "in-1797569540501 ",
+              "alignment": "left",
+              "parentNode": "74ef1802-4d96-403c-b9db-1a334986d5f6",
+              "links": [
+                "fba7b681-c3f5-4460-98f2-ac76042dfa5c"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "30824d87-8bfc-4755-addb-b680325324b3",
+              "type": "default",
+              "x": 820,
+              "y": 291,
+              "name": "out-1797569540501",
+              "alignment": "right",
+              "parentNode": "74ef1802-4d96-403c-b9db-1a334986d5f6",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "82dc6b3b-a8b1-4686-b15c-0b0ceb890016"
+          ],
+          "portsOutOrder": [
+            "30824d87-8bfc-4755-addb-b680325324b3"
+          ],
+          "text": "Okay then."
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

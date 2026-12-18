@@ -683,62 +683,6 @@
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
         },
-        "020727d1-071a-45a0-b964-691635a39b9d": {
-          "id": "020727d1-071a-45a0-b964-691635a39b9d",
-          "type": "default",
-          "selected": false,
-          "source": "d7125d1c-dd01-4789-965a-b8658168893f",
-          "sourcePort": "8db295ac-1c49-41c0-bf6f-c819e1a4bd9a",
-          "target": "4b7ee90f-6308-4f3f-aefd-bf653bf39855",
-          "targetPort": "82d3262f-fcd0-42ed-9003-94a8e3c91c9b",
-          "points": [
-            {
-              "id": "48d8d86c-5d26-4501-bff9-804b2f9761e5",
-              "type": "point",
-              "x": 1229.574087716555,
-              "y": 244.71017075667814
-            },
-            {
-              "id": "157d3653-ffde-4a1f-9eb9-a63ca609267e",
-              "type": "point",
-              "x": 1363.752573771207,
-              "y": 247.77576631585973
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
-        "826a6a5a-c1c7-4a8a-a2ea-ad5338bf8a4e": {
-          "id": "826a6a5a-c1c7-4a8a-a2ea-ad5338bf8a4e",
-          "type": "default",
-          "selected": false,
-          "source": "4b7ee90f-6308-4f3f-aefd-bf653bf39855",
-          "sourcePort": "be57d9a8-6a99-4453-a650-ce671fdc8a2a",
-          "target": "94ed27dd-a0a5-4f31-a439-83039cce7954",
-          "targetPort": "28db023d-274c-4b94-9584-b567ae9a313f",
-          "points": [
-            {
-              "id": "961e29ad-b609-4a4e-97ce-7773b0fae2a0",
-              "type": "point",
-              "x": 1698.5649787674467,
-              "y": 264.7757859691793
-            },
-            {
-              "id": "cd71ad53-9c86-485a-85f6-8baca3c12a6f",
-              "type": "point",
-              "x": 1477.988597714846,
-              "y": 429.6581319561473
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
         "0eb3e56c-238d-4f92-8bba-cdaf09b51d5b": {
           "id": "0eb3e56c-238d-4f92-8bba-cdaf09b51d5b",
           "type": "default",
@@ -871,6 +815,34 @@
               "type": "point",
               "x": 1477.9859229695248,
               "y": 743.6424753567728
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "525e8546-02d6-4957-8c63-b05887f5afff": {
+          "id": "525e8546-02d6-4957-8c63-b05887f5afff",
+          "type": "default",
+          "selected": false,
+          "source": "d7125d1c-dd01-4789-965a-b8658168893f",
+          "sourcePort": "8db295ac-1c49-41c0-bf6f-c819e1a4bd9a",
+          "target": "94ed27dd-a0a5-4f31-a439-83039cce7954",
+          "targetPort": "28db023d-274c-4b94-9584-b567ae9a313f",
+          "points": [
+            {
+              "id": "f41e727e-6a88-4568-9ad2-81bc4cce101e",
+              "type": "point",
+              "x": 1235.0739870933974,
+              "y": 237.21016484323982
+            },
+            {
+              "id": "aecf9966-a688-4b05-bad1-6cf6b90be7b1",
+              "type": "point",
+              "x": 1470.9886141682164,
+              "y": 422.15814840951566
             }
           ],
           "labels": [],
@@ -1255,9 +1227,9 @@
             ],
             "args": [
               [
-                "",
-                "",
-                ""
+                "PLAGUE_CITY",
+                ">=",
+                "DIG_UNDER_WALL"
               ]
             ]
           }
@@ -1719,9 +1691,9 @@
             ],
             "args": [
               [
-                "",
-                "",
-                ""
+                "PLAGUE_CITY",
+                ">=",
+                "WAY_INTO_WEST_ARDOUGNE"
               ]
             ]
           }
@@ -2089,7 +2061,7 @@
               "alignment": "right",
               "parentNode": "d7125d1c-dd01-4789-965a-b8658168893f",
               "links": [
-                "020727d1-071a-45a0-b964-691635a39b9d"
+                "525e8546-02d6-4957-8c63-b05887f5afff"
               ],
               "in": false,
               "label": "true"
@@ -2124,9 +2096,9 @@
             ],
             "args": [
               [
-                "",
-                "",
-                ""
+                "PLAGUE_CITY",
+                ">=",
+                "ENTER_WEST_ARDOUGNE"
               ]
             ]
           }
@@ -2147,7 +2119,7 @@
               "alignment": "left",
               "parentNode": "94ed27dd-a0a5-4f31-a439-83039cce7954",
               "links": [
-                "826a6a5a-c1c7-4a8a-a2ea-ad5338bf8a4e"
+                "525e8546-02d6-4957-8c63-b05887f5afff"
               ],
               "in": true,
               "label": "❯"
@@ -2417,76 +2389,6 @@
           "portsInOrder": [],
           "portsOutOrder": [],
           "text": "is grill removed?"
-        },
-        "4b7ee90f-6308-4f3f-aefd-bf653bf39855": {
-          "id": "4b7ee90f-6308-4f3f-aefd-bf653bf39855",
-          "type": "condition",
-          "selected": false,
-          "x": 1370.0563861774638,
-          "y": 209.08492112912646,
-          "ports": [
-            {
-              "id": "82d3262f-fcd0-42ed-9003-94a8e3c91c9b",
-              "type": "default",
-              "x": 1356.2525740763847,
-              "y": 240.27576662103544,
-              "name": "in-1706124546246 ",
-              "alignment": "left",
-              "parentNode": "4b7ee90f-6308-4f3f-aefd-bf653bf39855",
-              "links": [
-                "020727d1-071a-45a0-b964-691635a39b9d"
-              ],
-              "in": true,
-              "label": "❯"
-            },
-            {
-              "id": "8fb3ede8-cb01-47aa-9f00-e635d703679b",
-              "type": "default",
-              "x": 1688.9275279877227,
-              "y": 240.27576662103544,
-              "name": "out-1706124546246",
-              "alignment": "right",
-              "parentNode": "4b7ee90f-6308-4f3f-aefd-bf653bf39855",
-              "links": [],
-              "in": false,
-              "label": "true"
-            },
-            {
-              "id": "be57d9a8-6a99-4453-a650-ce671fdc8a2a",
-              "type": "default",
-              "x": 1691.0649790726245,
-              "y": 257.275786274355,
-              "name": "out-17061245462461",
-              "alignment": "right",
-              "parentNode": "4b7ee90f-6308-4f3f-aefd-bf653bf39855",
-              "links": [
-                "826a6a5a-c1c7-4a8a-a2ea-ad5338bf8a4e"
-              ],
-              "in": false,
-              "label": "false"
-            }
-          ],
-          "title": "Condition",
-          "color": "#02630ae6",
-          "portsInOrder": [
-            "82d3262f-fcd0-42ed-9003-94a8e3c91c9b"
-          ],
-          "portsOutOrder": [
-            "8fb3ede8-cb01-47aa-9f00-e635d703679b",
-            "be57d9a8-6a99-4453-a650-ce671fdc8a2a"
-          ],
-          "conditions": {
-            "conditions": [
-              "questStage"
-            ],
-            "args": [
-              [
-                "",
-                "",
-                ""
-              ]
-            ]
-          }
         }
       }
     }

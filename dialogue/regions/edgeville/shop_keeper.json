@@ -583,6 +583,62 @@
             "b5035d50-4a2e-4785-af5e-e8240f9a2a67"
           ],
           "text": "No thanks."
+        },
+        "1ab584a8-c98e-4346-937c-df0de6c57faf": {
+          "id": "1ab584a8-c98e-4346-937c-df0de6c57faf",
+          "type": "npc",
+          "selected": false,
+          "x": 143,
+          "y": -200,
+          "ports": [
+            {
+              "id": "e2043342-9713-4610-8295-bc2a3f903fde",
+              "type": "default",
+              "x": 428,
+              "y": -172,
+              "name": "out-1797569540535-94041",
+              "alignment": "right",
+              "parentNode": "1ab584a8-c98e-4346-937c-df0de6c57faf",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eShop assistant",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "e2043342-9713-4610-8295-bc2a3f903fde"
+          ],
+          "locations": [
+            "189.50, 71.00, -689.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "SHOP_ASSISTANT_EDGEVILLE"
+              }
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
         }
       }
     }

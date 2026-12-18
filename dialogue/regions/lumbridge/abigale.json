@@ -1,0 +1,182 @@
+{
+  "id": "faeeff0d-44aa-4d4a-918a-6cdb75e075b8",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "f0d5a35a-fbf5-41ce-b154-61eedf37bbdb",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "aefb9bac-84b8-498c-a430-57176d196cb1": {
+          "id": "aefb9bac-84b8-498c-a430-57176d196cb1",
+          "type": "default",
+          "selected": false,
+          "source": "d491fa2d-b799-44de-8ae9-56b5ea179f6f",
+          "sourcePort": "1068bb6d-c452-4c11-87f9-e2b68b90dbbd",
+          "target": "3d4646fb-1970-4941-8b05-d89409e1ff18",
+          "targetPort": "d2700153-2d74-4804-9869-992858b373db",
+          "points": [
+            {
+              "id": "721cd1eb-3efd-452b-a7e9-4318de78a68d",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "db99269f-cf14-4d2c-b547-b68451da35f8",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "0126af82-f7ef-4d90-90e5-ff9e4a0e71d7",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "d491fa2d-b799-44de-8ae9-56b5ea179f6f": {
+          "id": "d491fa2d-b799-44de-8ae9-56b5ea179f6f",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "1068bb6d-c452-4c11-87f9-e2b68b90dbbd",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569748046",
+              "alignment": "right",
+              "parentNode": "d491fa2d-b799-44de-8ae9-56b5ea179f6f",
+              "links": [
+                "aefb9bac-84b8-498c-a430-57176d196cb1"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "1068bb6d-c452-4c11-87f9-e2b68b90dbbd"
+          ]
+        },
+        "3502aa96-b44d-4366-bed2-6ae179fbe911": {
+          "id": "3502aa96-b44d-4366-bed2-6ae179fbe911",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "9be9399a-1bc3-4978-9031-574dd06fb9e9",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569748047-17293",
+              "alignment": "right",
+              "parentNode": "3502aa96-b44d-4366-bed2-6ae179fbe911",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Abigale",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9be9399a-1bc3-4978-9031-574dd06fb9e9"
+          ],
+          "locations": [
+            "658.50, 64.00, 389.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "ABIGALE"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "3d4646fb-1970-4941-8b05-d89409e1ff18": {
+          "id": "3d4646fb-1970-4941-8b05-d89409e1ff18",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "d2700153-2d74-4804-9869-992858b373db",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569748048 ",
+              "alignment": "left",
+              "parentNode": "3d4646fb-1970-4941-8b05-d89409e1ff18",
+              "links": [
+                "aefb9bac-84b8-498c-a430-57176d196cb1"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "4adcc763-0edd-49e3-b64a-ed40ef155753",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569748048",
+              "alignment": "right",
+              "parentNode": "3d4646fb-1970-4941-8b05-d89409e1ff18",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Abigale",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "d2700153-2d74-4804-9869-992858b373db"
+          ],
+          "portsOutOrder": [
+            "4adcc763-0edd-49e3-b64a-ed40ef155753"
+          ],
+          "text": "Help! Help!"
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

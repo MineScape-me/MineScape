@@ -1,0 +1,330 @@
+{
+  "id": "90cd6426-c0cc-4f3e-a59a-b9336df53600",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "0e477e65-723c-4405-bf5d-8d05cede2e5b",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "c6671e89-7fc6-4afc-9155-b768d64eb1ad": {
+          "id": "c6671e89-7fc6-4afc-9155-b768d64eb1ad",
+          "type": "default",
+          "selected": false,
+          "source": "4ddc50a7-5a43-4326-bdd0-cf9c339c9c0d",
+          "sourcePort": "9b3c2456-9fc6-41f0-907d-210e790b9ffa",
+          "target": "e180d901-6ad8-4e0e-9d63-046d4f8f46bb",
+          "targetPort": "eb400f0f-3a85-48c4-9321-c1643560295e",
+          "points": [
+            {
+              "id": "15af7e39-c6ca-4047-8621-10103c9d885e",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "b43d73a1-0aec-4821-973e-f79d9286d480",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "e690d4e8-4e50-4345-9940-deb2881827bd": {
+          "id": "e690d4e8-4e50-4345-9940-deb2881827bd",
+          "type": "default",
+          "selected": false,
+          "source": "e180d901-6ad8-4e0e-9d63-046d4f8f46bb",
+          "sourcePort": "acf802a0-0c0a-4f45-bd5f-f0e1fa268966",
+          "target": "e7a4add4-e79d-443f-b4ef-7b7e26a351c3",
+          "targetPort": "aca6c22a-3ac4-4485-b4f6-81a23d32da69",
+          "points": [
+            {
+              "id": "bd8b4285-def7-4306-a58e-729b73baf574",
+              "type": "point",
+              "x": 833,
+              "y": 88
+            },
+            {
+              "id": "f755ac84-a5eb-420c-85f6-744688c5246a",
+              "type": "point",
+              "x": 387,
+              "y": 158
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "aeefae96-6b25-47f0-8b2d-a30e3355c17e": {
+          "id": "aeefae96-6b25-47f0-8b2d-a30e3355c17e",
+          "type": "default",
+          "selected": false,
+          "source": "e7a4add4-e79d-443f-b4ef-7b7e26a351c3",
+          "sourcePort": "71a5f8f9-039a-4c7e-8b48-6f074ace96d8",
+          "target": "28e5188a-290d-4c1d-9b0d-8613730c7fc5",
+          "targetPort": "67bd3fb3-2478-4db6-b3fa-16c4f43153a9",
+          "points": [
+            {
+              "id": "22bdab3e-5ab5-4225-abd6-2ce74f1d7113",
+              "type": "point",
+              "x": 833,
+              "y": 158
+            },
+            {
+              "id": "ec90cdad-4d91-44ac-af95-62c4dc8b347f",
+              "type": "point",
+              "x": 387,
+              "y": 228
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "55b84125-7419-4299-b288-646ec047479d",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "4ddc50a7-5a43-4326-bdd0-cf9c339c9c0d": {
+          "id": "4ddc50a7-5a43-4326-bdd0-cf9c339c9c0d",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "9b3c2456-9fc6-41f0-907d-210e790b9ffa",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569645062",
+              "alignment": "right",
+              "parentNode": "4ddc50a7-5a43-4326-bdd0-cf9c339c9c0d",
+              "links": [
+                "c6671e89-7fc6-4afc-9155-b768d64eb1ad"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9b3c2456-9fc6-41f0-907d-210e790b9ffa"
+          ]
+        },
+        "829ec721-5f93-4bed-976a-34c172995cee": {
+          "id": "829ec721-5f93-4bed-976a-34c172995cee",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "2086c441-edf6-4cc5-a177-a38eb9de8415",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569645063-43472",
+              "alignment": "right",
+              "parentNode": "829ec721-5f93-4bed-976a-34c172995cee",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Jeff",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "2086c441-edf6-4cc5-a177-a38eb9de8415"
+          ],
+          "locations": [
+            "-119.50, 70.00, -481.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "lookclose",
+              "args": {}
+            },
+            {
+              "trait": "thievingtrait",
+              "args": {
+                "thievingTableID": "MAN"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "e180d901-6ad8-4e0e-9d63-046d4f8f46bb": {
+          "id": "e180d901-6ad8-4e0e-9d63-046d4f8f46bb",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "eb400f0f-3a85-48c4-9321-c1643560295e",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569645064 ",
+              "alignment": "left",
+              "parentNode": "e180d901-6ad8-4e0e-9d63-046d4f8f46bb",
+              "links": [
+                "c6671e89-7fc6-4afc-9155-b768d64eb1ad"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "acf802a0-0c0a-4f45-bd5f-f0e1fa268966",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569645064",
+              "alignment": "right",
+              "parentNode": "e180d901-6ad8-4e0e-9d63-046d4f8f46bb",
+              "links": [
+                "e690d4e8-4e50-4345-9940-deb2881827bd"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Jeff",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "eb400f0f-3a85-48c4-9321-c1643560295e"
+          ],
+          "portsOutOrder": [
+            "acf802a0-0c0a-4f45-bd5f-f0e1fa268966"
+          ],
+          "text": "Tell me, is the guard still watching us?"
+        },
+        "e7a4add4-e79d-443f-b4ef-7b7e26a351c3": {
+          "id": "e7a4add4-e79d-443f-b4ef-7b7e26a351c3",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 120,
+          "ports": [
+            {
+              "id": "aca6c22a-3ac4-4485-b4f6-81a23d32da69",
+              "type": "default",
+              "x": 387,
+              "y": 151,
+              "name": "in-1797569645065 ",
+              "alignment": "left",
+              "parentNode": "e7a4add4-e79d-443f-b4ef-7b7e26a351c3",
+              "links": [
+                "e690d4e8-4e50-4345-9940-deb2881827bd"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "71a5f8f9-039a-4c7e-8b48-6f074ace96d8",
+              "type": "default",
+              "x": 820,
+              "y": 151,
+              "name": "out-1797569645065",
+              "alignment": "right",
+              "parentNode": "e7a4add4-e79d-443f-b4ef-7b7e26a351c3",
+              "links": [
+                "aeefae96-6b25-47f0-8b2d-a30e3355c17e"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "aca6c22a-3ac4-4485-b4f6-81a23d32da69"
+          ],
+          "portsOutOrder": [
+            "71a5f8f9-039a-4c7e-8b48-6f074ace96d8"
+          ],
+          "text": "Why would you care if there's a guard watching you?"
+        },
+        "28e5188a-290d-4c1d-9b0d-8613730c7fc5": {
+          "id": "28e5188a-290d-4c1d-9b0d-8613730c7fc5",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 190,
+          "ports": [
+            {
+              "id": "67bd3fb3-2478-4db6-b3fa-16c4f43153a9",
+              "type": "default",
+              "x": 387,
+              "y": 221,
+              "name": "in-1797569645066 ",
+              "alignment": "left",
+              "parentNode": "28e5188a-290d-4c1d-9b0d-8613730c7fc5",
+              "links": [
+                "aeefae96-6b25-47f0-8b2d-a30e3355c17e"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "719fb3a6-7d26-4de3-836b-7b933cb1e96e",
+              "type": "default",
+              "x": 820,
+              "y": 221,
+              "name": "out-1797569645066",
+              "alignment": "right",
+              "parentNode": "28e5188a-290d-4c1d-9b0d-8613730c7fc5",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Jeff",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "67bd3fb3-2478-4db6-b3fa-16c4f43153a9"
+          ],
+          "portsOutOrder": [
+            "719fb3a6-7d26-4de3-836b-7b933cb1e96e"
+          ],
+          "text": "Oh, forget it."
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

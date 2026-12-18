@@ -677,6 +677,118 @@
             "c81aa566-6ba7-4ef9-b798-f0ffd71ddca8"
           ],
           "text": "Until next time."
+        },
+        "8c2e2437-93a1-463f-98ac-7452f6d1d5e2": {
+          "id": "8c2e2437-93a1-463f-98ac-7452f6d1d5e2",
+          "type": "npc",
+          "selected": false,
+          "x": -232,
+          "y": -200,
+          "ports": [
+            {
+              "id": "0609ff35-3fd3-47e2-894c-e5ce369afa33",
+              "type": "default",
+              "x": 53,
+              "y": -172,
+              "name": "out-1797569856901-95241",
+              "alignment": "right",
+              "parentNode": "8c2e2437-93a1-463f-98ac-7452f6d1d5e2",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Town Crier",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "0609ff35-3fd3-47e2-894c-e5ce369afa33"
+          ],
+          "locations": [
+            "190.50, 67.00, 99.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "TOWN_CRIER_DRAYNOR"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "65f6ebbf-ba2e-4a7e-b4f9-f98ca635089f": {
+          "id": "65f6ebbf-ba2e-4a7e-b4f9-f98ca635089f",
+          "type": "npc",
+          "selected": false,
+          "x": -232,
+          "y": -400,
+          "ports": [
+            {
+              "id": "93d50590-fd8d-43ba-8c46-256fe45e5ad1",
+              "type": "default",
+              "x": 53,
+              "y": -372,
+              "name": "out-1797569856902-36037",
+              "alignment": "right",
+              "parentNode": "65f6ebbf-ba2e-4a7e-b4f9-f98ca635089f",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Town Crier",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "93d50590-fd8d-43ba-8c46-256fe45e5ad1"
+          ],
+          "locations": [
+            "711.50, 67.00, -436.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "TOWN_CRIER"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
         }
       }
     }

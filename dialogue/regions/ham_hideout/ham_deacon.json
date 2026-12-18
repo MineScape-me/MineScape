@@ -1,0 +1,107 @@
+{
+  "id": "87500199-af72-4e9b-950d-48c6c34267c1",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "d6139551-9ea8-45a8-b3a5-31e5cfb1c792",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {}
+    },
+    {
+      "id": "25024f41-47ba-43b4-b121-487cb93f6660",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "6c8d0375-1738-459e-bab5-06cf9dfca670": {
+          "id": "6c8d0375-1738-459e-bab5-06cf9dfca670",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "6cd0086f-5cab-433e-a3be-8329f6aea7b9",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569747968",
+              "alignment": "right",
+              "parentNode": "6c8d0375-1738-459e-bab5-06cf9dfca670",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "6cd0086f-5cab-433e-a3be-8329f6aea7b9"
+          ]
+        },
+        "b83d7a0a-f660-42af-98f4-2cbd6d1397aa": {
+          "id": "b83d7a0a-f660-42af-98f4-2cbd6d1397aa",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "be9f0701-81b9-4a70-b4dd-69198917f4f2",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569747969-03278",
+              "alignment": "right",
+              "parentNode": "b83d7a0a-f660-42af-98f4-2cbd6d1397aa",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "H.A.M. Deacon",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "be9f0701-81b9-4a70-b4dd-69198917f4f2"
+          ],
+          "locations": [
+            "496.50, 41.00, 161.50, 180.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "HAM_DEACON"
+              }
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

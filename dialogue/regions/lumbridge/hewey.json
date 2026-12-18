@@ -1,0 +1,182 @@
+{
+  "id": "82dbf7c2-fe2c-4854-bbe5-374660d40c96",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "5fa00d77-4121-4b39-a17a-6da6108f24d5",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "dc191722-edff-444a-95a8-804b288de692": {
+          "id": "dc191722-edff-444a-95a8-804b288de692",
+          "type": "default",
+          "selected": false,
+          "source": "aaf8e52b-c01a-4930-b724-1ff26c1d9d03",
+          "sourcePort": "881f2af9-aa54-4084-9198-bf1d8aab0e55",
+          "target": "4957e8c1-d77e-4e36-b89b-dbdff53e4bce",
+          "targetPort": "71c12971-603d-46d6-b576-a779c2c5759a",
+          "points": [
+            {
+              "id": "4a534fc1-1a87-4852-9ccb-e3d1f8531e9a",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "c42ab52d-c550-4bd3-aadc-fd6d37c57447",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "c12bf2e1-9d5a-4415-a653-57717f0c8d89",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "aaf8e52b-c01a-4930-b724-1ff26c1d9d03": {
+          "id": "aaf8e52b-c01a-4930-b724-1ff26c1d9d03",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "881f2af9-aa54-4084-9198-bf1d8aab0e55",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569748049",
+              "alignment": "right",
+              "parentNode": "aaf8e52b-c01a-4930-b724-1ff26c1d9d03",
+              "links": [
+                "dc191722-edff-444a-95a8-804b288de692"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "881f2af9-aa54-4084-9198-bf1d8aab0e55"
+          ]
+        },
+        "19ea5f17-c480-4a24-ba4f-ef0941845f35": {
+          "id": "19ea5f17-c480-4a24-ba4f-ef0941845f35",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "06f89f40-c648-4f58-a05f-ed52a68d71a0",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569748050-02573",
+              "alignment": "right",
+              "parentNode": "19ea5f17-c480-4a24-ba4f-ef0941845f35",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Hewey",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "06f89f40-c648-4f58-a05f-ed52a68d71a0"
+          ],
+          "locations": [
+            "659.50, 64.00, 392.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "HEWEY"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "4957e8c1-d77e-4e36-b89b-dbdff53e4bce": {
+          "id": "4957e8c1-d77e-4e36-b89b-dbdff53e4bce",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "71c12971-603d-46d6-b576-a779c2c5759a",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569748051 ",
+              "alignment": "left",
+              "parentNode": "4957e8c1-d77e-4e36-b89b-dbdff53e4bce",
+              "links": [
+                "dc191722-edff-444a-95a8-804b288de692"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "0ba26fe9-ff52-4fc4-9ad8-8c7241062385",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569748051",
+              "alignment": "right",
+              "parentNode": "4957e8c1-d77e-4e36-b89b-dbdff53e4bce",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Abigale",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "71c12971-603d-46d6-b576-a779c2c5759a"
+          ],
+          "portsOutOrder": [
+            "0ba26fe9-ff52-4fc4-9ad8-8c7241062385"
+          ],
+          "text": "Help! Help!"
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

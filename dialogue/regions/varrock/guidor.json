@@ -1,0 +1,182 @@
+{
+  "id": "ef439fc7-5013-4de3-8041-2343072eb8e4",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "aa72524b-2658-4aa2-b19a-85f03e1de3c5",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "fa2e0fde-5244-44f6-8e91-c56dd19ead84": {
+          "id": "fa2e0fde-5244-44f6-8e91-c56dd19ead84",
+          "type": "default",
+          "selected": false,
+          "source": "22c2f077-aede-4d5a-85a9-cb2126006d38",
+          "sourcePort": "8ed00df0-bb96-4d7a-a6ed-f7d8bb9e6ab2",
+          "target": "fa387dba-5be4-4a8e-8b26-a3122996ddc0",
+          "targetPort": "76fe9162-24f9-4b00-a7dc-3a4fe77cc268",
+          "points": [
+            {
+              "id": "2f1b9e8a-5fb8-4895-93b8-c70e559121f8",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "27765b01-8ab2-49e3-aaff-f795e1cc9a16",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "c141d287-b40d-4b7f-8f99-f94eb773c34c",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "22c2f077-aede-4d5a-85a9-cb2126006d38": {
+          "id": "22c2f077-aede-4d5a-85a9-cb2126006d38",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "8ed00df0-bb96-4d7a-a6ed-f7d8bb9e6ab2",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569540586",
+              "alignment": "right",
+              "parentNode": "22c2f077-aede-4d5a-85a9-cb2126006d38",
+              "links": [
+                "fa2e0fde-5244-44f6-8e91-c56dd19ead84"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "8ed00df0-bb96-4d7a-a6ed-f7d8bb9e6ab2"
+          ]
+        },
+        "6c6ead49-1a44-436d-bc41-76d11278c603": {
+          "id": "6c6ead49-1a44-436d-bc41-76d11278c603",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "bdfccbec-f5cb-45ff-8e31-417fdaf49d59",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569540587-99730",
+              "alignment": "right",
+              "parentNode": "6c6ead49-1a44-436d-bc41-76d11278c603",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Guidor",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "bdfccbec-f5cb-45ff-8e31-417fdaf49d59"
+          ],
+          "locations": [
+            "803.50, 67.00, -297.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "GUIDOR"
+              }
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "fa387dba-5be4-4a8e-8b26-a3122996ddc0": {
+          "id": "fa387dba-5be4-4a8e-8b26-a3122996ddc0",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "76fe9162-24f9-4b00-a7dc-3a4fe77cc268",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569540588 ",
+              "alignment": "left",
+              "parentNode": "fa387dba-5be4-4a8e-8b26-a3122996ddc0",
+              "links": [
+                "fa2e0fde-5244-44f6-8e91-c56dd19ead84"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "a10ccbd6-4988-48f4-b0c0-71e69b93999a",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569540588",
+              "alignment": "right",
+              "parentNode": "fa387dba-5be4-4a8e-8b26-a3122996ddc0",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Guidor",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "76fe9162-24f9-4b00-a7dc-3a4fe77cc268"
+          ],
+          "portsOutOrder": [
+            "a10ccbd6-4988-48f4-b0c0-71e69b93999a"
+          ],
+          "text": "I don't really want any visitors just now."
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

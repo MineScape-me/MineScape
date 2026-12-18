@@ -277,34 +277,6 @@
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
         },
-        "86ca8a96-eeb0-4452-8a25-85f258ad9f77": {
-          "id": "86ca8a96-eeb0-4452-8a25-85f258ad9f77",
-          "type": "default",
-          "selected": false,
-          "source": "fa226c37-61cc-4b35-bbcd-2e49a804e44b",
-          "sourcePort": "9ef77d75-580d-440c-8aeb-788d0d4c8830",
-          "target": "2478d7b1-65c5-496f-8d1b-e69ef50ac27a",
-          "targetPort": "627371b0-ddd0-4af4-be43-96a24395620f",
-          "points": [
-            {
-              "id": "116b2db4-a110-4af8-857a-a6d9a2f735d0",
-              "type": "point",
-              "x": 1226.875,
-              "y": 91.5
-            },
-            {
-              "id": "bf0791da-f67d-4ad0-9a05-55e518a0f842",
-              "type": "point",
-              "x": 831.5,
-              "y": 200.5
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
         "fcabc8e5-b48e-4a21-95c8-586253b0a81b": {
           "id": "fcabc8e5-b48e-4a21-95c8-586253b0a81b",
           "type": "default",
@@ -381,6 +353,62 @@
               "type": "point",
               "x": 766.5,
               "y": 313.5
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "453e927f-284f-4498-9178-3493cb6b32af": {
+          "id": "453e927f-284f-4498-9178-3493cb6b32af",
+          "type": "default",
+          "selected": false,
+          "source": "fa226c37-61cc-4b35-bbcd-2e49a804e44b",
+          "sourcePort": "9ef77d75-580d-440c-8aeb-788d0d4c8830",
+          "target": "cf06679f-5191-4b93-ab74-242f4637293a",
+          "targetPort": "f0cb9b3c-3348-49cf-a876-8aeb1db5dfcf",
+          "points": [
+            {
+              "id": "19b9d55e-042e-4a31-8e9b-9ad22f1c8cce",
+              "type": "point",
+              "x": 1232.375,
+              "y": 91
+            },
+            {
+              "id": "951df287-1c9a-4838-94cc-0162606b12b3",
+              "type": "point",
+              "x": 1300,
+              "y": 126
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "de2b68f6-f651-46a1-90ba-c57bde61b39e": {
+          "id": "de2b68f6-f651-46a1-90ba-c57bde61b39e",
+          "type": "default",
+          "selected": false,
+          "source": "cf06679f-5191-4b93-ab74-242f4637293a",
+          "sourcePort": "c493bfe8-0716-4536-81c5-289f39090b16",
+          "target": "2478d7b1-65c5-496f-8d1b-e69ef50ac27a",
+          "targetPort": "627371b0-ddd0-4af4-be43-96a24395620f",
+          "points": [
+            {
+              "id": "be15cc78-37e6-4152-9739-bbb82aada0af",
+              "type": "point",
+              "x": 1746,
+              "y": 126
+            },
+            {
+              "id": "f67ebcd3-a4b7-4b74-badb-4e8af483e75d",
+              "type": "point",
+              "x": 824,
+              "y": 200
             }
           ],
           "labels": [],
@@ -934,7 +962,7 @@
               "alignment": "right",
               "parentNode": "fa226c37-61cc-4b35-bbcd-2e49a804e44b",
               "links": [
-                "86ca8a96-eeb0-4452-8a25-85f258ad9f77"
+                "453e927f-284f-4498-9178-3493cb6b32af"
               ],
               "in": false,
               "label": "❯"
@@ -966,7 +994,7 @@
               "alignment": "left",
               "parentNode": "2478d7b1-65c5-496f-8d1b-e69ef50ac27a",
               "links": [
-                "86ca8a96-eeb0-4452-8a25-85f258ad9f77"
+                "de2b68f6-f651-46a1-90ba-c57bde61b39e"
               ],
               "in": true,
               "label": "❯"
@@ -994,7 +1022,154 @@
           "portsOutOrder": [
             "074ef2b6-aab6-4420-91ea-244acfb453e1"
           ],
-          "text": "All sorts of things!\nThere's no better mining site anywhere!"
+          "text": "There's no better mining site anywhere!"
+        },
+        "f5300f37-0861-4632-9674-d4f47331ee61": {
+          "id": "f5300f37-0861-4632-9674-d4f47331ee61",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -200,
+          "ports": [
+            {
+              "id": "6583de8d-0551-429a-b04c-4f5e2fd4e91a",
+              "type": "default",
+              "x": 335,
+              "y": -172,
+              "name": "out-1797569561561-11344",
+              "alignment": "right",
+              "parentNode": "f5300f37-0861-4632-9674-d4f47331ee61",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Dwarf",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "6583de8d-0551-429a-b04c-4f5e2fd4e91a"
+          ],
+          "locations": [
+            "-5.50, 67.00, -169.50, -90.00, 0.00",
+            "9.50, 67.00, -171.50, 90.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "f6e06fd7-0d41-4b46-8b6e-3f4cefb6f57c": {
+          "id": "f6e06fd7-0d41-4b46-8b6e-3f4cefb6f57c",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -400,
+          "ports": [
+            {
+              "id": "d707f619-74ea-4641-8b79-a742a2c7b303",
+              "type": "default",
+              "x": 335,
+              "y": -372,
+              "name": "out-1797569562063-16233",
+              "alignment": "right",
+              "parentNode": "f6e06fd7-0d41-4b46-8b6e-3f4cefb6f57c",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Dwarf",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d707f619-74ea-4641-8b79-a742a2c7b303"
+          ],
+          "locations": [
+            "80.50, 41.00, -222.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "cf06679f-5191-4b93-ab74-242f4637293a": {
+          "id": "cf06679f-5191-4b93-ab74-242f4637293a",
+          "type": "dialogue",
+          "selected": false,
+          "x": 1313,
+          "y": 88,
+          "ports": [
+            {
+              "id": "f0cb9b3c-3348-49cf-a876-8aeb1db5dfcf",
+              "type": "default",
+              "x": 1300,
+              "y": 119,
+              "name": "in-1797572954928 ",
+              "alignment": "left",
+              "parentNode": "cf06679f-5191-4b93-ab74-242f4637293a",
+              "links": [
+                "453e927f-284f-4498-9178-3493cb6b32af"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "c493bfe8-0716-4536-81c5-289f39090b16",
+              "type": "default",
+              "x": 1733,
+              "y": 119,
+              "name": "out-1797572954928",
+              "alignment": "right",
+              "parentNode": "cf06679f-5191-4b93-ab74-242f4637293a",
+              "links": [
+                "de2b68f6-f651-46a1-90ba-c57bde61b39e"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Dwarf",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "f0cb9b3c-3348-49cf-a876-8aeb1db5dfcf"
+          ],
+          "portsOutOrder": [
+            "c493bfe8-0716-4536-81c5-289f39090b16"
+          ],
+          "text": "Deeper in the guild you'll find even more rocks\nincluding some runite! The best bit though is our\namethyst mine, the only one in the land!"
         }
       }
     }

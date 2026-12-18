@@ -1,0 +1,182 @@
+{
+  "id": "5900c2d7-529b-4617-9c3d-2508b9481e56",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "06f0bb7e-c343-49cf-842b-f8caa6363dd8",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "ba4a6f52-0e1e-4d09-97be-afcba4b9b0c6": {
+          "id": "ba4a6f52-0e1e-4d09-97be-afcba4b9b0c6",
+          "type": "default",
+          "selected": false,
+          "source": "f291b48b-aa63-45ad-8c69-f833f83ec994",
+          "sourcePort": "dae251f7-b90f-4e37-a2a3-1732bd63d9a4",
+          "target": "d686a7f5-f7fd-4290-b90b-016ebbbf454e",
+          "targetPort": "2e58e963-76c7-49ac-b903-2e776e4feafc",
+          "points": [
+            {
+              "id": "f96d3020-306b-406f-90b0-ed4156f86696",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "667138c8-09a7-4f65-bd2f-2f9425e5bdc5",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "1a1c12a4-743f-4ddd-a689-62a5706ca9e1",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "f291b48b-aa63-45ad-8c69-f833f83ec994": {
+          "id": "f291b48b-aa63-45ad-8c69-f833f83ec994",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "dae251f7-b90f-4e37-a2a3-1732bd63d9a4",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569561555",
+              "alignment": "right",
+              "parentNode": "f291b48b-aa63-45ad-8c69-f833f83ec994",
+              "links": [
+                "ba4a6f52-0e1e-4d09-97be-afcba4b9b0c6"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "dae251f7-b90f-4e37-a2a3-1732bd63d9a4"
+          ]
+        },
+        "54ff5361-eef3-4910-afce-26811caeda8a": {
+          "id": "54ff5361-eef3-4910-afce-26811caeda8a",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "d9c2b066-3ca1-4193-9906-11de7c30a7d1",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569561556-99581",
+              "alignment": "right",
+              "parentNode": "54ff5361-eef3-4910-afce-26811caeda8a",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Larry",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d9c2b066-3ca1-4193-9906-11de7c30a7d1"
+          ],
+          "locations": [
+            "66.50, 69.00, -246.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "LARRY_MAHOGANY_HOMES"
+              }
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "d686a7f5-f7fd-4290-b90b-016ebbbf454e": {
+          "id": "d686a7f5-f7fd-4290-b90b-016ebbbf454e",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "2e58e963-76c7-49ac-b903-2e776e4feafc",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569561557 ",
+              "alignment": "left",
+              "parentNode": "d686a7f5-f7fd-4290-b90b-016ebbbf454e",
+              "links": [
+                "ba4a6f52-0e1e-4d09-97be-afcba4b9b0c6"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "65ce9bc9-54c4-448a-8e23-ab2a41fc35a0",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569561557",
+              "alignment": "right",
+              "parentNode": "d686a7f5-f7fd-4290-b90b-016ebbbf454e",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Larry",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "2e58e963-76c7-49ac-b903-2e776e4feafc"
+          ],
+          "portsOutOrder": [
+            "65ce9bc9-54c4-448a-8e23-ab2a41fc35a0"
+          ],
+          "text": "Please excuse me, I'm rather busy."
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

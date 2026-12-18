@@ -1,0 +1,182 @@
+{
+  "id": "eae234c8-6042-47cc-9b77-2c7e2ed71d3c",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "8f86c226-af15-4473-9cea-f147bdb766f6",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "b6b55554-4867-4314-b816-f791aeb4a130": {
+          "id": "b6b55554-4867-4314-b816-f791aeb4a130",
+          "type": "default",
+          "selected": false,
+          "source": "2e5ee25e-0b9c-4fed-a4cc-7fa6ce2ff7b8",
+          "sourcePort": "5a4d306c-4577-433f-a81c-1c555ad71b6c",
+          "target": "7f9f427a-05f3-4a99-b471-4e9b8afa02f7",
+          "targetPort": "3163709d-337c-49cf-8c77-cd1008444eda",
+          "points": [
+            {
+              "id": "26f8c9bb-7d22-44ee-94e2-fecd74474315",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "15025689-cfd5-46cc-81a3-3fea0e059cc2",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "8e014cfc-8fa5-4f5d-bd8e-ddb64ff30f85",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "2e5ee25e-0b9c-4fed-a4cc-7fa6ce2ff7b8": {
+          "id": "2e5ee25e-0b9c-4fed-a4cc-7fa6ce2ff7b8",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "5a4d306c-4577-433f-a81c-1c555ad71b6c",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569748027",
+              "alignment": "right",
+              "parentNode": "2e5ee25e-0b9c-4fed-a4cc-7fa6ce2ff7b8",
+              "links": [
+                "b6b55554-4867-4314-b816-f791aeb4a130"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "5a4d306c-4577-433f-a81c-1c555ad71b6c"
+          ]
+        },
+        "295b0f5e-eb03-4068-9ee6-c6d9964c02e1": {
+          "id": "295b0f5e-eb03-4068-9ee6-c6d9964c02e1",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "9e5ae651-a59d-48c9-afa2-81e553d3ecd8",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569748028-14276",
+              "alignment": "right",
+              "parentNode": "295b0f5e-eb03-4068-9ee6-c6d9964c02e1",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Seth Groats",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9e5ae651-a59d-48c9-afa2-81e553d3ecd8"
+          ],
+          "locations": [
+            "627.50, 63.00, -23.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "SETH_GROATS"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "7f9f427a-05f3-4a99-b471-4e9b8afa02f7": {
+          "id": "7f9f427a-05f3-4a99-b471-4e9b8afa02f7",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "3163709d-337c-49cf-8c77-cd1008444eda",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569748029 ",
+              "alignment": "left",
+              "parentNode": "7f9f427a-05f3-4a99-b471-4e9b8afa02f7",
+              "links": [
+                "b6b55554-4867-4314-b816-f791aeb4a130"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "77a3be80-8a2d-4994-a131-96186cd94aa1",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569748029",
+              "alignment": "right",
+              "parentNode": "7f9f427a-05f3-4a99-b471-4e9b8afa02f7",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Seth Groats",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "3163709d-337c-49cf-8c77-cd1008444eda"
+          ],
+          "portsOutOrder": [
+            "77a3be80-8a2d-4994-a131-96186cd94aa1"
+          ],
+          "text": "M'arnin'... going to milk me cowsies!"
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

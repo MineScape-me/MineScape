@@ -1,0 +1,448 @@
+{
+  "id": "28e4c334-618c-4cc0-9ab2-22e753067f85",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "9c02e326-c908-4c32-b065-eeab5f2986b0",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "3446c91a-42ac-4b6c-9e51-15cdbe3e76a6": {
+          "id": "3446c91a-42ac-4b6c-9e51-15cdbe3e76a6",
+          "type": "default",
+          "selected": false,
+          "source": "8bdcdad9-035d-4c88-9f9b-62427e29856e",
+          "sourcePort": "9195cf16-1a71-4c77-85a3-7ffd0a9830d9",
+          "target": "84f118ba-7434-4ec0-8acd-32c31aef1472",
+          "targetPort": "6595a431-6dec-4f2e-ac23-b31f6c815459",
+          "points": [
+            {
+              "id": "9c54f2ad-dca0-47d8-9c0e-56b02e5504cd",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "9db69d12-7191-436d-97d8-ab0c9994b7ec",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "843aea4f-8801-42ae-bbcd-d24cf5c70f0e": {
+          "id": "843aea4f-8801-42ae-bbcd-d24cf5c70f0e",
+          "type": "default",
+          "selected": false,
+          "source": "84f118ba-7434-4ec0-8acd-32c31aef1472",
+          "sourcePort": "778ef4a7-e7ef-495c-98c4-649740dc7d3b",
+          "target": "1b62756a-9669-4c06-be2c-73b3a7a5d737",
+          "targetPort": "347c9b4d-2aa7-4320-a66a-5e84e28c4013",
+          "points": [
+            {
+              "id": "63b3f024-1713-46e7-bb69-a8c01df85fcc",
+              "type": "point",
+              "x": 833,
+              "y": 88
+            },
+            {
+              "id": "f63361ad-4615-4e22-94e9-d5847bf3ff00",
+              "type": "point",
+              "x": 387,
+              "y": 158
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "3b1c38bf-4914-486e-8051-6443e99ccb37": {
+          "id": "3b1c38bf-4914-486e-8051-6443e99ccb37",
+          "type": "default",
+          "selected": false,
+          "source": "1b62756a-9669-4c06-be2c-73b3a7a5d737",
+          "sourcePort": "3a944d79-af14-4cff-8bdd-11d862e907ea",
+          "target": "bedaa2ec-5b58-4582-98a9-644d56f237cf",
+          "targetPort": "ef58f9c5-6c1a-4944-b39a-28664043433e",
+          "points": [
+            {
+              "id": "eb2f77a2-13f0-4109-9339-d14824d491c7",
+              "type": "point",
+              "x": 833,
+              "y": 158
+            },
+            {
+              "id": "a7dbca73-5d9b-4a2b-807a-c828b560693f",
+              "type": "point",
+              "x": 387,
+              "y": 228
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "110bd38e-a0b3-4d34-b35e-6cb4f03905a9": {
+          "id": "110bd38e-a0b3-4d34-b35e-6cb4f03905a9",
+          "type": "default",
+          "selected": false,
+          "source": "bedaa2ec-5b58-4582-98a9-644d56f237cf",
+          "sourcePort": "946a59a4-06cf-4822-8053-de34d2096440",
+          "target": "51bd0d50-ba07-4c7c-9a5a-e0e21aa3ec08",
+          "targetPort": "43c7a229-a147-4f31-811b-acaeaf3ff083",
+          "points": [
+            {
+              "id": "c5a34fbd-59ba-46ea-8abb-5f2c1334a58e",
+              "type": "point",
+              "x": 833,
+              "y": 228
+            },
+            {
+              "id": "4b4cc625-9e82-4b32-8fe1-152c2058cd77",
+              "type": "point",
+              "x": 387,
+              "y": 298
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "08cd3a8e-fd70-4354-8f16-81a3e7f9f486",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "8bdcdad9-035d-4c88-9f9b-62427e29856e": {
+          "id": "8bdcdad9-035d-4c88-9f9b-62427e29856e",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "9195cf16-1a71-4c77-85a3-7ffd0a9830d9",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569562064",
+              "alignment": "right",
+              "parentNode": "8bdcdad9-035d-4c88-9f9b-62427e29856e",
+              "links": [
+                "3446c91a-42ac-4b6c-9e51-15cdbe3e76a6"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9195cf16-1a71-4c77-85a3-7ffd0a9830d9"
+          ]
+        },
+        "ed97d915-a685-4842-bcb7-6820ae68ba9a": {
+          "id": "ed97d915-a685-4842-bcb7-6820ae68ba9a",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "dc04da55-a9b8-431b-8e83-6dbdcf54978e",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569562065-32902",
+              "alignment": "right",
+              "parentNode": "ed97d915-a685-4842-bcb7-6820ae68ba9a",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Dwarf",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "dc04da55-a9b8-431b-8e83-6dbdcf54978e"
+          ],
+          "locations": [
+            "1.50, 40.00, -155.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "84f118ba-7434-4ec0-8acd-32c31aef1472": {
+          "id": "84f118ba-7434-4ec0-8acd-32c31aef1472",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "6595a431-6dec-4f2e-ac23-b31f6c815459",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569562066 ",
+              "alignment": "left",
+              "parentNode": "84f118ba-7434-4ec0-8acd-32c31aef1472",
+              "links": [
+                "3446c91a-42ac-4b6c-9e51-15cdbe3e76a6"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "778ef4a7-e7ef-495c-98c4-649740dc7d3b",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569562066",
+              "alignment": "right",
+              "parentNode": "84f118ba-7434-4ec0-8acd-32c31aef1472",
+              "links": [
+                "843aea4f-8801-42ae-bbcd-d24cf5c70f0e"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "6595a431-6dec-4f2e-ac23-b31f6c815459"
+          ],
+          "portsOutOrder": [
+            "778ef4a7-e7ef-495c-98c4-649740dc7d3b"
+          ],
+          "text": "What's through this door?"
+        },
+        "1b62756a-9669-4c06-be2c-73b3a7a5d737": {
+          "id": "1b62756a-9669-4c06-be2c-73b3a7a5d737",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 120,
+          "ports": [
+            {
+              "id": "347c9b4d-2aa7-4320-a66a-5e84e28c4013",
+              "type": "default",
+              "x": 387,
+              "y": 151,
+              "name": "in-1797569562067 ",
+              "alignment": "left",
+              "parentNode": "1b62756a-9669-4c06-be2c-73b3a7a5d737",
+              "links": [
+                "843aea4f-8801-42ae-bbcd-d24cf5c70f0e"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "3a944d79-af14-4cff-8bdd-11d862e907ea",
+              "type": "default",
+              "x": 820,
+              "y": 151,
+              "name": "out-1797569562067",
+              "alignment": "right",
+              "parentNode": "1b62756a-9669-4c06-be2c-73b3a7a5d737",
+              "links": [
+                "3b1c38bf-4914-486e-8051-6443e99ccb37"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Dwarf",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "347c9b4d-2aa7-4320-a66a-5e84e28c4013"
+          ],
+          "portsOutOrder": [
+            "3a944d79-af14-4cff-8bdd-11d862e907ea"
+          ],
+          "text": "This leads deeper into the guild. Through here you'll\nfind even more rocks including runite and amethyst!"
+        },
+        "bedaa2ec-5b58-4582-98a9-644d56f237cf": {
+          "id": "bedaa2ec-5b58-4582-98a9-644d56f237cf",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 190,
+          "ports": [
+            {
+              "id": "ef58f9c5-6c1a-4944-b39a-28664043433e",
+              "type": "default",
+              "x": 387,
+              "y": 221,
+              "name": "in-1797569562068 ",
+              "alignment": "left",
+              "parentNode": "bedaa2ec-5b58-4582-98a9-644d56f237cf",
+              "links": [
+                "3b1c38bf-4914-486e-8051-6443e99ccb37"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "946a59a4-06cf-4822-8053-de34d2096440",
+              "type": "default",
+              "x": 820,
+              "y": 221,
+              "name": "out-1797569562068",
+              "alignment": "right",
+              "parentNode": "bedaa2ec-5b58-4582-98a9-644d56f237cf",
+              "links": [
+                "110bd38e-a0b3-4d34-b35e-6cb4f03905a9"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "ef58f9c5-6c1a-4944-b39a-28664043433e"
+          ],
+          "portsOutOrder": [
+            "946a59a4-06cf-4822-8053-de34d2096440"
+          ],
+          "text": "Can I go in?"
+        },
+        "51bd0d50-ba07-4c7c-9a5a-e0e21aa3ec08": {
+          "id": "51bd0d50-ba07-4c7c-9a5a-e0e21aa3ec08",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 260,
+          "ports": [
+            {
+              "id": "43c7a229-a147-4f31-811b-acaeaf3ff083",
+              "type": "default",
+              "x": 387,
+              "y": 291,
+              "name": "in-1797569562069 ",
+              "alignment": "left",
+              "parentNode": "51bd0d50-ba07-4c7c-9a5a-e0e21aa3ec08",
+              "links": [
+                "110bd38e-a0b3-4d34-b35e-6cb4f03905a9"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "37c48271-0a9e-4453-ad6f-56af9e63dcb9",
+              "type": "default",
+              "x": 820,
+              "y": 291,
+              "name": "out-1797569562069",
+              "alignment": "right",
+              "parentNode": "51bd0d50-ba07-4c7c-9a5a-e0e21aa3ec08",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Dwarf",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "43c7a229-a147-4f31-811b-acaeaf3ff083"
+          ],
+          "portsOutOrder": [
+            "37c48271-0a9e-4453-ad6f-56af9e63dcb9"
+          ],
+          "text": "Of course. Go right ahead."
+        },
+        "0a4a3d57-bd28-417e-8c8b-9b17e2074d0b": {
+          "id": "0a4a3d57-bd28-417e-8c8b-9b17e2074d0b",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -450,
+          "ports": [
+            {
+              "id": "ae454284-8b45-4999-b1bf-ac13850b25e6",
+              "type": "default",
+              "x": 335,
+              "y": -422,
+              "name": "out-1797569562070-06707",
+              "alignment": "right",
+              "parentNode": "0a4a3d57-bd28-417e-8c8b-9b17e2074d0b",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Dwarf",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "ae454284-8b45-4999-b1bf-ac13850b25e6"
+          ],
+          "locations": [
+            "70.50, 39.00, -146.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

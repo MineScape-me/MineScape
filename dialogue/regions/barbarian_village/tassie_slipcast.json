@@ -1,0 +1,256 @@
+{
+  "id": "182e0c5a-4ebb-4508-ad37-83eef85378e3",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "781a944f-a566-46be-9308-acc4e7984abd",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "a20a1b78-b948-4f8f-b5c1-6e6ac43a0431": {
+          "id": "a20a1b78-b948-4f8f-b5c1-6e6ac43a0431",
+          "type": "default",
+          "selected": false,
+          "source": "24efed6c-ccad-4e7b-87df-7cf07ffd7696",
+          "sourcePort": "062b7cc3-8b1f-4a7d-be64-4645fdb2426f",
+          "target": "bb8021b5-bd3b-4870-baff-a58b43a906de",
+          "targetPort": "cd186aad-8ddc-4257-91b7-075f1a6e1ef8",
+          "points": [
+            {
+              "id": "e2f976ed-ad8b-4a36-b856-692ec1c60134",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "a50a293f-7af6-4401-a7a4-6394fd1126c2",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "a42d7f68-ab25-4a89-a563-3f3639c192f7": {
+          "id": "a42d7f68-ab25-4a89-a563-3f3639c192f7",
+          "type": "default",
+          "selected": false,
+          "source": "bb8021b5-bd3b-4870-baff-a58b43a906de",
+          "sourcePort": "3a900162-df84-4b88-b9b6-4a21d73bfdae",
+          "target": "05ee11ec-5966-4401-8749-3f7fff950e21",
+          "targetPort": "7cba2d05-985b-4904-92e8-1ef7e7d9c989",
+          "points": [
+            {
+              "id": "7e6f86db-a716-4fe8-b46d-eeadf6bc605e",
+              "type": "point",
+              "x": 833,
+              "y": 88
+            },
+            {
+              "id": "e71f565c-c5cd-4348-aed8-7b7a3b6a353f",
+              "type": "point",
+              "x": 387,
+              "y": 158
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "40464cfb-6ad7-4f83-a29d-dae3cb0aeabe",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "24efed6c-ccad-4e7b-87df-7cf07ffd7696": {
+          "id": "24efed6c-ccad-4e7b-87df-7cf07ffd7696",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "062b7cc3-8b1f-4a7d-be64-4645fdb2426f",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569540502",
+              "alignment": "right",
+              "parentNode": "24efed6c-ccad-4e7b-87df-7cf07ffd7696",
+              "links": [
+                "a20a1b78-b948-4f8f-b5c1-6e6ac43a0431"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "062b7cc3-8b1f-4a7d-be64-4645fdb2426f"
+          ]
+        },
+        "17e3f223-87e9-4010-abe0-2d6b6b4f778c": {
+          "id": "17e3f223-87e9-4010-abe0-2d6b6b4f778c",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "8eb88b5e-75a6-401d-8779-aeb38d200e2d",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569540503-11754",
+              "alignment": "right",
+              "parentNode": "17e3f223-87e9-4010-abe0-2d6b6b4f778c",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Tassie Slipcast",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "8eb88b5e-75a6-401d-8779-aeb38d200e2d"
+          ],
+          "locations": [
+            "197.50, 72.00, -378.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "TASSIE_SLIPCAST"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "bb8021b5-bd3b-4870-baff-a58b43a906de": {
+          "id": "bb8021b5-bd3b-4870-baff-a58b43a906de",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "cd186aad-8ddc-4257-91b7-075f1a6e1ef8",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569540504 ",
+              "alignment": "left",
+              "parentNode": "bb8021b5-bd3b-4870-baff-a58b43a906de",
+              "links": [
+                "a20a1b78-b948-4f8f-b5c1-6e6ac43a0431"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "3a900162-df84-4b88-b9b6-4a21d73bfdae",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569540504",
+              "alignment": "right",
+              "parentNode": "bb8021b5-bd3b-4870-baff-a58b43a906de",
+              "links": [
+                "a42d7f68-ab25-4a89-a563-3f3639c192f7"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Tassie Slipcast",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "cd186aad-8ddc-4257-91b7-075f1a6e1ef8"
+          ],
+          "portsOutOrder": [
+            "3a900162-df84-4b88-b9b6-4a21d73bfdae"
+          ],
+          "text": "Please feel free to use the pottery wheel, I won't be using it all the time. Put your pots in the kiln when you've made one."
+        },
+        "05ee11ec-5966-4401-8749-3f7fff950e21": {
+          "id": "05ee11ec-5966-4401-8749-3f7fff950e21",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 120,
+          "ports": [
+            {
+              "id": "7cba2d05-985b-4904-92e8-1ef7e7d9c989",
+              "type": "default",
+              "x": 387,
+              "y": 151,
+              "name": "in-1797569540505 ",
+              "alignment": "left",
+              "parentNode": "05ee11ec-5966-4401-8749-3f7fff950e21",
+              "links": [
+                "a42d7f68-ab25-4a89-a563-3f3639c192f7"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "baaf375b-a05c-4aad-a456-d67c2def9ebe",
+              "type": "default",
+              "x": 820,
+              "y": 151,
+              "name": "out-1797569540505",
+              "alignment": "right",
+              "parentNode": "05ee11ec-5966-4401-8749-3f7fff950e21",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Tassie Slipcast",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "7cba2d05-985b-4904-92e8-1ef7e7d9c989"
+          ],
+          "portsOutOrder": [
+            "baaf375b-a05c-4aad-a456-d67c2def9ebe"
+          ],
+          "text": "And make sure you tidy up after yourself!"
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

@@ -346,6 +346,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "9e56cfeb-a7d2-4b8f-a04c-94e1c32101e0": {
+          "id": "9e56cfeb-a7d2-4b8f-a04c-94e1c32101e0",
+          "type": "default",
+          "selected": false,
+          "source": "989f98e1-bc48-44f8-95ba-986c56db8224",
+          "sourcePort": "f60bff34-7c30-4753-aede-f4cfc58d16a2",
+          "target": "0f9aeba5-4247-4fcf-b700-0184ce9357d1",
+          "targetPort": "b571f3d1-8b9d-49d9-b0a6-b242112d26d8",
+          "points": [
+            {
+              "id": "0a146887-0de4-4ff8-9f94-8d3e4d36c1b4",
+              "type": "point",
+              "x": 129.171875,
+              "y": 520
+            },
+            {
+              "id": "b0746cbd-2a05-486f-9b04-959e707b9306",
+              "type": "point",
+              "x": 402,
+              "y": 520
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -979,7 +1007,9 @@
               "name": "out-1656229181861",
               "alignment": "right",
               "parentNode": "989f98e1-bc48-44f8-95ba-986c56db8224",
-              "links": [],
+              "links": [
+                "9e56cfeb-a7d2-4b8f-a04c-94e1c32101e0"
+              ],
               "in": false,
               "label": "❯"
             }
@@ -1006,6 +1036,121 @@
           "portsInOrder": [],
           "portsOutOrder": [],
           "text": "He screams \"Aaaarrgh!\" and walks away from the player."
+        },
+        "a66671ed-4e52-41c1-990e-defb7e2f4db3": {
+          "id": "a66671ed-4e52-41c1-990e-defb7e2f4db3",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -200,
+          "ports": [
+            {
+              "id": "1703580a-e7fd-4de2-8bdc-99308ef994f1",
+              "type": "default",
+              "x": 335,
+              "y": -172,
+              "name": "out-1797569645192-94786",
+              "alignment": "right",
+              "parentNode": "a66671ed-4e52-41c1-990e-defb7e2f4db3",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Hengel",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "1703580a-e7fd-4de2-8bdc-99308ef994f1"
+          ],
+          "locations": [
+            "-151.50, 72.00, 222.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "HENGEL"
+              }
+            },
+            {
+              "trait": "lookclose",
+              "args": {}
+            },
+            {
+              "trait": "thievingtrait",
+              "args": {
+                "thievingTableID": "MAN"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "0f9aeba5-4247-4fcf-b700-0184ce9357d1": {
+          "id": "0f9aeba5-4247-4fcf-b700-0184ce9357d1",
+          "type": "action",
+          "selected": false,
+          "x": 415,
+          "y": 482,
+          "ports": [
+            {
+              "id": "b571f3d1-8b9d-49d9-b0a6-b242112d26d8",
+              "type": "default",
+              "x": 402,
+              "y": 513,
+              "name": "in-1797572845538 ",
+              "alignment": "left",
+              "parentNode": "0f9aeba5-4247-4fcf-b700-0184ce9357d1",
+              "links": [
+                "9e56cfeb-a7d2-4b8f-a04c-94e1c32101e0"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "cac973de-afdf-4da6-b19c-c2f8250371cc",
+              "type": "default",
+              "x": 700,
+              "y": 513,
+              "name": "out-1797572845538",
+              "alignment": "right",
+              "parentNode": "0f9aeba5-4247-4fcf-b700-0184ce9357d1",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "b571f3d1-8b9d-49d9-b0a6-b242112d26d8"
+          ],
+          "portsOutOrder": [
+            "cac973de-afdf-4da6-b19c-c2f8250371cc"
+          ],
+          "actions": {
+            "actions": [
+              "npcText"
+            ],
+            "args": [
+              [
+                "Aaaarrgh!"
+              ]
+            ]
+          }
         }
       }
     }

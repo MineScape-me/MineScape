@@ -1,0 +1,101 @@
+{
+  "id": "64fe32db-4c5b-4e41-94e1-dba575a76794",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "8b6a39ba-53ee-4feb-ac9f-381699c097a5",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {}
+    },
+    {
+      "id": "36a0d35f-f787-4e60-b66a-a69871adf5a1",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "b37bb55e-5941-44df-96e6-ddd7adfbf507": {
+          "id": "b37bb55e-5941-44df-96e6-ddd7adfbf507",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "d58c61dd-4901-4234-aa16-44018fb4c0f7",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797572486411",
+              "alignment": "right",
+              "parentNode": "b37bb55e-5941-44df-96e6-ddd7adfbf507",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d58c61dd-4901-4234-aa16-44018fb4c0f7"
+          ]
+        },
+        "58f61ae3-617d-46aa-a61d-d1524e995178": {
+          "id": "58f61ae3-617d-46aa-a61d-d1524e995178",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "ea305f34-b7ac-4e76-83cd-b52ce6e4b882",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797572486412-27366",
+              "alignment": "right",
+              "parentNode": "58f61ae3-617d-46aa-a61d-d1524e995178",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Luna",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "ea305f34-b7ac-4e76-83cd-b52ce6e4b882"
+          ],
+          "locations": [
+            "310.50, 67.00, -700.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "RABBIT",
+          "equipment": {}
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

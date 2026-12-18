@@ -927,11 +927,17 @@
           ],
           "actions": {
             "actions": [
-              "basicAction"
+              "takeItem",
+              "teleport"
             ],
             "args": [
               [
-                "EMPTY_ACTION"
+                "COINS",
+                "30",
+                "false"
+              ],
+              [
+                "SHIP_CAPTAIN_BARNABY_RIMMINGTON"
               ]
             ]
           }

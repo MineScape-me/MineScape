@@ -1,0 +1,330 @@
+{
+  "id": "a040132c-83bf-45db-bd5d-8d21bbc37ad9",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "203cdd4f-2d91-4c66-a7c9-36fd34a4c50f",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "190d891e-51da-4478-ac22-264dc6b79717": {
+          "id": "190d891e-51da-4478-ac22-264dc6b79717",
+          "type": "default",
+          "selected": false,
+          "source": "b8fa9648-1be8-4de2-9817-9e41b0559482",
+          "sourcePort": "fcbc1ce2-139c-4e77-9001-3e9e877b79f5",
+          "target": "f1ddbe9c-0e2e-487f-86f5-c2127336ad0f",
+          "targetPort": "f9705005-67af-4bcb-a040-1df38bbc4f53",
+          "points": [
+            {
+              "id": "97e683e9-4f21-46ec-a9c4-1c2b3ed6f737",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "a9f3e76e-7b26-410b-a8f5-9d46eb689a85",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "5356d3a6-4984-4c5c-8ecf-fb290b52f9d5": {
+          "id": "5356d3a6-4984-4c5c-8ecf-fb290b52f9d5",
+          "type": "default",
+          "selected": false,
+          "source": "f1ddbe9c-0e2e-487f-86f5-c2127336ad0f",
+          "sourcePort": "bb74f112-dad6-44e7-b88c-1a2101a7a927",
+          "target": "e4f27d2d-634a-4e10-aca6-2d1ab9ac2b39",
+          "targetPort": "1333251d-6e06-4344-822f-ea817be319fd",
+          "points": [
+            {
+              "id": "7c72c0d3-f742-4609-8e19-baa5ae8897a1",
+              "type": "point",
+              "x": 833,
+              "y": 88
+            },
+            {
+              "id": "d64aa799-fb70-4d74-99c0-97eb3b9f6106",
+              "type": "point",
+              "x": 387,
+              "y": 158
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "b85877bb-df94-48d2-a831-b1f9d776ab11": {
+          "id": "b85877bb-df94-48d2-a831-b1f9d776ab11",
+          "type": "default",
+          "selected": false,
+          "source": "e4f27d2d-634a-4e10-aca6-2d1ab9ac2b39",
+          "sourcePort": "3dda61f0-d067-4341-8511-c07e3748442e",
+          "target": "2cf879dc-9ea0-4b22-a2c8-d685ba5908af",
+          "targetPort": "569f92a1-2558-4d49-a62c-725f7a749c78",
+          "points": [
+            {
+              "id": "1cb96667-c3e9-4023-864d-2dc0f0359297",
+              "type": "point",
+              "x": 833,
+              "y": 158
+            },
+            {
+              "id": "a9d3dd75-cbcf-4cf9-b20b-de756e4081de",
+              "type": "point",
+              "x": 387,
+              "y": 228
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "f7875139-0d50-411b-8a82-ac06d2620f51",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "b8fa9648-1be8-4de2-9817-9e41b0559482": {
+          "id": "b8fa9648-1be8-4de2-9817-9e41b0559482",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "fcbc1ce2-139c-4e77-9001-3e9e877b79f5",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569708939",
+              "alignment": "right",
+              "parentNode": "b8fa9648-1be8-4de2-9817-9e41b0559482",
+              "links": [
+                "190d891e-51da-4478-ac22-264dc6b79717"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "fcbc1ce2-139c-4e77-9001-3e9e877b79f5"
+          ]
+        },
+        "63e11602-fb94-4573-94f0-fa197e16b477": {
+          "id": "63e11602-fb94-4573-94f0-fa197e16b477",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "9ea38779-2ecf-4313-832a-a7fe66001f02",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569708940-99527",
+              "alignment": "right",
+              "parentNode": "63e11602-fb94-4573-94f0-fa197e16b477",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Fortunato",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9ea38779-2ecf-4313-832a-a7fe66001f02"
+          ],
+          "locations": [
+            "202.50, 68.00, 96.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "FORTUNATO"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "f1ddbe9c-0e2e-487f-86f5-c2127336ad0f": {
+          "id": "f1ddbe9c-0e2e-487f-86f5-c2127336ad0f",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "f9705005-67af-4bcb-a040-1df38bbc4f53",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569708941 ",
+              "alignment": "left",
+              "parentNode": "f1ddbe9c-0e2e-487f-86f5-c2127336ad0f",
+              "links": [
+                "190d891e-51da-4478-ac22-264dc6b79717"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "bb74f112-dad6-44e7-b88c-1a2101a7a927",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569708941",
+              "alignment": "right",
+              "parentNode": "f1ddbe9c-0e2e-487f-86f5-c2127336ad0f",
+              "links": [
+                "5356d3a6-4984-4c5c-8ecf-fb290b52f9d5"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Fortunato",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "f9705005-67af-4bcb-a040-1df38bbc4f53"
+          ],
+          "portsOutOrder": [
+            "bb74f112-dad6-44e7-b88c-1a2101a7a927"
+          ],
+          "text": "Can I help you at all?"
+        },
+        "e4f27d2d-634a-4e10-aca6-2d1ab9ac2b39": {
+          "id": "e4f27d2d-634a-4e10-aca6-2d1ab9ac2b39",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 120,
+          "ports": [
+            {
+              "id": "1333251d-6e06-4344-822f-ea817be319fd",
+              "type": "default",
+              "x": 387,
+              "y": 151,
+              "name": "in-1797569708942 ",
+              "alignment": "left",
+              "parentNode": "e4f27d2d-634a-4e10-aca6-2d1ab9ac2b39",
+              "links": [
+                "5356d3a6-4984-4c5c-8ecf-fb290b52f9d5"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "3dda61f0-d067-4341-8511-c07e3748442e",
+              "type": "default",
+              "x": 820,
+              "y": 151,
+              "name": "out-1797569708942",
+              "alignment": "right",
+              "parentNode": "e4f27d2d-634a-4e10-aca6-2d1ab9ac2b39",
+              "links": [
+                "b85877bb-df94-48d2-a831-b1f9d776ab11"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "1333251d-6e06-4344-822f-ea817be319fd"
+          ],
+          "portsOutOrder": [
+            "3dda61f0-d067-4341-8511-c07e3748442e"
+          ],
+          "text": "Not at the moment."
+        },
+        "2cf879dc-9ea0-4b22-a2c8-d685ba5908af": {
+          "id": "2cf879dc-9ea0-4b22-a2c8-d685ba5908af",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 190,
+          "ports": [
+            {
+              "id": "569f92a1-2558-4d49-a62c-725f7a749c78",
+              "type": "default",
+              "x": 387,
+              "y": 221,
+              "name": "in-1797569708943 ",
+              "alignment": "left",
+              "parentNode": "2cf879dc-9ea0-4b22-a2c8-d685ba5908af",
+              "links": [
+                "b85877bb-df94-48d2-a831-b1f9d776ab11"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "52fa271b-cd9e-406e-a780-d97651c8f0fa",
+              "type": "default",
+              "x": 820,
+              "y": 221,
+              "name": "out-1797569708943",
+              "alignment": "right",
+              "parentNode": "2cf879dc-9ea0-4b22-a2c8-d685ba5908af",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Fortunato",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "569f92a1-2558-4d49-a62c-725f7a749c78"
+          ],
+          "portsOutOrder": [
+            "52fa271b-cd9e-406e-a780-d97651c8f0fa"
+          ],
+          "text": "Then move along, you filthy ragamuffin, I have\ncustomers to serve!"
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

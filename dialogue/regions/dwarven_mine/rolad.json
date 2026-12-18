@@ -1,0 +1,324 @@
+{
+  "id": "27bd93e1-3146-4fd3-8e89-060a1dad30cd",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "334c9969-cf72-4dc8-bee4-a45064c25c93",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "7206d965-f967-412c-80ea-bcf73f6fdd65": {
+          "id": "7206d965-f967-412c-80ea-bcf73f6fdd65",
+          "type": "default",
+          "selected": false,
+          "source": "b2dfce66-a31e-4ec6-8b2b-057dea9f70c5",
+          "sourcePort": "02e3fac3-2fac-4e28-8417-b69e3abe09eb",
+          "target": "c1967b66-346f-4dd4-8ff4-ec51e9cf2480",
+          "targetPort": "2ce4096c-f614-433f-934c-d358f8e38ef3",
+          "points": [
+            {
+              "id": "a57a355c-2298-4882-b327-6addd4b1cf3d",
+              "type": "point",
+              "x": 111.578125,
+              "y": 62.5
+            },
+            {
+              "id": "9de27aa0-7d44-45ef-afa9-b559f5690922",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "133c1b81-3086-495b-bb40-b5a9d5ee0962": {
+          "id": "133c1b81-3086-495b-bb40-b5a9d5ee0962",
+          "type": "default",
+          "selected": false,
+          "source": "c1967b66-346f-4dd4-8ff4-ec51e9cf2480",
+          "sourcePort": "6e1c9543-27f3-4a18-bf7c-d41b12778bea",
+          "target": "10d4f6e3-e918-4f9f-9a71-70a4ae372550",
+          "targetPort": "9dae0ec9-286c-4c15-ae06-c4d1bc2a5816",
+          "points": [
+            {
+              "id": "0520c535-108c-4c02-8a9a-ae608e1e0198",
+              "type": "point",
+              "x": 833,
+              "y": 88
+            },
+            {
+              "id": "4fb1476b-a2f0-4824-a00c-9a26d8d0e9fe",
+              "type": "point",
+              "x": 387,
+              "y": 158
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "3569fb94-07e0-45d9-9be5-fe2c6690980f": {
+          "id": "3569fb94-07e0-45d9-9be5-fe2c6690980f",
+          "type": "default",
+          "selected": false,
+          "source": "10d4f6e3-e918-4f9f-9a71-70a4ae372550",
+          "sourcePort": "d64cdeff-2fca-41fa-ae4a-31938b0dfdfd",
+          "target": "427e3695-d8ae-4b9e-9ff5-eda4b46bdaf2",
+          "targetPort": "87844e37-6a56-4c73-9413-6624f83ccbff",
+          "points": [
+            {
+              "id": "e4ea12b1-6d95-4eb8-807e-fcc340df32f7",
+              "type": "point",
+              "x": 833,
+              "y": 158
+            },
+            {
+              "id": "d2f06788-c441-421e-ba58-3a23522d030c",
+              "type": "point",
+              "x": 387,
+              "y": 228
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "120b4d17-eb64-4eb6-be97-f5a27b62f06b",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "b2dfce66-a31e-4ec6-8b2b-057dea9f70c5": {
+          "id": "b2dfce66-a31e-4ec6-8b2b-057dea9f70c5",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "02e3fac3-2fac-4e28-8417-b69e3abe09eb",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797569645049",
+              "alignment": "right",
+              "parentNode": "b2dfce66-a31e-4ec6-8b2b-057dea9f70c5",
+              "links": [
+                "7206d965-f967-412c-80ea-bcf73f6fdd65"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "02e3fac3-2fac-4e28-8417-b69e3abe09eb"
+          ]
+        },
+        "a9a08005-06cb-49f3-b581-57e3a086569b": {
+          "id": "a9a08005-06cb-49f3-b581-57e3a086569b",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "dfbeba31-f7f7-46ae-835e-e0cf4b52de14",
+              "type": "default",
+              "x": 335,
+              "y": -222,
+              "name": "out-1797569645050-50536",
+              "alignment": "right",
+              "parentNode": "a9a08005-06cb-49f3-b581-57e3a086569b",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Rolad",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "dfbeba31-f7f7-46ae-835e-e0cf4b52de14"
+          ],
+          "locations": [
+            "11.50, 73.00, -507.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "lookclose",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        },
+        "c1967b66-346f-4dd4-8ff4-ec51e9cf2480": {
+          "id": "c1967b66-346f-4dd4-8ff4-ec51e9cf2480",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "2ce4096c-f614-433f-934c-d358f8e38ef3",
+              "type": "default",
+              "x": 387,
+              "y": 81,
+              "name": "in-1797569645051 ",
+              "alignment": "left",
+              "parentNode": "c1967b66-346f-4dd4-8ff4-ec51e9cf2480",
+              "links": [
+                "7206d965-f967-412c-80ea-bcf73f6fdd65"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "6e1c9543-27f3-4a18-bf7c-d41b12778bea",
+              "type": "default",
+              "x": 820,
+              "y": 81,
+              "name": "out-1797569645051",
+              "alignment": "right",
+              "parentNode": "c1967b66-346f-4dd4-8ff4-ec51e9cf2480",
+              "links": [
+                "133c1b81-3086-495b-bb40-b5a9d5ee0962"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Rolad",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "2ce4096c-f614-433f-934c-d358f8e38ef3"
+          ],
+          "portsOutOrder": [
+            "6e1c9543-27f3-4a18-bf7c-d41b12778bea"
+          ],
+          "text": "Oh, hello... do I know you?"
+        },
+        "10d4f6e3-e918-4f9f-9a71-70a4ae372550": {
+          "id": "10d4f6e3-e918-4f9f-9a71-70a4ae372550",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 120,
+          "ports": [
+            {
+              "id": "9dae0ec9-286c-4c15-ae06-c4d1bc2a5816",
+              "type": "default",
+              "x": 387,
+              "y": 151,
+              "name": "in-1797569645052 ",
+              "alignment": "left",
+              "parentNode": "10d4f6e3-e918-4f9f-9a71-70a4ae372550",
+              "links": [
+                "133c1b81-3086-495b-bb40-b5a9d5ee0962"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "d64cdeff-2fca-41fa-ae4a-31938b0dfdfd",
+              "type": "default",
+              "x": 820,
+              "y": 151,
+              "name": "out-1797569645052",
+              "alignment": "right",
+              "parentNode": "10d4f6e3-e918-4f9f-9a71-70a4ae372550",
+              "links": [
+                "3569fb94-07e0-45d9-9be5-fe2c6690980f"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "9dae0ec9-286c-4c15-ae06-c4d1bc2a5816"
+          ],
+          "portsOutOrder": [
+            "d64cdeff-2fca-41fa-ae4a-31938b0dfdfd"
+          ],
+          "text": "Ehm... well... my name is <player>, if that rings any bell?"
+        },
+        "427e3695-d8ae-4b9e-9ff5-eda4b46bdaf2": {
+          "id": "427e3695-d8ae-4b9e-9ff5-eda4b46bdaf2",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 190,
+          "ports": [
+            {
+              "id": "87844e37-6a56-4c73-9413-6624f83ccbff",
+              "type": "default",
+              "x": 387,
+              "y": 221,
+              "name": "in-1797569645053 ",
+              "alignment": "left",
+              "parentNode": "427e3695-d8ae-4b9e-9ff5-eda4b46bdaf2",
+              "links": [
+                "3569fb94-07e0-45d9-9be5-fe2c6690980f"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "af733743-22a9-44eb-b0f6-8e3a2a8a1da5",
+              "type": "default",
+              "x": 820,
+              "y": 221,
+              "name": "out-1797569645053",
+              "alignment": "right",
+              "parentNode": "427e3695-d8ae-4b9e-9ff5-eda4b46bdaf2",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Rolad",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "87844e37-6a56-4c73-9413-6624f83ccbff"
+          ],
+          "portsOutOrder": [
+            "af733743-22a9-44eb-b0f6-8e3a2a8a1da5"
+          ],
+          "text": "No, never heard of you."
+        }
+      }
+    }
+  ],
+  "trees": {}
+}
