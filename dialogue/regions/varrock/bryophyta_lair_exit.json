@@ -1,0 +1,103 @@
+{
+  "id": "f7f4ee90-1295-49d0-90de-0a8263a00b34",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "e4f49d76-ab5f-479b-b2df-040f8a3e55fd",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {}
+    },
+    {
+      "id": "b4b0bead-79de-411a-918b-c9121d40eb8f",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "89b837bf-9d5c-4e84-ad29-9500ca018483": {
+          "id": "89b837bf-9d5c-4e84-ad29-9500ca018483",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "fdc4daee-a751-4b9b-ba25-d7753400d82e",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1797830240208",
+              "alignment": "right",
+              "parentNode": "89b837bf-9d5c-4e84-ad29-9500ca018483",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "fdc4daee-a751-4b9b-ba25-d7753400d82e"
+          ]
+        },
+        "4b7804fb-9036-4317-be9d-511147bbb91d": {
+          "id": "4b7804fb-9036-4317-be9d-511147bbb91d",
+          "type": "npc",
+          "selected": false,
+          "x": 155,
+          "y": 45,
+          "ports": [
+            {
+              "id": "d69ebb64-71de-4478-adee-e21c44945714",
+              "type": "default",
+              "x": 495.859375,
+              "y": 73,
+              "name": "out-1780263707423-77437",
+              "alignment": "right",
+              "parentNode": "4b7804fb-9036-4317-be9d-511147bbb91d",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&aClick to exit",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d69ebb64-71de-4478-adee-e21c44945714"
+          ],
+          "locations": [
+            "502.50, 17.00, -658.50, 180.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "teleportstrait",
+              "args": {
+                "teleport": "BOSS_BRYOPHYTA_EXIT"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

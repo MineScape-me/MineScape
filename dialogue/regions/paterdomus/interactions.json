@@ -6999,7 +6999,7 @@
             "1168, 72, -673, 0, 0",
             "1168, 74, -673, 0, 0"
           ],
-          "notes": "PIP_MAUSOLEUM_LADDER (walk in: the trapdoor's ladder down to the temple guardian, only once Priest in Peril is started)",
+          "notes": "PIP_MAUSOLEUM_LADDER (walk in: the trapdoor's ladder down to the temple guardian, only once Drezel has asked for the dog to be killed)",
           "conditions": {
             "conditions": [
               ""
@@ -7078,7 +7078,7 @@
               [
                 "PRIEST_IN_PERIL",
                 "<",
-                "GETTING_STARTED"
+                "GUARDIAN"
               ]
             ],
             "ors": [

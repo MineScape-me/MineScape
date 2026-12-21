@@ -3141,6 +3141,134 @@
           "equipment": {
             "HEAD": "BLUE_TOP_HAT"
           }
+        },
+        "ed3b4a0b-401e-46c3-b713-785910144d0c": {
+          "id": "ed3b4a0b-401e-46c3-b713-785910144d0c",
+          "type": "npc",
+          "selected": false,
+          "x": -1625.2973328461849,
+          "y": 1793.8589025755882,
+          "ports": [
+            {
+              "id": "ffed7a33-3237-49e9-b291-b4c042e52931",
+              "type": "default",
+              "x": -1265.312487768174,
+              "y": -111.7812435655711,
+              "name": "out-1797827120342",
+              "alignment": "right",
+              "parentNode": "ed3b4a0b-401e-46c3-b713-785910144d0c",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eTrader Crewmember",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "ffed7a33-3237-49e9-b291-b4c042e52931"
+          ],
+          "locations": [
+            "-191.50, 67.00, 384.50, -90.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "CHARTER_CREWMEMBER_3"
+              }
+            },
+            {
+              "trait": "chartershiptrait",
+              "args": {
+                "ship": "MUSA_POINT"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "HEAD": "BLUE_TOP_HAT"
+          }
+        },
+        "4eedcc49-f5a1-465f-9768-173074fdf09c": {
+          "id": "4eedcc49-f5a1-465f-9768-173074fdf09c",
+          "type": "npc",
+          "selected": false,
+          "x": -1625.2973328461849,
+          "y": 1873.8589025755882,
+          "ports": [
+            {
+              "id": "2bb19237-9431-4833-8af8-c5229c381ba6",
+              "type": "default",
+              "x": -1265.312487768174,
+              "y": -111.7812435655711,
+              "name": "out-1797827120343",
+              "alignment": "right",
+              "parentNode": "4eedcc49-f5a1-465f-9768-173074fdf09c",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eTrader Crewmember",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "2bb19237-9431-4833-8af8-c5229c381ba6"
+          ],
+          "locations": [
+            "-191.50, 67.00, 381.50, -90.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "CHARTER_CREWMEMBER_4"
+              }
+            },
+            {
+              "trait": "chartershiptrait",
+              "args": {
+                "ship": "MUSA_POINT"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "HEAD": "BLUE_TOP_HAT"
+          }
         }
       }
     }

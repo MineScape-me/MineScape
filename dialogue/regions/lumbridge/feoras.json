@@ -598,6 +598,90 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "b6bc3b6d-54ec-486c-b987-738547a6d7c6": {
+          "id": "b6bc3b6d-54ec-486c-b987-738547a6d7c6",
+          "type": "default",
+          "selected": false,
+          "source": "2a52bb51-3f5a-4f45-88a8-8cb132d42564",
+          "sourcePort": "ed6b1843-a198-4d84-95bb-a5c3480621e5",
+          "target": "e3e564ef-0a0a-49cb-9dce-de7c66320a59",
+          "targetPort": "a355a54d-1069-44a9-9f87-98d25d97dc02",
+          "points": [
+            {
+              "id": "bdafd5ae-7956-44da-a015-c3d0ab2ec0be",
+              "type": "point",
+              "x": 833,
+              "y": 1991
+            },
+            {
+              "id": "160c53c4-60a8-4b8f-8411-cb6a974d7b05",
+              "type": "point",
+              "x": 387.5,
+              "y": 2061
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "ee70d86d-e6dc-44da-a630-931a3f42fe3c": {
+          "id": "ee70d86d-e6dc-44da-a630-931a3f42fe3c",
+          "type": "default",
+          "selected": false,
+          "source": "ba343237-8ce1-4b34-89d6-0e461681b68f",
+          "sourcePort": "97be3a01-e207-4a70-8f1e-09b89420574a",
+          "target": "2a52bb51-3f5a-4f45-88a8-8cb132d42564",
+          "targetPort": "01000f74-0c22-4977-a168-3ae34379836c",
+          "points": [
+            {
+              "id": "e02f30f7-35b6-4ca4-8990-c5c9582510c9",
+              "type": "point",
+              "x": 833,
+              "y": 151
+            },
+            {
+              "id": "27ec004a-df63-46f3-9b88-ef77e2fb9f27",
+              "type": "point",
+              "x": 387.5,
+              "y": 1991
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "daa8bc90-c890-4ae3-b3e0-b735e41d81d2": {
+          "id": "daa8bc90-c890-4ae3-b3e0-b735e41d81d2",
+          "type": "default",
+          "selected": false,
+          "source": "e3e564ef-0a0a-49cb-9dce-de7c66320a59",
+          "sourcePort": "a6fae55d-24d8-4fd2-a1a8-582b22226390",
+          "target": "dce942d1-b241-484f-9eee-5879d7cd0ef4",
+          "targetPort": "5329ebe9-391d-4427-af96-96f11d08e72a",
+          "points": [
+            {
+              "id": "46047b12-c807-443f-929c-0ab8e162f6f4",
+              "type": "point",
+              "x": 833,
+              "y": 2061
+            },
+            {
+              "id": "923f3ca6-17e1-416b-bdc3-5cde69c9d108",
+              "type": "point",
+              "x": 387.5,
+              "y": 2131
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -763,7 +847,7 @@
               "id": "db6944dc-64cc-48f7-b58e-32f072078d69",
               "type": "default",
               "x": 820,
-              "y": 151,
+              "y": 187,
               "name": "out-1797569748014",
               "alignment": "right",
               "parentNode": "ba343237-8ce1-4b34-89d6-0e461681b68f",
@@ -777,7 +861,7 @@
               "id": "abb11092-369a-47cc-8abb-d30bb109b26e",
               "type": "default",
               "x": 820,
-              "y": 168,
+              "y": 223,
               "name": "out-1797572934404",
               "alignment": "right",
               "parentNode": "ba343237-8ce1-4b34-89d6-0e461681b68f",
@@ -791,12 +875,26 @@
               "id": "0ce7028b-5feb-4348-8653-0c013f231fee",
               "type": "default",
               "x": 820,
-              "y": 185,
+              "y": 259,
               "name": "out-17975697480141",
               "alignment": "right",
               "parentNode": "ba343237-8ce1-4b34-89d6-0e461681b68f",
               "links": [
                 "0c048287-cd25-40c5-b0b1-45eddc93d8f6"
+              ],
+              "in": false,
+              "label": "❯"
+            },
+            {
+              "id": "97be3a01-e207-4a70-8f1e-09b89420574a",
+              "type": "default",
+              "x": 820,
+              "y": 151,
+              "name": "out-1797827097426",
+              "alignment": "right",
+              "parentNode": "ba343237-8ce1-4b34-89d6-0e461681b68f",
+              "links": [
+                "ee70d86d-e6dc-44da-a630-931a3f42fe3c"
               ],
               "in": false,
               "label": "❯"
@@ -807,11 +905,25 @@
             "42646a4f-b953-4ed5-b5ba-2ac1737e9d4f"
           ],
           "portsOutOrder": [
+            "97be3a01-e207-4a70-8f1e-09b89420574a",
             "db6944dc-64cc-48f7-b58e-32f072078d69",
             "abb11092-369a-47cc-8abb-d30bb109b26e",
             "0ce7028b-5feb-4348-8653-0c013f231fee"
           ],
           "options": [
+            {
+              "conditions": [
+                ""
+              ],
+              "args": [],
+              "ors": [
+                false
+              ],
+              "negates": [
+                false
+              ],
+              "text": "What do you have for sale?"
+            },
             {
               "conditions": [
                 ""
@@ -1714,6 +1826,151 @@
             "7b048b37-a7c3-4470-bc8c-2b2180cb172a"
           ],
           "text": "Well, I do have one spare, but it doesn't look like you\nhave room to carry it."
+        },
+        "2a52bb51-3f5a-4f45-88a8-8cb132d42564": {
+          "id": "2a52bb51-3f5a-4f45-88a8-8cb132d42564",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 1960,
+          "ports": [
+            {
+              "id": "01000f74-0c22-4977-a168-3ae34379836c",
+              "type": "default",
+              "x": 387,
+              "y": 1991,
+              "name": "in-1797827097427 ",
+              "alignment": "left",
+              "parentNode": "2a52bb51-3f5a-4f45-88a8-8cb132d42564",
+              "links": [
+                "ee70d86d-e6dc-44da-a630-931a3f42fe3c"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "ed6b1843-a198-4d84-95bb-a5c3480621e5",
+              "type": "default",
+              "x": 820,
+              "y": 1991,
+              "name": "out-1797827097427",
+              "alignment": "right",
+              "parentNode": "2a52bb51-3f5a-4f45-88a8-8cb132d42564",
+              "links": [
+                "b6bc3b6d-54ec-486c-b987-738547a6d7c6"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "01000f74-0c22-4977-a168-3ae34379836c"
+          ],
+          "portsOutOrder": [
+            "ed6b1843-a198-4d84-95bb-a5c3480621e5"
+          ],
+          "text": "What do you have for sale?"
+        },
+        "e3e564ef-0a0a-49cb-9dce-de7c66320a59": {
+          "id": "e3e564ef-0a0a-49cb-9dce-de7c66320a59",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 2030,
+          "ports": [
+            {
+              "id": "a355a54d-1069-44a9-9f87-98d25d97dc02",
+              "type": "default",
+              "x": 387,
+              "y": 2061,
+              "name": "in-1797827097428 ",
+              "alignment": "left",
+              "parentNode": "e3e564ef-0a0a-49cb-9dce-de7c66320a59",
+              "links": [
+                "b6bc3b6d-54ec-486c-b987-738547a6d7c6"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "a6fae55d-24d8-4fd2-a1a8-582b22226390",
+              "type": "default",
+              "x": 820,
+              "y": 2061,
+              "name": "out-1797827097428",
+              "alignment": "right",
+              "parentNode": "e3e564ef-0a0a-49cb-9dce-de7c66320a59",
+              "links": [
+                "daa8bc90-c890-4ae3-b3e0-b735e41d81d2"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Feoras",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "a355a54d-1069-44a9-9f87-98d25d97dc02"
+          ],
+          "portsOutOrder": [
+            "a6fae55d-24d8-4fd2-a1a8-582b22226390"
+          ],
+          "text": "Not much compared to the bigger shops up in Varrock, but maybe something will still take your fancy. Why don't you take a look?"
+        },
+        "dce942d1-b241-484f-9eee-5879d7cd0ef4": {
+          "id": "dce942d1-b241-484f-9eee-5879d7cd0ef4",
+          "type": "action",
+          "selected": false,
+          "x": 400,
+          "y": 2100,
+          "ports": [
+            {
+              "id": "5329ebe9-391d-4427-af96-96f11d08e72a",
+              "type": "default",
+              "x": 387,
+              "y": 2131,
+              "name": "in-1797827097429 ",
+              "alignment": "left",
+              "parentNode": "dce942d1-b241-484f-9eee-5879d7cd0ef4",
+              "links": [
+                "daa8bc90-c890-4ae3-b3e0-b735e41d81d2"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "19e7666c-f4a3-4288-ae9b-7a7c073ba32a",
+              "type": "default",
+              "x": 820,
+              "y": 2131,
+              "name": "out-1797827097429",
+              "alignment": "right",
+              "parentNode": "dce942d1-b241-484f-9eee-5879d7cd0ef4",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "5329ebe9-391d-4427-af96-96f11d08e72a"
+          ],
+          "portsOutOrder": [
+            "19e7666c-f4a3-4288-ae9b-7a7c073ba32a"
+          ],
+          "actions": {
+            "actions": [
+              "openShop"
+            ],
+            "args": [
+              [
+                "LumbridgeBlacksmith"
+              ]
+            ]
+          }
         }
       }
     }

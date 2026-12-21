@@ -7469,6 +7469,62 @@
               "color": "gray",
               "curvyness": 50,
               "selectedColor": "rgb(0,192,255)"
+            },
+            "e007bbbe-9d71-42ab-ac01-6fce98300d73": {
+              "id": "e007bbbe-9d71-42ab-ac01-6fce98300d73",
+              "type": "default",
+              "selected": false,
+              "source": "cc22c77b-bb86-4f6b-8353-ce5526549c87",
+              "sourcePort": "603601ab-9378-4ae5-a15f-9ee149da2406",
+              "target": "85ed3a91-ce29-4d36-b96e-ca5114c5901f",
+              "targetPort": "9afabc9a-b40a-4c27-841c-138994920e41",
+              "points": [
+                {
+                  "id": "1882ddcc-a881-4502-a689-b329799737ab",
+                  "type": "point",
+                  "x": 300,
+                  "y": 2302
+                },
+                {
+                  "id": "0c051499-779e-438b-87bc-0c1cc067f920",
+                  "type": "point",
+                  "x": 520,
+                  "y": 2302
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "9fa2b390-ab33-4050-885c-72e1ec8c2535": {
+              "id": "9fa2b390-ab33-4050-885c-72e1ec8c2535",
+              "type": "default",
+              "selected": false,
+              "source": "0576eca1-ae6b-4d89-a1d0-4b2a5351b495",
+              "sourcePort": "d7b4584b-6790-4ad0-bcd0-51dfec412fe0",
+              "target": "cc22c77b-bb86-4f6b-8353-ce5526549c87",
+              "targetPort": "e75b88c2-bf9c-4c28-ae65-5a7b8d5640b5",
+              "points": [
+                {
+                  "id": "1bbb3bea-997b-4f93-9923-36fd315511d9",
+                  "type": "point",
+                  "x": 4620,
+                  "y": 1642
+                },
+                {
+                  "id": "cd50c637-5e53-40f5-9ac0-0c82c281432a",
+                  "type": "point",
+                  "x": 0,
+                  "y": 2302
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
             }
           }
         },
@@ -9195,7 +9251,9 @@
                   "name": "out-17974480472261",
                   "alignment": "right",
                   "parentNode": "0576eca1-ae6b-4d89-a1d0-4b2a5351b495",
-                  "links": [],
+                  "links": [
+                    "9fa2b390-ab33-4050-885c-72e1ec8c2535"
+                  ],
                   "in": false,
                   "label": "false"
                 }
@@ -9452,6 +9510,96 @@
                 "a187be5d-6411-4193-b1e2-8c72ebf1e95b"
               ],
               "text": "All Skillcapes come with a free hood. It's part of a\ndeal: buy one get one free, you know. So you'll need to\nfree up some inventory space before I can sell you one."
+            },
+            "cc22c77b-bb86-4f6b-8353-ce5526549c87": {
+              "id": "cc22c77b-bb86-4f6b-8353-ce5526549c87",
+              "type": "dialogue",
+              "selected": false,
+              "x": 0,
+              "y": 2272,
+              "ports": [
+                {
+                  "id": "e75b88c2-bf9c-4c28-ae65-5a7b8d5640b5",
+                  "type": "default",
+                  "x": -13,
+                  "y": 2303,
+                  "name": "in-1797900000000 ",
+                  "alignment": "left",
+                  "parentNode": "cc22c77b-bb86-4f6b-8353-ce5526549c87",
+                  "links": [
+                    "9fa2b390-ab33-4050-885c-72e1ec8c2535"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "603601ab-9378-4ae5-a15f-9ee149da2406",
+                  "type": "default",
+                  "x": 420,
+                  "y": 2303,
+                  "name": "out-1797900000000",
+                  "alignment": "right",
+                  "parentNode": "cc22c77b-bb86-4f6b-8353-ce5526549c87",
+                  "links": [
+                    "e007bbbe-9d71-42ab-ac01-6fce98300d73"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "<player>",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "e75b88c2-bf9c-4c28-ae65-5a7b8d5640b5"
+              ],
+              "portsOutOrder": [
+                "603601ab-9378-4ae5-a15f-9ee149da2406"
+              ],
+              "text": "But, unfortunately, I don't have enough money with me."
+            },
+            "85ed3a91-ce29-4d36-b96e-ca5114c5901f": {
+              "id": "85ed3a91-ce29-4d36-b96e-ca5114c5901f",
+              "type": "dialogue",
+              "selected": false,
+              "x": 520,
+              "y": 2272,
+              "ports": [
+                {
+                  "id": "9afabc9a-b40a-4c27-841c-138994920e41",
+                  "type": "default",
+                  "x": 507,
+                  "y": 2303,
+                  "name": "in-1797900000001 ",
+                  "alignment": "left",
+                  "parentNode": "85ed3a91-ce29-4d36-b96e-ca5114c5901f",
+                  "links": [
+                    "e007bbbe-9d71-42ab-ac01-6fce98300d73"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "955f4793-c598-4be0-9bf4-51971ef33a28",
+                  "type": "default",
+                  "x": 940,
+                  "y": 2303,
+                  "name": "out-1797900000001",
+                  "alignment": "right",
+                  "parentNode": "85ed3a91-ce29-4d36-b96e-ca5114c5901f",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Thurgo",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "9afabc9a-b40a-4c27-841c-138994920e41"
+              ],
+              "portsOutOrder": [
+                "955f4793-c598-4be0-9bf4-51971ef33a28"
+              ],
+              "text": "Well, come back and see me when you do."
             }
           }
         }

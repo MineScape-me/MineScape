@@ -270,6 +270,67 @@
             "HEAD": "APPLE:44"
           },
           "animated": "tropical_wagtail"
+        },
+        "13d542d2-13ff-482d-a43a-a5034bd760d7": {
+          "id": "13d542d2-13ff-482d-a43a-a5034bd760d7",
+          "type": "npc",
+          "selected": false,
+          "x": 151,
+          "y": 462,
+          "ports": [
+            {
+              "id": "5236ed77-2e7e-4ffa-adfc-648985221b55",
+              "type": "default",
+              "x": 476.34375,
+              "y": 68,
+              "name": "out-1797827492022",
+              "alignment": "right",
+              "parentNode": "13d542d2-13ff-482d-a43a-a5034bd760d7",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&aTropical wagtail",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "5236ed77-2e7e-4ffa-adfc-648985221b55"
+          ],
+          "locations": [
+            "-492.50, 66.00, 423.50, 0.00, 0.00",
+            "-483.50, 65.00, 420.50, 0.00, 0.00",
+            "-471.50, 64.00, 414.50, 0.00, 0.00",
+            "-501.50, 67.00, 411.50, 0.00, 0.00",
+            "-489.50, 68.00, 408.50, 0.00, 0.00",
+            "-498.50, 68.00, 405.50, 0.00, 0.00",
+            "-474.50, 69.00, 405.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "hunterrandomwalk",
+              "args": {
+                "trapType": "BIRD_SNARE"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {
+            "HEAD": "APPLE:44"
+          },
+          "animated": "tropical_wagtail"
         }
       }
     }

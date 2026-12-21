@@ -220,6 +220,65 @@
             "HEAD": "APPLE:43"
           },
           "animated": "crimson_swift"
+        },
+        "c2883fa7-58ef-4748-9d71-9dbf8bd8ede9": {
+          "id": "c2883fa7-58ef-4748-9d71-9dbf8bd8ede9",
+          "type": "npc",
+          "selected": false,
+          "x": 158,
+          "y": 475,
+          "ports": [
+            {
+              "id": "cb5fbe43-14a4-4a82-bcd7-1aa50eb739d9",
+              "type": "default",
+              "x": 483.34375,
+              "y": 70,
+              "name": "out-1797827492021",
+              "alignment": "right",
+              "parentNode": "c2883fa7-58ef-4748-9d71-9dbf8bd8ede9",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eCrimson swift",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "cb5fbe43-14a4-4a82-bcd7-1aa50eb739d9"
+          ],
+          "locations": [
+            "-407.50, 64.00, 336.50, 0.00, 0.00",
+            "-395.50, 67.00, 336.50, 0.00, 0.00",
+            "-401.50, 63.00, 333.50, 0.00, 0.00",
+            "-405.50, 63.00, 329.50, 0.00, 0.00",
+            "-395.50, 63.00, 327.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "hunterrandomwalk",
+              "args": {
+                "trapType": "BIRD_SNARE"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {
+            "HEAD": "APPLE:43"
+          },
+          "animated": "crimson_swift"
         }
       }
     }

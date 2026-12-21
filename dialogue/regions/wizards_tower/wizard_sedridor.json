@@ -3055,34 +3055,6 @@
               "curvyness": 50,
               "selectedColor": "rgb(0,192,255)"
             },
-            "1161039f-05be-4303-a114-f7050e5a1b0b": {
-              "id": "1161039f-05be-4303-a114-f7050e5a1b0b",
-              "type": "default",
-              "selected": false,
-              "source": "12466b10-babc-479e-acf6-4a62c5adc0c8",
-              "sourcePort": "a48e942e-4414-4e7d-a662-b5e8a2be3c3e",
-              "target": "44f083a7-27d2-458e-9099-d9818e0f1693",
-              "targetPort": "62c383ee-23e0-4f1c-b6d8-e7e05e7cfc8e",
-              "points": [
-                {
-                  "id": "5037e197-ff08-49eb-8db3-a2c45744f2a9",
-                  "type": "point",
-                  "x": 2403,
-                  "y": 1641
-                },
-                {
-                  "id": "1e22cef6-c245-46c0-90f1-0c9ef35f2a4b",
-                  "type": "point",
-                  "x": 5317.5,
-                  "y": 81
-                }
-              ],
-              "labels": [],
-              "width": 3,
-              "color": "gray",
-              "curvyness": 50,
-              "selectedColor": "rgb(0,192,255)"
-            },
             "a62d339f-79fe-4ed7-8ec2-f183bbc6a53e": {
               "id": "a62d339f-79fe-4ed7-8ec2-f183bbc6a53e",
               "type": "default",
@@ -3271,6 +3243,90 @@
                   "type": "point",
                   "x": 517.5,
                   "y": 1381
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "f750b3cb-561e-4bb0-948f-7d454adb9c39": {
+              "id": "f750b3cb-561e-4bb0-948f-7d454adb9c39",
+              "type": "default",
+              "selected": false,
+              "source": "12466b10-babc-479e-acf6-4a62c5adc0c8",
+              "sourcePort": "a48e942e-4414-4e7d-a662-b5e8a2be3c3e",
+              "target": "0a6d4730-d085-4f8c-a078-31719606eec3",
+              "targetPort": "6c7f7363-affc-4518-b4e3-3783ce1c32f6",
+              "points": [
+                {
+                  "id": "3c60413b-ae01-4c20-b635-414faee23c3a",
+                  "type": "point",
+                  "x": 2403,
+                  "y": 1641
+                },
+                {
+                  "id": "67015d1b-823c-458f-8997-51233a451e8f",
+                  "type": "point",
+                  "x": 387.5,
+                  "y": 1861
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "64ed27fa-b85a-4341-ae42-12d35e096513": {
+              "id": "64ed27fa-b85a-4341-ae42-12d35e096513",
+              "type": "default",
+              "selected": false,
+              "source": "0a6d4730-d085-4f8c-a078-31719606eec3",
+              "sourcePort": "a55cd65a-b662-4e9f-9328-ffa05f7dd1d4",
+              "target": "44f083a7-27d2-458e-9099-d9818e0f1693",
+              "targetPort": "62c383ee-23e0-4f1c-b6d8-e7e05e7cfc8e",
+              "points": [
+                {
+                  "id": "d0841d19-7f51-4a02-aef9-ad938f4359d8",
+                  "type": "point",
+                  "x": 833,
+                  "y": 1861
+                },
+                {
+                  "id": "716c63ae-18ac-443d-8da4-1c220a437776",
+                  "type": "point",
+                  "x": 5317.5,
+                  "y": 81
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "a6420fe2-3649-4335-8176-8eac74563a6c": {
+              "id": "a6420fe2-3649-4335-8176-8eac74563a6c",
+              "type": "default",
+              "selected": false,
+              "source": "0a6d4730-d085-4f8c-a078-31719606eec3",
+              "sourcePort": "79548fc3-2aa5-4f3e-9ce0-f34bd7ca511b",
+              "target": "e3d72252-bb10-4efc-8d54-aacfa93321d4",
+              "targetPort": "345689b7-c9ad-492f-a887-b37d5dc8f377",
+              "points": [
+                {
+                  "id": "61c5aa04-e699-4745-9b75-2536f2e6a154",
+                  "type": "point",
+                  "x": 833,
+                  "y": 1878
+                },
+                {
+                  "id": "84408ba6-6843-4761-8f35-2f563432a326",
+                  "type": "point",
+                  "x": 2917.5,
+                  "y": 1641
                 }
               ],
               "labels": [],
@@ -3855,7 +3911,7 @@
                   "parentNode": "44f083a7-27d2-458e-9099-d9818e0f1693",
                   "links": [
                     "98962bc9-e028-496c-906b-c3461ed7d768",
-                    "1161039f-05be-4303-a114-f7050e5a1b0b"
+                    "64ed27fa-b85a-4341-ae42-12d35e096513"
                   ],
                   "in": true,
                   "label": "❯"
@@ -7180,7 +7236,7 @@
                   "alignment": "right",
                   "parentNode": "12466b10-babc-479e-acf6-4a62c5adc0c8",
                   "links": [
-                    "1161039f-05be-4303-a114-f7050e5a1b0b"
+                    "f750b3cb-561e-4bb0-948f-7d454adb9c39"
                   ],
                   "in": false,
                   "label": "❯"
@@ -7258,7 +7314,8 @@
                   "alignment": "left",
                   "parentNode": "e3d72252-bb10-4efc-8d54-aacfa93321d4",
                   "links": [
-                    "d65c46b0-3e76-47d5-a474-f4fec450b041"
+                    "d65c46b0-3e76-47d5-a474-f4fec450b041",
+                    "a6420fe2-3649-4335-8176-8eac74563a6c"
                   ],
                   "in": true,
                   "label": "❯"
@@ -7455,6 +7512,84 @@
                 "a87847cc-95f7-418f-86b3-8e828a0484d7"
               ],
               "text": "Hello again, adventurer. Please, take this package of\nresearch notes to Aubury in Varrock. He runs a rune\nshop in the south east of the city."
+            },
+            "0a6d4730-d085-4f8c-a078-31719606eec3": {
+              "id": "0a6d4730-d085-4f8c-a078-31719606eec3",
+              "type": "condition",
+              "selected": false,
+              "x": 400,
+              "y": 1830,
+              "ports": [
+                {
+                  "id": "6c7f7363-affc-4518-b4e3-3783ce1c32f6",
+                  "type": "default",
+                  "x": 387,
+                  "y": 1861,
+                  "name": "in-1797827097430 ",
+                  "alignment": "left",
+                  "parentNode": "0a6d4730-d085-4f8c-a078-31719606eec3",
+                  "links": [
+                    "f750b3cb-561e-4bb0-948f-7d454adb9c39"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "a55cd65a-b662-4e9f-9328-ffa05f7dd1d4",
+                  "type": "default",
+                  "x": 820,
+                  "y": 1861,
+                  "name": "out-1797827097430",
+                  "alignment": "right",
+                  "parentNode": "0a6d4730-d085-4f8c-a078-31719606eec3",
+                  "links": [
+                    "64ed27fa-b85a-4341-ae42-12d35e096513"
+                  ],
+                  "in": false,
+                  "label": "true"
+                },
+                {
+                  "id": "79548fc3-2aa5-4f3e-9ce0-f34bd7ca511b",
+                  "type": "default",
+                  "x": 820,
+                  "y": 1878,
+                  "name": "out-17978270974301",
+                  "alignment": "right",
+                  "parentNode": "0a6d4730-d085-4f8c-a078-31719606eec3",
+                  "links": [
+                    "a6420fe2-3649-4335-8176-8eac74563a6c"
+                  ],
+                  "in": false,
+                  "label": "false"
+                }
+              ],
+              "title": "Condition",
+              "color": "#02630ae6",
+              "portsInOrder": [
+                "6c7f7363-affc-4518-b4e3-3783ce1c32f6"
+              ],
+              "portsOutOrder": [
+                "a55cd65a-b662-4e9f-9328-ffa05f7dd1d4",
+                "79548fc3-2aa5-4f3e-9ce0-f34bd7ca511b"
+              ],
+              "conditions": {
+                "conditions": [
+                  "hasItem"
+                ],
+                "args": [
+                  [
+                    "AIR_TALISMAN",
+                    "1",
+                    "false"
+                  ]
+                ],
+                "ors": [
+                  false
+                ],
+                "negates": [
+                  false
+                ]
+              }
             }
           }
         }
