@@ -375,34 +375,6 @@
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
         },
-        "dddc7b1f-639d-4b3b-aceb-cea8eb2502d6": {
-          "id": "dddc7b1f-639d-4b3b-aceb-cea8eb2502d6",
-          "type": "default",
-          "selected": false,
-          "source": "4b29bc63-b8be-48cc-ad86-7220810e760f",
-          "sourcePort": "bd5a0b51-52f9-4dbe-885f-82ce0e017c83",
-          "target": "73bf759b-db34-450d-9475-0e6a81b7670d",
-          "targetPort": "57d1ebf3-06c6-4109-86c4-ce6e42834a21",
-          "points": [
-            {
-              "id": "0ae1072f-ddca-4c51-a24a-85e5a1c59847",
-              "type": "point",
-              "x": 447.65625,
-              "y": 50.5
-            },
-            {
-              "id": "307901ba-ce84-4175-8951-dfb9eb4a0375",
-              "type": "point",
-              "x": 416.5,
-              "y": 50.5
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
         "ed46b7e5-8249-4b4b-a58c-656da1cd59c4": {
           "id": "ed46b7e5-8249-4b4b-a58c-656da1cd59c4",
           "type": "default",
@@ -423,6 +395,90 @@
               "type": "point",
               "x": -1.5,
               "y": 33.5
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "8ad90668-d2bf-41c6-ba79-5adf6d05ac89": {
+          "id": "8ad90668-d2bf-41c6-ba79-5adf6d05ac89",
+          "type": "default",
+          "selected": false,
+          "source": "4b29bc63-b8be-48cc-ad86-7220810e760f",
+          "sourcePort": "bd5a0b51-52f9-4dbe-885f-82ce0e017c83",
+          "target": "61de4df7-c811-468d-ac24-a114b7bb2c92",
+          "targetPort": "734a0ae7-7ec6-4054-b2b3-ecf3fed6449c",
+          "points": [
+            {
+              "id": "d1572769-6bd3-44e1-8233-bee09b4dd79c",
+              "type": "point",
+              "x": 304,
+              "y": 28
+            },
+            {
+              "id": "3614adca-cd17-4e8f-b054-6dda80f4e610",
+              "type": "point",
+              "x": 0,
+              "y": 1103
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "8fa5c09c-121a-4f3d-8c61-233983f7c7de": {
+          "id": "8fa5c09c-121a-4f3d-8c61-233983f7c7de",
+          "type": "default",
+          "selected": false,
+          "source": "61de4df7-c811-468d-ac24-a114b7bb2c92",
+          "sourcePort": "5ffc73d9-95f1-4a5d-9df0-7b27f3ab671b",
+          "target": "73bf759b-db34-450d-9475-0e6a81b7670d",
+          "targetPort": "57d1ebf3-06c6-4109-86c4-ce6e42834a21",
+          "points": [
+            {
+              "id": "e91d54ff-b7dc-42cd-9d90-3594e1eddcb8",
+              "type": "point",
+              "x": 300,
+              "y": 1103
+            },
+            {
+              "id": "ac1cb788-6b36-4078-80fb-98bf107ff55f",
+              "type": "point",
+              "x": 422,
+              "y": 45
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "c4cca0d6-2d96-4a70-8ea4-5f57957977f2": {
+          "id": "c4cca0d6-2d96-4a70-8ea4-5f57957977f2",
+          "type": "default",
+          "selected": false,
+          "source": "61de4df7-c811-468d-ac24-a114b7bb2c92",
+          "sourcePort": "52206833-db18-4ff0-9892-c05bf8d6ad87",
+          "target": "6b5c5c5b-820a-4994-b5a5-5fa238fe9b26",
+          "targetPort": "e27292e8-23b4-46aa-b888-932f8b696867",
+          "points": [
+            {
+              "id": "67ffce9e-3b6a-4221-b6e2-a63b06a9f812",
+              "type": "point",
+              "x": 300,
+              "y": 1103
+            },
+            {
+              "id": "b8a97207-e4a0-451d-9430-69f86f90bf47",
+              "type": "point",
+              "x": 520,
+              "y": 1103
             }
           ],
           "labels": [],
@@ -484,7 +540,7 @@
               "alignment": "left",
               "parentNode": "73bf759b-db34-450d-9475-0e6a81b7670d",
               "links": [
-                "dddc7b1f-639d-4b3b-aceb-cea8eb2502d6"
+                "8fa5c09c-121a-4f3d-8c61-233983f7c7de"
               ],
               "in": true,
               "label": "❯"
@@ -1226,7 +1282,7 @@
               "alignment": "right",
               "parentNode": "4b29bc63-b8be-48cc-ad86-7220810e760f",
               "links": [
-                "dddc7b1f-639d-4b3b-aceb-cea8eb2502d6"
+                "8ad90668-d2bf-41c6-ba79-5adf6d05ac89"
               ],
               "in": false,
               "label": "false"
@@ -1319,6 +1375,126 @@
           },
           "entityType": "PLAYER",
           "equipment": {}
+        },
+        "61de4df7-c811-468d-ac24-a114b7bb2c92": {
+          "id": "61de4df7-c811-468d-ac24-a114b7bb2c92",
+          "type": "condition",
+          "selected": false,
+          "x": 0,
+          "y": 1073,
+          "ports": [
+            {
+              "id": "734a0ae7-7ec6-4054-b2b3-ecf3fed6449c",
+              "type": "default",
+              "x": -13,
+              "y": 1104,
+              "name": "in-1797900000036 ",
+              "alignment": "left",
+              "parentNode": "61de4df7-c811-468d-ac24-a114b7bb2c92",
+              "links": [
+                "8ad90668-d2bf-41c6-ba79-5adf6d05ac89"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "52206833-db18-4ff0-9892-c05bf8d6ad87",
+              "type": "default",
+              "x": 420,
+              "y": 1104,
+              "name": "out-1797900000036",
+              "alignment": "right",
+              "parentNode": "61de4df7-c811-468d-ac24-a114b7bb2c92",
+              "links": [
+                "c4cca0d6-2d96-4a70-8ea4-5f57957977f2"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "5ffc73d9-95f1-4a5d-9df0-7b27f3ab671b",
+              "type": "default",
+              "x": 420,
+              "y": 1121,
+              "name": "out-17979000000361",
+              "alignment": "right",
+              "parentNode": "61de4df7-c811-468d-ac24-a114b7bb2c92",
+              "links": [
+                "8fa5c09c-121a-4f3d-8c61-233983f7c7de"
+              ],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "734a0ae7-7ec6-4054-b2b3-ecf3fed6449c"
+          ],
+          "portsOutOrder": [
+            "52206833-db18-4ff0-9892-c05bf8d6ad87",
+            "5ffc73d9-95f1-4a5d-9df0-7b27f3ab671b"
+          ],
+          "conditions": {
+            "conditions": [
+              "handItem"
+            ],
+            "args": [
+              [
+                "AL_KHARID_FLYER"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "6b5c5c5b-820a-4994-b5a5-5fa238fe9b26": {
+          "id": "6b5c5c5b-820a-4994-b5a5-5fa238fe9b26",
+          "type": "dialogue",
+          "selected": false,
+          "x": 520,
+          "y": 1073,
+          "ports": [
+            {
+              "id": "e27292e8-23b4-46aa-b888-932f8b696867",
+              "type": "default",
+              "x": 507,
+              "y": 1104,
+              "name": "in-1797900000037 ",
+              "alignment": "left",
+              "parentNode": "6b5c5c5b-820a-4994-b5a5-5fa238fe9b26",
+              "links": [
+                "c4cca0d6-2d96-4a70-8ea4-5f57957977f2"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "cc71c4fa-7a9e-4607-833e-d7484b66f528",
+              "type": "default",
+              "x": 940,
+              "y": 1104,
+              "name": "out-1797900000037",
+              "alignment": "right",
+              "parentNode": "6b5c5c5b-820a-4994-b5a5-5fa238fe9b26",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Tanner",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "e27292e8-23b4-46aa-b888-932f8b696867"
+          ],
+          "portsOutOrder": [
+            "cc71c4fa-7a9e-4607-833e-d7484b66f528"
+          ],
+          "text": "Er... Thanks, but no thanks!"
         }
       }
     }
