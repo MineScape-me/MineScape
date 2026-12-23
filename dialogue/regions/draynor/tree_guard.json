@@ -1550,6 +1550,90 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "a7595bf0-bead-4c15-bc8b-c92f5a58301a": {
+          "id": "a7595bf0-bead-4c15-bc8b-c92f5a58301a",
+          "type": "default",
+          "selected": false,
+          "source": "8675194a-8b20-42dc-b436-fb387cc8803a",
+          "sourcePort": "2b04854f-dc8e-4245-bd40-88dceff6fff5",
+          "target": "85ae161b-fdbd-4d51-bbd5-0e85a66a5cfd",
+          "targetPort": "a655a7eb-8f7c-43dc-8be8-c86ffdf44895",
+          "points": [
+            {
+              "id": "f4b3a439-6401-4935-b612-5be3bab78d2b",
+              "type": "point",
+              "x": 2525,
+              "y": 501
+            },
+            {
+              "id": "40fbb9ad-fc3b-4fce-9890-3ef0d0f0006c",
+              "type": "point",
+              "x": 2587,
+              "y": 160
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "3ea844f7-020c-4c58-9210-1435ce2826f5": {
+          "id": "3ea844f7-020c-4c58-9210-1435ce2826f5",
+          "type": "default",
+          "selected": false,
+          "source": "85ae161b-fdbd-4d51-bbd5-0e85a66a5cfd",
+          "sourcePort": "a3dfaf0c-a065-4aa7-9543-4525d2ce8bcb",
+          "target": "e21cf5dc-903b-4803-80bf-95958b2cb9bf",
+          "targetPort": "71e1f154-4f41-4dac-ad41-6529e9dc7bd3",
+          "points": [
+            {
+              "id": "78520407-a4c9-41ed-a083-97135d4a73e0",
+              "type": "point",
+              "x": 2980,
+              "y": 177
+            },
+            {
+              "id": "fa167b57-67c3-49ec-ac2c-d86d88364164",
+              "type": "point",
+              "x": 2587,
+              "y": 290
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "c72246f7-4110-4ac7-9682-978dcd9b6ec2": {
+          "id": "c72246f7-4110-4ac7-9682-978dcd9b6ec2",
+          "type": "default",
+          "selected": false,
+          "source": "85ae161b-fdbd-4d51-bbd5-0e85a66a5cfd",
+          "sourcePort": "d65d57a4-7343-42c1-bd0e-ccc4ae972df1",
+          "target": "e21cf5dc-903b-4803-80bf-95958b2cb9bf",
+          "targetPort": "71e1f154-4f41-4dac-ad41-6529e9dc7bd3",
+          "points": [
+            {
+              "id": "86de6f71-e153-4b14-b56b-03c323332c81",
+              "type": "point",
+              "x": 2980,
+              "y": 194
+            },
+            {
+              "id": "a60cc3cc-45ab-4e1f-8557-5050cc08bd55",
+              "type": "point",
+              "x": 2587,
+              "y": 290
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -3098,7 +3182,9 @@
               "name": "out-1797572944090",
               "alignment": "right",
               "parentNode": "8675194a-8b20-42dc-b436-fb387cc8803a",
-              "links": [],
+              "links": [
+                "a7595bf0-bead-4c15-bc8b-c92f5a58301a"
+              ],
               "in": false,
               "label": "❯"
             }
@@ -3114,8 +3200,7 @@
           "actions": {
             "actions": [
               "takeItem",
-              "giveItem",
-              "message"
+              "giveItem"
             ],
             "args": [
               [
@@ -3126,9 +3211,6 @@
               [
                 "COINS",
                 "30"
-              ],
-              [
-                "The guard drops the empty bowl out of the tree!"
               ]
             ]
           }
@@ -4508,6 +4590,169 @@
             ],
             "negates": [
               false
+            ]
+          }
+        },
+        "85ae161b-fdbd-4d51-bbd5-0e85a66a5cfd": {
+          "id": "85ae161b-fdbd-4d51-bbd5-0e85a66a5cfd",
+          "type": "actionbuilder",
+          "selected": false,
+          "x": 2600,
+          "y": 130,
+          "ports": [
+            {
+              "id": "a655a7eb-8f7c-43dc-8be8-c86ffdf44895",
+              "type": "default",
+              "x": 2587,
+              "y": 160,
+              "name": "in-1798000000001 ",
+              "alignment": "left",
+              "parentNode": "85ae161b-fdbd-4d51-bbd5-0e85a66a5cfd",
+              "links": [
+                "a7595bf0-bead-4c15-bc8b-c92f5a58301a"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "b52cd3e2-843c-4be0-a222-620a6669dc10",
+              "type": "default",
+              "x": 2980,
+              "y": 160,
+              "name": "out-1798000000002",
+              "alignment": "right",
+              "parentNode": "85ae161b-fdbd-4d51-bbd5-0e85a66a5cfd",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            },
+            {
+              "id": "a3dfaf0c-a065-4aa7-9543-4525d2ce8bcb",
+              "type": "default",
+              "x": 2980,
+              "y": 177,
+              "name": "out-1798000000003",
+              "alignment": "right",
+              "parentNode": "85ae161b-fdbd-4d51-bbd5-0e85a66a5cfd",
+              "links": [
+                "3ea844f7-020c-4c58-9210-1435ce2826f5"
+              ],
+              "in": false,
+              "label": "finished"
+            },
+            {
+              "id": "d65d57a4-7343-42c1-bd0e-ccc4ae972df1",
+              "type": "default",
+              "x": 2980,
+              "y": 194,
+              "name": "out-1798000000004",
+              "alignment": "right",
+              "parentNode": "85ae161b-fdbd-4d51-bbd5-0e85a66a5cfd",
+              "links": [
+                "c72246f7-4110-4ac7-9682-978dcd9b6ec2"
+              ],
+              "in": false,
+              "label": "cancelled"
+            }
+          ],
+          "title": "ActionBuilder",
+          "color": "#9b4f00e6",
+          "portsInOrder": [
+            "a655a7eb-8f7c-43dc-8be8-c86ffdf44895"
+          ],
+          "portsOutOrder": [
+            "b52cd3e2-843c-4be0-a222-620a6669dc10",
+            "a3dfaf0c-a065-4aa7-9543-4525d2ce8bcb",
+            "d65d57a4-7343-42c1-bd0e-ccc4ae972df1"
+          ],
+          "builder": {
+            "rows": [
+              {
+                "type": "actionType",
+                "actionType": "QUEST",
+                "distance": 1,
+                "repeatTime": 1,
+                "item": "",
+                "amount": 1,
+                "takeAtStart": false,
+                "replacement": "",
+                "replacementAmount": 1,
+                "ticks": 1,
+                "offset": 0,
+                "actions": {
+                  "actions": [
+                    ""
+                  ],
+                  "args": []
+                },
+                "conditions": {
+                  "conditions": [
+                    ""
+                  ],
+                  "args": [],
+                  "ors": [
+                    false
+                  ],
+                  "negates": [
+                    false
+                  ]
+                }
+              }
+            ],
+            "start": 5
+          }
+        },
+        "e21cf5dc-903b-4803-80bf-95958b2cb9bf": {
+          "id": "e21cf5dc-903b-4803-80bf-95958b2cb9bf",
+          "type": "action",
+          "selected": false,
+          "x": 2600,
+          "y": 260,
+          "ports": [
+            {
+              "id": "71e1f154-4f41-4dac-ad41-6529e9dc7bd3",
+              "type": "default",
+              "x": 2587,
+              "y": 290,
+              "name": "in-1798000000005 ",
+              "alignment": "left",
+              "parentNode": "e21cf5dc-903b-4803-80bf-95958b2cb9bf",
+              "links": [
+                "3ea844f7-020c-4c58-9210-1435ce2826f5",
+                "c72246f7-4110-4ac7-9682-978dcd9b6ec2"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "e59c2af9-61ab-4fa8-99f7-50bd1fa36f3f",
+              "type": "default",
+              "x": 2980,
+              "y": 290,
+              "name": "out-1798000000006",
+              "alignment": "right",
+              "parentNode": "e21cf5dc-903b-4803-80bf-95958b2cb9bf",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "71e1f154-4f41-4dac-ad41-6529e9dc7bd3"
+          ],
+          "portsOutOrder": [
+            "e59c2af9-61ab-4fa8-99f7-50bd1fa36f3f"
+          ],
+          "actions": {
+            "actions": [
+              "message"
+            ],
+            "args": [
+              [
+                "The guard drops the empty bowl out of the tree!"
+              ]
             ]
           }
         }
