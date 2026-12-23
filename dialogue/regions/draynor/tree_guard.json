@@ -4747,11 +4747,18 @@
           ],
           "actions": {
             "actions": [
-              "message"
+              "message",
+              "dropItem"
             ],
             "args": [
               [
                 "The guard drops the empty bowl out of the tree!"
+              ],
+              [
+                "BOWL",
+                "1",
+                "203.5, 68, 119.5",
+                "0"
               ]
             ]
           }
