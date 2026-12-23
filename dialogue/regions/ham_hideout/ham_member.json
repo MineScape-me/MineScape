@@ -286,6 +286,80 @@
             "CHEST": "HAM_SHIRT",
             "HEAD": "HAM_HOOD"
           }
+        },
+        "949d9b9f-7f4d-5f96-8380-c691f06ece1c": {
+          "id": "949d9b9f-7f4d-5f96-8380-c691f06ece1c",
+          "type": "npc",
+          "selected": false,
+          "x": 512,
+          "y": 422,
+          "ports": [
+            {
+              "id": "e1a71064-ff33-5961-b1d7-5d428fa92a98",
+              "type": "default",
+              "x": 932,
+              "y": 453,
+              "name": "out-1798000000002",
+              "alignment": "right",
+              "parentNode": "949d9b9f-7f4d-5f96-8380-c691f06ece1c",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&aH.A.M Member",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "e1a71064-ff33-5961-b1d7-5d428fa92a98"
+          ],
+          "locations": [
+            "487.50, 35.10, 147.75, 0.00, 0.00",
+            "487.50, 35.10, 151.75, 0.00, 0.00",
+            "490.50, 35.10, 151.75, 0.00, 0.00",
+            "490.50, 35.10, 155.75, 0.00, 0.00",
+            "498.50, 35.10, 155.75, 0.00, 0.00",
+            "501.50, 35.10, 151.75, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "HAM_MEMBER_MALE@CHAIR"
+              }
+            },
+            {
+              "trait": "capetrait",
+              "args": {
+                "itemStack": "HAM_CLOAK"
+              }
+            },
+            {
+              "trait": "thievingtrait",
+              "args": {
+                "thievingTableID": "HAM_MEMBER"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "FEET": "HAM_BOOTS",
+            "LEGS": "HAM_ROBE",
+            "CHEST": "HAM_SHIRT",
+            "HEAD": "HAM_HOOD"
+          }
         }
       }
     }

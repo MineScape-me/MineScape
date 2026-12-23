@@ -627,62 +627,6 @@
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
         },
-        "9661c13e-dae0-4c1e-856e-82559cb0c2cc": {
-          "id": "9661c13e-dae0-4c1e-856e-82559cb0c2cc",
-          "type": "default",
-          "selected": false,
-          "source": "b9227d9c-fb82-4d52-9670-b052923b70e4",
-          "sourcePort": "a6034bd3-979d-45fa-b01c-0b9df8fc9cef",
-          "target": "054c713f-0252-4877-83aa-e8dc9c1580c1",
-          "targetPort": "62640e61-6493-45cf-8373-714c81db9281",
-          "points": [
-            {
-              "id": "d6ff137f-f95b-440a-9bb1-5ba7538fc8c8",
-              "type": "point",
-              "x": 180.45316695001674,
-              "y": 995.5312463314046
-            },
-            {
-              "id": "518bee12-814a-4897-bb6b-a0aabc0ef528",
-              "type": "point",
-              "x": -162.312464474737,
-              "y": 1074.2030892076382
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
-        "6fed44ac-5ae0-42bf-b8d4-16a6d4363abe": {
-          "id": "6fed44ac-5ae0-42bf-b8d4-16a6d4363abe",
-          "type": "default",
-          "selected": false,
-          "source": "054c713f-0252-4877-83aa-e8dc9c1580c1",
-          "sourcePort": "e0942205-7d37-4f58-bf09-276a374b90ef",
-          "target": "2eefd3f6-c096-49a5-8491-544842f046e4",
-          "targetPort": "3c6b8c87-df3e-41ef-ba89-76d60859d6d0",
-          "points": [
-            {
-              "id": "4a69bee5-ec63-4839-8f80-2f7197ce680c",
-              "type": "point",
-              "x": 35.20311555199021,
-              "y": 1074.2030892076382
-            },
-            {
-              "id": "9861cf99-2577-4f3f-aa62-43f6c434012c",
-              "type": "point",
-              "x": -163.6562658727633,
-              "y": 1141.7968584818982
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
         "a6d224c5-1da4-4149-b2f9-77727a027189": {
           "id": "a6d224c5-1da4-4149-b2f9-77727a027189",
           "type": "default",
@@ -1459,6 +1403,34 @@
               "type": "point",
               "x": 2600,
               "y": 1948.3773584905662
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "92a65215-8385-53d6-9a25-2287b3aa9466": {
+          "id": "92a65215-8385-53d6-9a25-2287b3aa9466",
+          "type": "default",
+          "selected": false,
+          "source": "b9227d9c-fb82-4d52-9670-b052923b70e4",
+          "sourcePort": "a6034bd3-979d-45fa-b01c-0b9df8fc9cef",
+          "target": "2eefd3f6-c096-49a5-8491-544842f046e4",
+          "targetPort": "3c6b8c87-df3e-41ef-ba89-76d60859d6d0",
+          "points": [
+            {
+              "id": "298f915e-0813-5871-91f9-99c039ffb9bf",
+              "type": "point",
+              "x": 185.9531669500167,
+              "y": 988.0312463314046
+            },
+            {
+              "id": "27fc7258-2255-5011-9e59-a2cb547d331d",
+              "type": "point",
+              "x": -171.15626587276333,
+              "y": 1134.2968584818982
             }
           ],
           "labels": [],
@@ -2576,7 +2548,7 @@
               "alignment": "right",
               "parentNode": "b9227d9c-fb82-4d52-9670-b052923b70e4",
               "links": [
-                "9661c13e-dae0-4c1e-856e-82559cb0c2cc"
+                "92a65215-8385-53d6-9a25-2287b3aa9466"
               ],
               "in": false,
               "label": "❯"
@@ -2591,52 +2563,6 @@
             "a6034bd3-979d-45fa-b01c-0b9df8fc9cef"
           ],
           "text": "Tag when green light means tickets!\nTag when red light means green light!"
-        },
-        "054c713f-0252-4877-83aa-e8dc9c1580c1": {
-          "id": "054c713f-0252-4877-83aa-e8dc9c1580c1",
-          "type": "dialogue",
-          "selected": false,
-          "x": -156.817610062893,
-          "y": 1035.7106918238997,
-          "ports": [
-            {
-              "id": "62640e61-6493-45cf-8373-714c81db9281",
-              "type": "default",
-              "x": -169.81246447473703,
-              "y": 1066.7030892076382,
-              "name": "in-1658321090812 ",
-              "alignment": "left",
-              "parentNode": "054c713f-0252-4877-83aa-e8dc9c1580c1",
-              "links": [
-                "9661c13e-dae0-4c1e-856e-82559cb0c2cc"
-              ],
-              "in": true,
-              "label": "❯"
-            },
-            {
-              "id": "e0942205-7d37-4f58-bf09-276a374b90ef",
-              "type": "default",
-              "x": 27.7031155519902,
-              "y": 1066.7030892076382,
-              "name": "out-1658321090812",
-              "alignment": "right",
-              "parentNode": "054c713f-0252-4877-83aa-e8dc9c1580c1",
-              "links": [
-                "6fed44ac-5ae0-42bf-b8d4-16a6d4363abe"
-              ],
-              "in": false,
-              "label": "❯"
-            }
-          ],
-          "title": "Cap'n Izzy No-Beard",
-          "color": "#dd341ee6",
-          "portsInOrder": [
-            "62640e61-6493-45cf-8373-714c81db9281"
-          ],
-          "portsOutOrder": [
-            "e0942205-7d37-4f58-bf09-276a374b90ef"
-          ],
-          "text": "Thanks me hearty!"
         },
         "2eefd3f6-c096-49a5-8491-544842f046e4": {
           "id": "2eefd3f6-c096-49a5-8491-544842f046e4",
@@ -2654,7 +2580,7 @@
               "alignment": "left",
               "parentNode": "2eefd3f6-c096-49a5-8491-544842f046e4",
               "links": [
-                "6fed44ac-5ae0-42bf-b8d4-16a6d4363abe"
+                "92a65215-8385-53d6-9a25-2287b3aa9466"
               ],
               "in": true,
               "label": "❯"
@@ -4129,6 +4055,12 @@
               "trait": "randomwalk",
               "args": {
                 "reach": "2"
+              }
+            },
+            {
+              "trait": "capetrait",
+              "args": {
+                "itemStack": "AGILITY_CAPE"
               }
             }
           ],

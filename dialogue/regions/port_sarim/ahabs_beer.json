@@ -150,6 +150,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "f52a4960-ffa5-59c2-bb86-f968025c9103": {
+          "id": "f52a4960-ffa5-59c2-bb86-f968025c9103",
+          "type": "default",
+          "selected": false,
+          "source": "9f5509fe-b4e3-5949-bf9a-0d10910df052",
+          "sourcePort": "86e8f452-e0bc-5a9c-9805-b9fe51247fa1",
+          "target": "8d49dcf7-e27a-4670-ac61-8e287f5d0d64",
+          "targetPort": "28e3c4aa-27ab-4dbf-aeda-730bde0afcea",
+          "points": [
+            {
+              "id": "c8bbd48d-7cb0-5b8e-ac2e-c5a496b0b542",
+              "type": "point",
+              "x": 443,
+              "y": 591
+            },
+            {
+              "id": "43458d23-987b-5ce0-811e-2713da1f641b",
+              "type": "point",
+              "x": 467,
+              "y": 660.4576074210343
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -341,7 +369,8 @@
               "alignment": "left",
               "parentNode": "8d49dcf7-e27a-4670-ac61-8e287f5d0d64",
               "links": [
-                "506f63d9-a70f-41dc-a943-316ed19d808f"
+                "506f63d9-a70f-41dc-a943-316ed19d808f",
+                "f52a4960-ffa5-59c2-bb86-f968025c9103"
               ],
               "in": true,
               "label": "❯"
@@ -444,6 +473,53 @@
             "29f44ef5-c3c9-4344-8120-2cf3f93903d7"
           ],
           "text": "Oi matey, no casting spells on my beer!"
+        },
+        "9f5509fe-b4e3-5949-bf9a-0d10910df052": {
+          "id": "9f5509fe-b4e3-5949-bf9a-0d10910df052",
+          "type": "npc",
+          "selected": false,
+          "x": 10,
+          "y": 560,
+          "ports": [
+            {
+              "id": "86e8f452-e0bc-5a9c-9805-b9fe51247fa1",
+              "type": "default",
+              "x": 430,
+              "y": 591,
+              "name": "out-1798000000002",
+              "alignment": "right",
+              "parentNode": "9f5509fe-b4e3-5949-bf9a-0d10910df052",
+              "links": [
+                "f52a4960-ffa5-59c2-bb86-f968025c9103"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eAhab's beer",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "86e8f452-e0bc-5a9c-9805-b9fe51247fa1"
+          ],
+          "locations": [
+            "94.50, 67.88, 81.50, 0.00, 0.00"
+          ],
+          "traits": [],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {}
         }
       }
     }
