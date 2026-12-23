@@ -1,0 +1,111 @@
+{
+  "id": "cdaec7a2-47f1-5de5-a3a6-27d6c41d7925",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "13b54971-3f1d-599a-9b66-a6de6d7876b9",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {}
+    },
+    {
+      "id": "fbd2918d-1593-569a-9eb6-b12c0bf70165",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "f5fe395e-0625-57bd-99e4-e46f9505b250": {
+          "id": "f5fe395e-0625-57bd-99e4-e46f9505b250",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "6fa67091-f041-54c7-9f51-47d9c6e8611e",
+              "type": "default",
+              "x": 390,
+              "y": 81,
+              "name": "out-1766541600001",
+              "alignment": "right",
+              "parentNode": "f5fe395e-0625-57bd-99e4-e46f9505b250",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "6fa67091-f041-54c7-9f51-47d9c6e8611e"
+          ]
+        },
+        "be53d18b-9142-5dc4-9a30-aea3693d17dd": {
+          "id": "be53d18b-9142-5dc4-9a30-aea3693d17dd",
+          "type": "npc",
+          "selected": false,
+          "x": 151,
+          "y": 40,
+          "ports": [
+            {
+              "id": "7c2e336a-5bfb-524a-aad1-548d7466a49c",
+              "type": "default",
+              "x": 491,
+              "y": 71,
+              "name": "out-1766541600002",
+              "alignment": "right",
+              "parentNode": "be53d18b-9142-5dc4-9a30-aea3693d17dd",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&aCopper longtail",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "7c2e336a-5bfb-524a-aad1-548d7466a49c"
+          ],
+          "locations": [
+            "-103.50, 67.00, -351.50, 0.00, 0.00",
+            "-88.50, 67.00, -351.50, 0.00, 0.00",
+            "-78.50, 68.00, -360.50, 0.00, 0.00",
+            "-97.50, 67.00, -363.50, 0.00, 0.00",
+            "-109.50, 68.00, -367.50, 0.00, 0.00",
+            "-88.50, 68.00, -376.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "hunterrandomwalk",
+              "args": {
+                "trapType": "BIRD_SNARE"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {
+            "HEAD": "LEATHER_HORSE_ARMOR:4963"
+          },
+          "animated": "copper_longtail"
+        }
+      }
+    }
+  ],
+  "trees": {}
+}
