@@ -598,6 +598,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "de6cc704-d57b-5fdd-b92d-7faabc2a5287": {
+          "id": "de6cc704-d57b-5fdd-b92d-7faabc2a5287",
+          "type": "default",
+          "selected": false,
+          "source": "2eaab366-1997-449d-b019-553358c91255",
+          "sourcePort": "93e28da0-bbfe-40af-afc2-de6d790e08e8",
+          "target": "51ba97aa-2016-53c7-baa7-5e21dbacb314",
+          "targetPort": "d178ebb9-1cf2-52ce-b08d-805096e7bd2b",
+          "points": [
+            {
+              "id": "7ba7f0fa-63da-5e9d-82d7-8d566773bf4f",
+              "type": "point",
+              "x": 846.6875,
+              "y": 230
+            },
+            {
+              "id": "f16883ba-0ab0-5cb8-a50e-6702facd1b5f",
+              "type": "point",
+              "x": 999,
+              "y": 453
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -818,7 +846,9 @@
               "name": "out-1796040547591-14688",
               "alignment": "right",
               "parentNode": "2eaab366-1997-449d-b019-553358c91255",
-              "links": [],
+              "links": [
+                "de6cc704-d57b-5fdd-b92d-7faabc2a5287"
+              ],
               "in": false,
               "label": "❯"
             }
@@ -847,12 +877,6 @@
               "trait": "capetrait",
               "args": {
                 "itemStack": "HAM_CLOAK"
-              }
-            },
-            {
-              "trait": "thievingtrait",
-              "args": {
-                "thievingTableID": "HAM_MEMBER"
               }
             }
           ],
@@ -967,7 +991,8 @@
                 "b9cbef49-4a84-5cf0-952e-34642619399a",
                 "14efd813-5a5f-5996-a0ac-03c87a29fee0",
                 "13410cb4-40b5-5fbb-abc4-592ef79ea2f9",
-                "69bf2e9f-d98a-5d81-ac14-76b934c1859d"
+                "69bf2e9f-d98a-5d81-ac14-76b934c1859d",
+                "de6cc704-d57b-5fdd-b92d-7faabc2a5287"
               ],
               "in": true,
               "label": "❯"
