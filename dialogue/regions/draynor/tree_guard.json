@@ -1522,6 +1522,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "a07b5ef1-9d9d-55e7-8c01-554d44c9c00a": {
+          "id": "a07b5ef1-9d9d-55e7-8c01-554d44c9c00a",
+          "type": "default",
+          "selected": false,
+          "source": "a1715e76-6293-54c0-9b9f-88a9b6de5289",
+          "sourcePort": "f0c5b076-00ba-530b-ab0c-029bab469657",
+          "target": "55f049c5-d019-46a0-a388-65eac416a8c4",
+          "targetPort": "b307e4c6-be52-4e95-9051-177e2e88cfbd",
+          "points": [
+            {
+              "id": "e1d4457b-bd09-5cc1-b273-a74e581fb530",
+              "type": "point",
+              "x": 483,
+              "y": 281
+            },
+            {
+              "id": "edbfe8cf-a28d-542a-996e-4c5b6fc625ef",
+              "type": "point",
+              "x": 387,
+              "y": 2121
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -3211,7 +3239,8 @@
               "alignment": "left",
               "parentNode": "55f049c5-d019-46a0-a388-65eac416a8c4",
               "links": [
-                "4de7767f-7291-47f2-9af6-622843e46432"
+                "4de7767f-7291-47f2-9af6-622843e46432",
+                "a07b5ef1-9d9d-55e7-8c01-554d44c9c00a"
               ],
               "in": true,
               "label": "❯"
@@ -4434,6 +4463,53 @@
               "text": "Can I do anything to help?"
             }
           ]
+        },
+        "a1715e76-6293-54c0-9b9f-88a9b6de5289": {
+          "id": "a1715e76-6293-54c0-9b9f-88a9b6de5289",
+          "type": "location",
+          "selected": false,
+          "x": 50,
+          "y": 250,
+          "ports": [
+            {
+              "id": "f0c5b076-00ba-530b-ab0c-029bab469657",
+              "type": "default",
+              "x": 470,
+              "y": 281,
+              "name": "out-1798000000002",
+              "alignment": "right",
+              "parentNode": "a1715e76-6293-54c0-9b9f-88a9b6de5289",
+              "links": [
+                "a07b5ef1-9d9d-55e7-8c01-554d44c9c00a"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "f0c5b076-00ba-530b-ab0c-029bab469657"
+          ],
+          "locationType": "area",
+          "locations": [
+            "203, 68, 122, 0, 0",
+            "203, 76, 122, 0, 0"
+          ],
+          "notes": "DRAYNOR_GUARD_TREE (the trunk itself: a click answers as he does, so the tree is never cut)",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
         }
       }
     }

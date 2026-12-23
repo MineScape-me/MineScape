@@ -1886,6 +1886,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "f8c481df-d33d-59d2-a30c-28e5d5071ef7": {
+          "id": "f8c481df-d33d-59d2-a30c-28e5d5071ef7",
+          "type": "default",
+          "selected": false,
+          "source": "c308d451-a866-5d96-9666-1d8d684d45a4",
+          "sourcePort": "58c5aab1-cf08-5ac0-8f92-b205692801db",
+          "target": "d55c6dd6-64d2-5a13-acf5-55716bcc4d31",
+          "targetPort": "c4825dd1-ab9b-5625-a6bb-9cb54f2ca3e3",
+          "points": [
+            {
+              "id": "b6ac2630-0242-5301-9918-250676931af6",
+              "type": "point",
+              "x": 433,
+              "y": 4581
+            },
+            {
+              "id": "ca7006a2-bc32-5b35-900b-bdc4f44803c0",
+              "type": "point",
+              "x": 437,
+              "y": 4581
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -7140,6 +7168,112 @@
               [
                 "PRIEST_IN_PERIL_MAUSOLEUM_TRAPDOOR"
               ],
+              [
+                "You have no reason to go down there yet."
+              ]
+            ]
+          }
+        },
+        "c308d451-a866-5d96-9666-1d8d684d45a4": {
+          "id": "c308d451-a866-5d96-9666-1d8d684d45a4",
+          "type": "location",
+          "selected": false,
+          "x": 0,
+          "y": 4550,
+          "ports": [
+            {
+              "id": "58c5aab1-cf08-5ac0-8f92-b205692801db",
+              "type": "default",
+              "x": 420,
+              "y": 4581,
+              "name": "out-1798000000002",
+              "alignment": "right",
+              "parentNode": "c308d451-a866-5d96-9666-1d8d684d45a4",
+              "links": [
+                "f8c481df-d33d-59d2-a30c-28e5d5071ef7"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "58c5aab1-cf08-5ac0-8f92-b205692801db"
+          ],
+          "locationType": "area",
+          "locations": [
+            "1168, 66, -673, 0, 0",
+            "1168, 74, -673, 0, 0"
+          ],
+          "notes": "PIP_MAUSOLEUM_LADDER_CLICK (a click on the ladder would climb straight to the bottom without walking through the region above; from GUARDIAN on this is skipped and the ladder climbs as usual)",
+          "conditions": {
+            "conditions": [
+              "questStage"
+            ],
+            "args": [
+              [
+                "PRIEST_IN_PERIL",
+                "<",
+                "GUARDIAN"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "d55c6dd6-64d2-5a13-acf5-55716bcc4d31": {
+          "id": "d55c6dd6-64d2-5a13-acf5-55716bcc4d31",
+          "type": "action",
+          "selected": false,
+          "x": 450,
+          "y": 4550,
+          "ports": [
+            {
+              "id": "c4825dd1-ab9b-5625-a6bb-9cb54f2ca3e3",
+              "type": "default",
+              "x": 437,
+              "y": 4581,
+              "name": "in-1798000000004 ",
+              "alignment": "left",
+              "parentNode": "d55c6dd6-64d2-5a13-acf5-55716bcc4d31",
+              "links": [
+                "f8c481df-d33d-59d2-a30c-28e5d5071ef7"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "205803b2-7d9e-5642-8bb9-4b923d5591cc",
+              "type": "default",
+              "x": 870,
+              "y": 4581,
+              "name": "out-1798000000005",
+              "alignment": "right",
+              "parentNode": "d55c6dd6-64d2-5a13-acf5-55716bcc4d31",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "c4825dd1-ab9b-5625-a6bb-9cb54f2ca3e3"
+          ],
+          "portsOutOrder": [
+            "205803b2-7d9e-5642-8bb9-4b923d5591cc"
+          ],
+          "actions": {
+            "actions": [
+              "message"
+            ],
+            "args": [
               [
                 "You have no reason to go down there yet."
               ]

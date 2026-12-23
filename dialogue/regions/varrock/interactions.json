@@ -766,6 +766,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "a1a1c62c-ed6e-5295-b527-ab8631971311": {
+          "id": "a1a1c62c-ed6e-5295-b527-ab8631971311",
+          "type": "default",
+          "selected": false,
+          "source": "5f4e88c7-52ee-5574-b206-018d4fbeed78",
+          "sourcePort": "16cbee97-a73c-5f83-b0c6-8403690f1b89",
+          "target": "ce7df4bf-4a4f-5422-8bdc-9330d48f6d03",
+          "targetPort": "16587ed8-8608-5c00-a0ad-e737aee88b68",
+          "points": [
+            {
+              "id": "5443dedd-1d7f-5c9b-b35b-7ce25a4280f0",
+              "type": "point",
+              "x": 433,
+              "y": 2321
+            },
+            {
+              "id": "cac5337f-2804-5554-acaf-dae2cc009905",
+              "type": "point",
+              "x": 437,
+              "y": 2321
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -2714,6 +2742,106 @@
             "args": [
               [
                 "EAST"
+              ]
+            ]
+          }
+        },
+        "5f4e88c7-52ee-5574-b206-018d4fbeed78": {
+          "id": "5f4e88c7-52ee-5574-b206-018d4fbeed78",
+          "type": "location",
+          "selected": false,
+          "x": 0,
+          "y": 2290,
+          "ports": [
+            {
+              "id": "16cbee97-a73c-5f83-b0c6-8403690f1b89",
+              "type": "default",
+              "x": 420,
+              "y": 2321,
+              "name": "out-1798000000002",
+              "alignment": "right",
+              "parentNode": "5f4e88c7-52ee-5574-b206-018d4fbeed78",
+              "links": [
+                "a1a1c62c-ed6e-5295-b527-ab8631971311"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "16cbee97-a73c-5f83-b0c6-8403690f1b89"
+          ],
+          "locationType": "area",
+          "locations": [
+            "484, 17, -697, 0, 0",
+            "492, 20, -683, 0, 0"
+          ],
+          "notes": "BRYOPHYTA_LAIR_EXIT (the rocks across the tunnel on the west side of the lair: any click leaves, as Obor's rocks)",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "ce7df4bf-4a4f-5422-8bdc-9330d48f6d03": {
+          "id": "ce7df4bf-4a4f-5422-8bdc-9330d48f6d03",
+          "type": "action",
+          "selected": false,
+          "x": 450,
+          "y": 2290,
+          "ports": [
+            {
+              "id": "16587ed8-8608-5c00-a0ad-e737aee88b68",
+              "type": "default",
+              "x": 437,
+              "y": 2321,
+              "name": "in-1798000000004 ",
+              "alignment": "left",
+              "parentNode": "ce7df4bf-4a4f-5422-8bdc-9330d48f6d03",
+              "links": [
+                "a1a1c62c-ed6e-5295-b527-ab8631971311"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "96c2cbd0-2083-5cdb-9196-96b19516c319",
+              "type": "default",
+              "x": 870,
+              "y": 2321,
+              "name": "out-1798000000005",
+              "alignment": "right",
+              "parentNode": "ce7df4bf-4a4f-5422-8bdc-9330d48f6d03",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "16587ed8-8608-5c00-a0ad-e737aee88b68"
+          ],
+          "portsOutOrder": [
+            "96c2cbd0-2083-5cdb-9196-96b19516c319"
+          ],
+          "actions": {
+            "actions": [
+              "teleport"
+            ],
+            "args": [
+              [
+                "BOSS_BRYOPHYTA_EXIT"
               ]
             ]
           }
