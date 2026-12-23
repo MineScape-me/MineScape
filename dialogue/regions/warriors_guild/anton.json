@@ -520,6 +520,14 @@
             {
               "trait": "randomwalk",
               "args": {}
+            },
+            {
+              "trait": "idletext",
+              "args": {
+                "lines": "A fine selection of blades for you to peruse, come take a look!|Armours and axes to suit your needs.|Imported weapons from the finest smithys around the lands!|Ow my toe! That armour is heavy.",
+                "min": "35",
+                "max": "35"
+              }
             }
           ],
           "conditions": {

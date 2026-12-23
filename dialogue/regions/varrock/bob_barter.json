@@ -1592,13 +1592,21 @@
           ],
           "traits": [
             {
-              "trait": "lookclose",
-              "args": {}
+              "trait": "randomwalk",
+              "args": {
+                "reach": "3"
+              }
             },
             {
               "trait": "skintrait",
               "args": {
                 "skin": "BOB_BARTER"
+              }
+            },
+            {
+              "trait": "idletext",
+              "args": {
+                "lines": "Please, please, please work.|I'm in the money!|I could have sworn that would have worked.|Now what should I buy?|Hope this item sells well."
               }
             }
           ],

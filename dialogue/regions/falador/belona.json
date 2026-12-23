@@ -2961,8 +2961,10 @@
           ],
           "traits": [
             {
-              "trait": "lookclose",
-              "args": {}
+              "trait": "randomwalk",
+              "args": {
+                "reach": "4"
+              }
             }
           ],
           "conditions": {

@@ -106,7 +106,7 @@
           ],
           "traits": [
             {
-              "trait": "lookclose",
+              "trait": "randomwalk",
               "args": {}
             }
           ],
@@ -122,8 +122,10 @@
               false
             ]
           },
-          "entityType": "PLAYER",
-          "equipment": {}
+          "entityType": "ARMOR_STAND",
+          "equipment": {
+            "HEAD": "STONE_AXE:70"
+          }
         },
         "39dd74c5-2c03-465e-88d5-f6541acd6ce0": {
           "id": "39dd74c5-2c03-465e-88d5-f6541acd6ce0",

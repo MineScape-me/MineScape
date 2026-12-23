@@ -1111,8 +1111,10 @@
           ],
           "traits": [
             {
-              "trait": "lookclose",
-              "args": {}
+              "trait": "randomwalk",
+              "args": {
+                "reach": "3"
+              }
             },
             {
               "trait": "skintrait",

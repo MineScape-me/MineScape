@@ -17,8 +17,8 @@
           "selected": false,
           "source": "f0aa2344-4512-4672-ba89-9473bbaacc61",
           "sourcePort": "2c7e96b5-9505-47dd-b646-b97afaeed069",
-          "target": "041b7968-f817-47d1-a6d7-a424bd6126e0",
-          "targetPort": "fb6e9228-76f8-4919-a200-9fbf662d640e",
+          "target": "40f4d0af-b588-4788-a803-9bc97ed21752",
+          "targetPort": "133af4cb-d4e2-4a15-a6e4-08603c365bee",
           "points": [
             {
               "id": "00cc372d-384e-4e7d-b79f-bf41c907a738",
@@ -29,8 +29,8 @@
             {
               "id": "fdf7b0bb-13c9-4cd0-93c2-4309ac27eaad",
               "type": "point",
-              "x": 935.5,
-              "y": 99.5
+              "x": 1126.5,
+              "y": 11.5
             }
           ],
           "labels": [],
@@ -59,34 +59,6 @@
               "type": "point",
               "x": 408.5,
               "y": 82.5
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
-        },
-        "f409a4c3-d865-458f-bd47-84295439c44c": {
-          "id": "f409a4c3-d865-458f-bd47-84295439c44c",
-          "type": "default",
-          "selected": false,
-          "source": "041b7968-f817-47d1-a6d7-a424bd6126e0",
-          "sourcePort": "6fc1d85a-ccb4-4d21-b004-51b8bd66080b",
-          "target": "40f4d0af-b588-4788-a803-9bc97ed21752",
-          "targetPort": "133af4cb-d4e2-4a15-a6e4-08603c365bee",
-          "points": [
-            {
-              "id": "99265ce2-cfa3-4ee1-a3a2-bc7429b35e64",
-              "type": "point",
-              "x": 1081.3125,
-              "y": 99.5
-            },
-            {
-              "id": "847f6588-3408-4e83-b9d0-c1586c3b76c1",
-              "type": "point",
-              "x": 1126.5,
-              "y": 11.5
             }
           ],
           "labels": [],
@@ -178,34 +150,6 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
-        },
-        "5c18a2dc-e9f3-4298-ad6c-00974577a9d9": {
-          "id": "5c18a2dc-e9f3-4298-ad6c-00974577a9d9",
-          "type": "default",
-          "selected": false,
-          "source": "041b7968-f817-47d1-a6d7-a424bd6126e0",
-          "sourcePort": "d1b67588-c6f0-4c30-a437-858f82f9bcb0",
-          "target": "bb9d5565-6915-442e-8789-31f93c07a6dd",
-          "targetPort": "2bd82000-5cc5-423c-bf9b-6a99e061f506",
-          "points": [
-            {
-              "id": "0687f5bc-dbfb-401d-a65b-64c79ee92101",
-              "type": "point",
-              "x": 1081.203125,
-              "y": 116.5
-            },
-            {
-              "id": "07b702f2-888e-40cf-ad01-cdcc7a101d0a",
-              "type": "point",
-              "x": 1151.5,
-              "y": 167.5
-            }
-          ],
-          "labels": [],
-          "width": 3,
-          "color": "gray",
-          "curvyness": 50,
-          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -287,70 +231,6 @@
           },
           "notes": "crate"
         },
-        "041b7968-f817-47d1-a6d7-a424bd6126e0": {
-          "id": "041b7968-f817-47d1-a6d7-a424bd6126e0",
-          "type": "random",
-          "selected": false,
-          "x": 941,
-          "y": 64,
-          "ports": [
-            {
-              "id": "fb6e9228-76f8-4919-a200-9fbf662d640e",
-              "type": "default",
-              "x": 928,
-              "y": 92,
-              "name": "in-1797115479891 ",
-              "alignment": "left",
-              "parentNode": "041b7968-f817-47d1-a6d7-a424bd6126e0",
-              "links": [
-                "9347f2cd-03c9-465a-a69d-c2a571c46af3"
-              ],
-              "in": true,
-              "label": "❯"
-            },
-            {
-              "id": "6fc1d85a-ccb4-4d21-b004-51b8bd66080b",
-              "type": "default",
-              "x": 1073.8125,
-              "y": 92,
-              "name": "out-1797115479891",
-              "alignment": "right",
-              "parentNode": "041b7968-f817-47d1-a6d7-a424bd6126e0",
-              "links": [
-                "f409a4c3-d865-458f-bd47-84295439c44c"
-              ],
-              "in": false,
-              "label": "❯"
-            },
-            {
-              "id": "d1b67588-c6f0-4c30-a437-858f82f9bcb0",
-              "type": "default",
-              "x": 1073.703125,
-              "y": 109,
-              "name": "out-1797115485305",
-              "alignment": "right",
-              "parentNode": "041b7968-f817-47d1-a6d7-a424bd6126e0",
-              "links": [
-                "5c18a2dc-e9f3-4298-ad6c-00974577a9d9"
-              ],
-              "in": false,
-              "label": "❯"
-            }
-          ],
-          "title": "Random",
-          "color": "#bdce26e6",
-          "portsInOrder": [
-            "fb6e9228-76f8-4919-a200-9fbf662d640e"
-          ],
-          "portsOutOrder": [
-            "6fc1d85a-ccb4-4d21-b004-51b8bd66080b",
-            "d1b67588-c6f0-4c30-a437-858f82f9bcb0"
-          ],
-          "odds": [
-            999,
-            1
-          ]
-        },
         "d826cdc2-22ce-4c6a-bf7e-76c672ff1984": {
           "id": "d826cdc2-22ce-4c6a-bf7e-76c672ff1984",
           "type": "action",
@@ -400,64 +280,6 @@
             "args": [
               [
                 "You think you find something nice... But it turns out to be nothing"
-              ]
-            ]
-          }
-        },
-        "bb9d5565-6915-442e-8789-31f93c07a6dd": {
-          "id": "bb9d5565-6915-442e-8789-31f93c07a6dd",
-          "type": "action",
-          "selected": false,
-          "x": 1157,
-          "y": 132,
-          "ports": [
-            {
-              "id": "2bd82000-5cc5-423c-bf9b-6a99e061f506",
-              "type": "default",
-              "x": 1144,
-              "y": 160,
-              "name": "in-1797115528536 ",
-              "alignment": "left",
-              "parentNode": "bb9d5565-6915-442e-8789-31f93c07a6dd",
-              "links": [
-                "5c18a2dc-e9f3-4298-ad6c-00974577a9d9"
-              ],
-              "in": true,
-              "label": "❯"
-            },
-            {
-              "id": "459c8103-9cb7-493e-9bae-e81c764bc526",
-              "type": "default",
-              "x": 1465.890625,
-              "y": 160,
-              "name": "out-1797115528536",
-              "alignment": "right",
-              "parentNode": "bb9d5565-6915-442e-8789-31f93c07a6dd",
-              "links": [],
-              "in": false,
-              "label": "❯"
-            }
-          ],
-          "title": "Action",
-          "color": "#3e077ee6",
-          "portsInOrder": [
-            "2bd82000-5cc5-423c-bf9b-6a99e061f506"
-          ],
-          "portsOutOrder": [
-            "459c8103-9cb7-493e-9bae-e81c764bc526"
-          ],
-          "actions": {
-            "actions": [
-              "giveItem",
-              "message"
-            ],
-            "args": [
-              [
-                "UNCUT_RED_TOPAZ",
-                "1"
-              ],
-              [
-                "You find something nice."
               ]
             ]
           }
@@ -576,7 +398,7 @@
               "alignment": "left",
               "parentNode": "40f4d0af-b588-4788-a803-9bc97ed21752",
               "links": [
-                "f409a4c3-d865-458f-bd47-84295439c44c"
+                "9347f2cd-03c9-465a-a69d-c2a571c46af3"
               ],
               "in": true,
               "label": "❯"

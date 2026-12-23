@@ -3888,12 +3888,6 @@
           ],
           "traits": [
             {
-              "trait": "skintrait",
-              "args": {
-                "skin": "PERDU_EDGEVILLE"
-              }
-            },
-            {
               "trait": "lookclose",
               "args": {}
             }
@@ -3910,8 +3904,10 @@
               false
             ]
           },
-          "entityType": "PLAYER",
-          "equipment": {}
+          "entityType": "ARMOR_STAND",
+          "equipment": {
+            "HEAD": "STONE_AXE:70"
+          }
         }
       }
     }
