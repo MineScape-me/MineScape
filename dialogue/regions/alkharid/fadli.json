@@ -598,6 +598,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "0f09af84-8c8d-4d2e-b8d0-8456154fd28e": {
+          "id": "0f09af84-8c8d-4d2e-b8d0-8456154fd28e",
+          "type": "default",
+          "selected": false,
+          "source": "04b09c3e-53ec-42ed-85a4-ba99829d1209",
+          "sourcePort": "239da202-913c-446c-bca1-f2f89b26d13c",
+          "target": "77c9b217-7830-435c-bd45-1d2b12b2b387",
+          "targetPort": "17cd9b5f-d431-4f86-8481-f8ba833c71ba",
+          "points": [
+            {
+              "id": "5e0bec05-c3fc-4d21-8ea8-944a7083f950",
+              "type": "point",
+              "x": 1033,
+              "y": 431
+            },
+            {
+              "id": "77330bc6-8eb8-4679-980e-f53b43a40693",
+              "type": "point",
+              "x": 587,
+              "y": 1551
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -925,6 +953,20 @@
               "label": "❯"
             },
             {
+              "id": "239da202-913c-446c-bca1-f2f89b26d13c",
+              "type": "default",
+              "x": 1033,
+              "y": 431,
+              "name": "out-1797910000048",
+              "alignment": "right",
+              "parentNode": "04b09c3e-53ec-42ed-85a4-ba99829d1209",
+              "links": [
+                "0f09af84-8c8d-4d2e-b8d0-8456154fd28e"
+              ],
+              "in": false,
+              "label": "❯"
+            },
+            {
               "id": "e0eabbb1-f2dd-4063-92e2-10c87fd670a4",
               "type": "default",
               "x": 1033,
@@ -960,6 +1002,7 @@
           "portsOutOrder": [
             "18a0060b-45c7-4c84-85f2-a92f4ec7799e",
             "9e44c4ef-4d7f-4159-bbba-85444a1392b2",
+            "239da202-913c-446c-bca1-f2f89b26d13c",
             "e0eabbb1-f2dd-4063-92e2-10c87fd670a4",
             "e8c772f4-e76a-4be1-a146-a106773590b5"
           ],
@@ -989,6 +1032,19 @@
                 false
               ],
               "text": "What is this place?"
+            },
+            {
+              "conditions": [
+                ""
+              ],
+              "args": [],
+              "ors": [
+                false
+              ],
+              "negates": [
+                false
+              ],
+              "text": "I'd like to access my bank, please."
             },
             {
               "conditions": [
@@ -1742,6 +1798,59 @@
             "82165371-a019-42e4-96b2-785accc6971c"
           ],
           "text": "Goodbye, Fadli."
+        },
+        "77c9b217-7830-435c-bd45-1d2b12b2b387": {
+          "id": "77c9b217-7830-435c-bd45-1d2b12b2b387",
+          "type": "action",
+          "selected": false,
+          "x": 600,
+          "y": 1520,
+          "ports": [
+            {
+              "id": "17cd9b5f-d431-4f86-8481-f8ba833c71ba",
+              "type": "default",
+              "x": 587,
+              "y": 1551,
+              "name": "in-1797910000046 ",
+              "alignment": "left",
+              "parentNode": "77c9b217-7830-435c-bd45-1d2b12b2b387",
+              "links": [
+                "0f09af84-8c8d-4d2e-b8d0-8456154fd28e"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "4923ac4d-5704-44c3-9860-83d904d5132e",
+              "type": "default",
+              "x": 1033,
+              "y": 1551,
+              "name": "out-1797910000047",
+              "alignment": "right",
+              "parentNode": "77c9b217-7830-435c-bd45-1d2b12b2b387",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "17cd9b5f-d431-4f86-8481-f8ba833c71ba"
+          ],
+          "portsOutOrder": [
+            "4923ac4d-5704-44c3-9860-83d904d5132e"
+          ],
+          "actions": {
+            "actions": [
+              "openInventory"
+            ],
+            "args": [
+              [
+                "OPEN_BANK"
+              ]
+            ]
+          }
         }
       }
     }
