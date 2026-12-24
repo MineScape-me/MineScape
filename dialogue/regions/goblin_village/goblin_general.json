@@ -3566,6 +3566,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "cf8eac37-fa5c-4147-a5c1-db3c6bf4ffd8": {
+          "id": "cf8eac37-fa5c-4147-a5c1-db3c6bf4ffd8",
+          "type": "default",
+          "selected": false,
+          "source": "0ecab86a-e92b-483c-905c-86b9cf19aee6",
+          "sourcePort": "8595b55f-b89d-4f6c-8cb6-a7a9dcb8f47e",
+          "target": "5284a9d3-409d-423e-a0db-5ecd9c9a2db6",
+          "targetPort": "4e484d52-fed8-4072-921b-1d5d0257b3e9",
+          "points": [
+            {
+              "id": "4dc30183-3c0e-4bca-8387-6d3d15fdcaba",
+              "type": "point",
+              "x": 324.8906999694242,
+              "y": -4.171863670729621
+            },
+            {
+              "id": "d7c66a25-9c6b-4a81-8ea7-330beae4d60c",
+              "type": "point",
+              "x": 455.5,
+              "y": -30.5
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -9520,18 +9548,6 @@
             ]
           }
         },
-        "fb11c9a5-2cf0-42a3-b16e-3ac92c276b2c": {
-          "id": "fb11c9a5-2cf0-42a3-b16e-3ac92c276b2c",
-          "type": "note",
-          "x": 461.1903178757873,
-          "y": -66.07892828775631,
-          "ports": [],
-          "title": "Note",
-          "color": "#19e0e7e6",
-          "portsInOrder": [],
-          "portsOutOrder": [],
-          "text": "After quest dialogue missing"
-        },
         "0ecab86a-e92b-483c-905c-86b9cf19aee6": {
           "id": "0ecab86a-e92b-483c-905c-86b9cf19aee6",
           "type": "condition",
@@ -9561,7 +9577,9 @@
               "name": "out-1657280543212",
               "alignment": "right",
               "parentNode": "0ecab86a-e92b-483c-905c-86b9cf19aee6",
-              "links": [],
+              "links": [
+                "cf8eac37-fa5c-4147-a5c1-db3c6bf4ffd8"
+              ],
               "in": false,
               "label": "true"
             },
@@ -9724,9 +9742,2216 @@
           "equipment": {
             "HEAD": "STONE_AXE:16"
           }
+        },
+        "5284a9d3-409d-423e-a0db-5ecd9c9a2db6": {
+          "id": "5284a9d3-409d-423e-a0db-5ecd9c9a2db6",
+          "type": "tree",
+          "selected": false,
+          "x": 461,
+          "y": -66,
+          "ports": [
+            {
+              "id": "4e484d52-fed8-4072-921b-1d5d0257b3e9",
+              "type": "default",
+              "x": 448,
+              "y": -38,
+              "name": "in-1797800000000 ",
+              "alignment": "left",
+              "parentNode": "5284a9d3-409d-423e-a0db-5ecd9c9a2db6",
+              "links": [
+                "cf8eac37-fa5c-4147-a5c1-db3c6bf4ffd8"
+              ],
+              "in": true,
+              "label": "❯"
+            }
+          ],
+          "title": "Tree",
+          "color": "#e02e87e6",
+          "portsInOrder": [
+            "4e484d52-fed8-4072-921b-1d5d0257b3e9"
+          ],
+          "portsOutOrder": [],
+          "tree": "after_quest",
+          "start": "Start"
         }
       }
     }
   ],
-  "trees": {}
+  "trees": {
+    "after_quest": {
+      "id": "1a3665e5-65c6-4227-bbf9-bd0a18c8ead8",
+      "offsetX": 0,
+      "offsetY": 0,
+      "zoom": 60,
+      "gridSize": 0,
+      "layers": [
+        {
+          "id": "b29ddad1-04b7-4261-8816-8fe5dc1bb3db",
+          "type": "diagram-links",
+          "isSvg": true,
+          "transformed": true,
+          "models": {
+            "d4f6df25-2613-47dd-abd0-f515dc03d243": {
+              "id": "d4f6df25-2613-47dd-abd0-f515dc03d243",
+              "type": "default",
+              "selected": false,
+              "source": "542e6dee-1236-4661-a011-4da27fd63277",
+              "sourcePort": "b72e51f6-db16-432e-82c9-a2a858b781a3",
+              "target": "c182c95b-1b60-48ad-982f-898226406398",
+              "targetPort": "9459ec31-706f-423f-a8dc-5b16296d6b4c",
+              "points": [
+                {
+                  "id": "988782bc-f4ee-4f8b-87f9-2e57deebf442",
+                  "type": "point",
+                  "x": 357.5,
+                  "y": 85.5
+                },
+                {
+                  "id": "334c0ec9-78b6-4eac-815b-07c27b847ecd",
+                  "type": "point",
+                  "x": 294.5,
+                  "y": 85.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "14218044-74fb-4c51-bbac-274edcb7cead": {
+              "id": "14218044-74fb-4c51-bbac-274edcb7cead",
+              "type": "default",
+              "selected": false,
+              "source": "4b9ebf76-1617-40f7-ba21-5b7672ef2d9e",
+              "sourcePort": "53a17834-fc73-4359-9c12-037279887afd",
+              "target": "436f2d31-eb31-49b8-8772-99dea2a6602a",
+              "targetPort": "1f78b140-b0cd-4965-a027-f925b0c85e8a",
+              "points": [
+                {
+                  "id": "9b4e7fc7-ba29-4680-8f81-5f61e588998c",
+                  "type": "point",
+                  "x": 907.5,
+                  "y": 85.5
+                },
+                {
+                  "id": "d5039e71-68e4-425e-9d08-83a3b4989b43",
+                  "type": "point",
+                  "x": 594.5,
+                  "y": 195.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "71b085d5-7564-4b2c-97e9-8f68a7950ad3": {
+              "id": "71b085d5-7564-4b2c-97e9-8f68a7950ad3",
+              "type": "default",
+              "selected": false,
+              "source": "436f2d31-eb31-49b8-8772-99dea2a6602a",
+              "sourcePort": "8914087b-56f5-47c5-a22d-c5da2cb68682",
+              "target": "8275fef6-eeae-4afb-b13e-44af6483c197",
+              "targetPort": "cdf4be5d-2421-455c-9341-266a48f65343",
+              "points": [
+                {
+                  "id": "1fe99bbe-edad-4056-ac8f-3e1e5cd48443",
+                  "type": "point",
+                  "x": 907.5,
+                  "y": 195.5
+                },
+                {
+                  "id": "1f3bac70-34bf-4af5-bddc-2900603419aa",
+                  "type": "point",
+                  "x": 594.5,
+                  "y": 305.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "cb3e51cc-efce-4f2c-9edf-ca745a6f514e": {
+              "id": "cb3e51cc-efce-4f2c-9edf-ca745a6f514e",
+              "type": "default",
+              "selected": false,
+              "source": "8275fef6-eeae-4afb-b13e-44af6483c197",
+              "sourcePort": "0c25b71c-74f2-4c1c-b53f-f6dd690f29dd",
+              "target": "5c6876a3-e8b0-4dbf-ba1a-54966189130f",
+              "targetPort": "3e04ebab-9581-476f-acff-1a0d55ea6613",
+              "points": [
+                {
+                  "id": "44e714a5-8b6f-47a7-adfb-6d2a3ea6186c",
+                  "type": "point",
+                  "x": 907.5,
+                  "y": 305.5
+                },
+                {
+                  "id": "49cdedd7-1360-4d2e-92d0-cdf8da93ae78",
+                  "type": "point",
+                  "x": 594.5,
+                  "y": 415.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "e94137d4-5b98-469d-a551-3d6a1938d894": {
+              "id": "e94137d4-5b98-469d-a551-3d6a1938d894",
+              "type": "default",
+              "selected": false,
+              "source": "5c6876a3-e8b0-4dbf-ba1a-54966189130f",
+              "sourcePort": "b0d04b43-ad4c-41aa-ac2b-d893b79f841d",
+              "target": "8258036f-5daa-4692-9351-5610fca00dee",
+              "targetPort": "6f174f9d-b5ce-42e4-ade2-247ec6173d43",
+              "points": [
+                {
+                  "id": "d1ac0df7-110e-428d-bf6f-8ac90d3729de",
+                  "type": "point",
+                  "x": 907.5,
+                  "y": 415.5
+                },
+                {
+                  "id": "ce809fb0-2e29-4e7a-83b4-c090e69299e3",
+                  "type": "point",
+                  "x": 594.5,
+                  "y": 525.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "c111560b-0de1-4dc8-9bc2-b7ac612425ba": {
+              "id": "c111560b-0de1-4dc8-9bc2-b7ac612425ba",
+              "type": "default",
+              "selected": false,
+              "source": "8258036f-5daa-4692-9351-5610fca00dee",
+              "sourcePort": "8de6d4c1-3117-4c9e-80fd-3eec36181c50",
+              "target": "7b7744e2-205b-47f9-bb16-7c3a125ec859",
+              "targetPort": "ee8ef124-85cf-4304-bad3-a4cab8d0e69b",
+              "points": [
+                {
+                  "id": "b8948112-2c06-448d-901e-bede3ce27259",
+                  "type": "point",
+                  "x": 907.5,
+                  "y": 525.5
+                },
+                {
+                  "id": "5f7f8362-758e-4578-bce7-11c0efe92000",
+                  "type": "point",
+                  "x": 594.5,
+                  "y": 635.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "a7b893cc-271d-4d80-b589-205413cc8fd7": {
+              "id": "a7b893cc-271d-4d80-b589-205413cc8fd7",
+              "type": "default",
+              "selected": false,
+              "source": "7b7744e2-205b-47f9-bb16-7c3a125ec859",
+              "sourcePort": "1754fab5-85b1-447b-b1a9-c1c597a71acd",
+              "target": "67f7a05c-4cde-4640-be73-c4d545a35cdd",
+              "targetPort": "fe1e6eb7-f2f1-476c-a15c-54c0abe7080e",
+              "points": [
+                {
+                  "id": "f2b1371b-d882-48e9-8d23-88d54208dfb6",
+                  "type": "point",
+                  "x": 907.5,
+                  "y": 635.5
+                },
+                {
+                  "id": "65c955ff-967a-4cc5-91d7-d1e54f5b6b91",
+                  "type": "point",
+                  "x": 594.5,
+                  "y": 745.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "3e670499-f659-4ea6-9303-5adc2baa2f4d": {
+              "id": "3e670499-f659-4ea6-9303-5adc2baa2f4d",
+              "type": "default",
+              "selected": false,
+              "source": "67f7a05c-4cde-4640-be73-c4d545a35cdd",
+              "sourcePort": "1522c5f7-0fd5-4937-b86e-fced105e1141",
+              "target": "76421a25-28e1-475e-b9de-53d07c514729",
+              "targetPort": "964bc5d2-4167-40e6-8c03-0a4052929b42",
+              "points": [
+                {
+                  "id": "6cf05796-5560-4d9c-832a-320308888166",
+                  "type": "point",
+                  "x": 907.5,
+                  "y": 745.5
+                },
+                {
+                  "id": "56345411-773c-4364-863d-992ee3733836",
+                  "type": "point",
+                  "x": 594.5,
+                  "y": 855.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "55232c33-4b42-4b3c-98a7-d24f7da7c016": {
+              "id": "55232c33-4b42-4b3c-98a7-d24f7da7c016",
+              "type": "default",
+              "selected": false,
+              "source": "76421a25-28e1-475e-b9de-53d07c514729",
+              "sourcePort": "c12f9bd3-ff38-451b-8135-c10804f0900c",
+              "target": "7e047736-f645-4cb0-84be-d66a8da56b18",
+              "targetPort": "784cf67d-7e2a-4de4-af0f-079bb390f11f",
+              "points": [
+                {
+                  "id": "da3384ac-0080-405b-887c-0cc9544820bc",
+                  "type": "point",
+                  "x": 907.5,
+                  "y": 855.5
+                },
+                {
+                  "id": "1989694b-eeae-49a5-b14d-a87dc6043652",
+                  "type": "point",
+                  "x": 594.5,
+                  "y": 965.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "1c7c41ad-0891-4697-88d3-e54ce63515fc": {
+              "id": "1c7c41ad-0891-4697-88d3-e54ce63515fc",
+              "type": "default",
+              "selected": false,
+              "source": "c182c95b-1b60-48ad-982f-898226406398",
+              "sourcePort": "901a884d-b37c-4bd3-aa7e-8f5551a9b72f",
+              "target": "4b9ebf76-1617-40f7-ba21-5b7672ef2d9e",
+              "targetPort": "e88a528d-aa0f-4696-a083-4be464d93ed4",
+              "points": [
+                {
+                  "id": "424543ec-1476-4201-acc6-9b7ea8388773",
+                  "type": "point",
+                  "x": 607.5,
+                  "y": 85.5
+                },
+                {
+                  "id": "f7ae3790-8fcf-4b97-83a6-b49ddd66476d",
+                  "type": "point",
+                  "x": 594.5,
+                  "y": 85.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "fcb93c11-928e-4cc0-8ecc-b2a579163165": {
+              "id": "fcb93c11-928e-4cc0-8ecc-b2a579163165",
+              "type": "default",
+              "selected": false,
+              "source": "1a9f3f9d-c539-4f65-9985-76ca6bb99301",
+              "sourcePort": "0f0b9e8e-b784-4ff7-8ab3-2409989ed8cd",
+              "target": "e1556801-c974-4d27-a43f-e7a25072e516",
+              "targetPort": "4692c2b3-c912-48ea-9d98-f3caa2c43910",
+              "points": [
+                {
+                  "id": "9f4e659e-0b40-47d1-8c08-02a28ac99d8f",
+                  "type": "point",
+                  "x": 1457.5,
+                  "y": 85.5
+                },
+                {
+                  "id": "94579888-2769-41e4-aa72-49fdfe92ad88",
+                  "type": "point",
+                  "x": 1144.5,
+                  "y": 195.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "e3670420-7238-4475-b852-3f758cac6716": {
+              "id": "e3670420-7238-4475-b852-3f758cac6716",
+              "type": "default",
+              "selected": false,
+              "source": "e1556801-c974-4d27-a43f-e7a25072e516",
+              "sourcePort": "aa33a982-64d2-4bb2-8e3a-62d573184845",
+              "target": "71013a33-3fdd-4e95-8531-d6cc1dbc455d",
+              "targetPort": "7750fdf2-fef3-4ac0-a22f-0dbbb0af8cc1",
+              "points": [
+                {
+                  "id": "b47b6417-e6e9-462c-8523-31dab23850c9",
+                  "type": "point",
+                  "x": 1457.5,
+                  "y": 195.5
+                },
+                {
+                  "id": "9d0f4449-377b-4361-b3a1-0f5c4ac79389",
+                  "type": "point",
+                  "x": 1144.5,
+                  "y": 305.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "7a81d837-8775-40af-8127-cf640aa33c2b": {
+              "id": "7a81d837-8775-40af-8127-cf640aa33c2b",
+              "type": "default",
+              "selected": false,
+              "source": "71013a33-3fdd-4e95-8531-d6cc1dbc455d",
+              "sourcePort": "8379e218-456a-467c-8085-7260d1d41a71",
+              "target": "4bc79733-39e5-4867-8503-41b93292b782",
+              "targetPort": "d2b87456-926d-4899-9e21-da7a63ef49a8",
+              "points": [
+                {
+                  "id": "b01da367-657a-4e56-b441-cca7967d2b4e",
+                  "type": "point",
+                  "x": 1457.5,
+                  "y": 305.5
+                },
+                {
+                  "id": "80ba059c-03a1-4f11-b447-7cfbede0c1f4",
+                  "type": "point",
+                  "x": 1144.5,
+                  "y": 415.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "0a4dd4da-9ea5-4161-a159-d1dd14ae87c8": {
+              "id": "0a4dd4da-9ea5-4161-a159-d1dd14ae87c8",
+              "type": "default",
+              "selected": false,
+              "source": "4bc79733-39e5-4867-8503-41b93292b782",
+              "sourcePort": "dce1e747-023f-4035-8acf-ec0db6881d83",
+              "target": "8580e6e0-b4f3-4e8a-ac5f-5c001bde73e3",
+              "targetPort": "dfb4f5c3-9d77-46e8-8979-43392020ae22",
+              "points": [
+                {
+                  "id": "32275ded-982b-4811-9319-666ab4acf168",
+                  "type": "point",
+                  "x": 1457.5,
+                  "y": 415.5
+                },
+                {
+                  "id": "c114915c-d8fd-481f-89c8-5d2361ac9ef6",
+                  "type": "point",
+                  "x": 1144.5,
+                  "y": 525.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "038589ce-0727-454a-9eef-248211ee29e9": {
+              "id": "038589ce-0727-454a-9eef-248211ee29e9",
+              "type": "default",
+              "selected": false,
+              "source": "8580e6e0-b4f3-4e8a-ac5f-5c001bde73e3",
+              "sourcePort": "1452a0da-92a0-4168-9119-0b4dc47c7883",
+              "target": "c78bd31f-6f1b-466d-8a43-197742eb516d",
+              "targetPort": "ec7773f7-621b-4806-990b-b6e524f15c28",
+              "points": [
+                {
+                  "id": "f3df3696-b922-4fda-9046-98a0b65e17e2",
+                  "type": "point",
+                  "x": 1457.5,
+                  "y": 525.5
+                },
+                {
+                  "id": "1cbb316f-0063-4d1c-98c2-660255aa84d5",
+                  "type": "point",
+                  "x": 1144.5,
+                  "y": 635.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "0c543553-4f8c-4aaf-899a-c079cad8b84e": {
+              "id": "0c543553-4f8c-4aaf-899a-c079cad8b84e",
+              "type": "default",
+              "selected": false,
+              "source": "c182c95b-1b60-48ad-982f-898226406398",
+              "sourcePort": "25801b5f-85d3-44a7-b8ba-3cf10ebbc2ed",
+              "target": "1a9f3f9d-c539-4f65-9985-76ca6bb99301",
+              "targetPort": "7b949ba5-0490-470e-a9ef-1ea5d1fb2817",
+              "points": [
+                {
+                  "id": "278276c2-38af-4f5f-ac07-a75da9ee8054",
+                  "type": "point",
+                  "x": 607.5,
+                  "y": 102.5
+                },
+                {
+                  "id": "6b5949b8-550c-480d-9ddb-fb5d57bff964",
+                  "type": "point",
+                  "x": 1144.5,
+                  "y": 85.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "877e83fe-0d86-4ba6-8780-2c2c0d85d761": {
+              "id": "877e83fe-0d86-4ba6-8780-2c2c0d85d761",
+              "type": "default",
+              "selected": false,
+              "source": "afdc0eee-3a7a-4a40-8c9d-6855bc6f89dd",
+              "sourcePort": "5a96922b-f297-492f-aff0-b4524fb92e03",
+              "target": "eb139100-0980-44ae-bb34-e063b98a2330",
+              "targetPort": "dcd66e24-871a-402b-9a59-d291a3a11685",
+              "points": [
+                {
+                  "id": "bf2320d2-4488-44c6-a59b-955312eec787",
+                  "type": "point",
+                  "x": 2007.5,
+                  "y": 85.5
+                },
+                {
+                  "id": "7f79a6c7-c415-4a17-9b9e-a84c0575007e",
+                  "type": "point",
+                  "x": 1694.5,
+                  "y": 195.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "fffccd5a-0212-4d86-a5ac-1ea32ea5cacd": {
+              "id": "fffccd5a-0212-4d86-a5ac-1ea32ea5cacd",
+              "type": "default",
+              "selected": false,
+              "source": "eb139100-0980-44ae-bb34-e063b98a2330",
+              "sourcePort": "88a0881c-df85-4ffa-b5db-e8a559c846f4",
+              "target": "b2b047d2-f11d-464d-a9ac-07188a38d214",
+              "targetPort": "729d3535-9ca7-4039-9149-c0353144f0a8",
+              "points": [
+                {
+                  "id": "1f8bde89-290c-4109-92bf-a320771049e6",
+                  "type": "point",
+                  "x": 2007.5,
+                  "y": 195.5
+                },
+                {
+                  "id": "1e7a32be-91c6-4add-a604-ded60e2b9ff1",
+                  "type": "point",
+                  "x": 1694.5,
+                  "y": 305.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "678d5a65-4785-478b-bf51-d6d519faedc2": {
+              "id": "678d5a65-4785-478b-bf51-d6d519faedc2",
+              "type": "default",
+              "selected": false,
+              "source": "b2b047d2-f11d-464d-a9ac-07188a38d214",
+              "sourcePort": "2751b7b6-1970-47e0-8df6-5c62ca26ae01",
+              "target": "ee542a11-aa99-4183-9ea8-c9d2a4decc19",
+              "targetPort": "0f2e0895-9316-4f7a-875a-563302167178",
+              "points": [
+                {
+                  "id": "59f3846e-4dc0-4bd4-b18c-be3f402781d3",
+                  "type": "point",
+                  "x": 2007.5,
+                  "y": 305.5
+                },
+                {
+                  "id": "94b02d5c-67a8-455b-89b2-3ca29435e106",
+                  "type": "point",
+                  "x": 1694.5,
+                  "y": 415.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "9df54d91-f3de-433b-b0fb-03f73a3e9012": {
+              "id": "9df54d91-f3de-433b-b0fb-03f73a3e9012",
+              "type": "default",
+              "selected": false,
+              "source": "ee542a11-aa99-4183-9ea8-c9d2a4decc19",
+              "sourcePort": "03b3a55b-a44d-4f53-82c6-5d6958eda666",
+              "target": "5e39ba47-16e1-466a-b7b9-158db1887f06",
+              "targetPort": "fd0f1b3a-e972-42ee-8fbf-80993a403f79",
+              "points": [
+                {
+                  "id": "0aa2f79c-16c5-4a9b-b670-1000c83b7046",
+                  "type": "point",
+                  "x": 2007.5,
+                  "y": 415.5
+                },
+                {
+                  "id": "62ed40fc-9e33-4dee-a292-a2c2d0fd8bc6",
+                  "type": "point",
+                  "x": 1694.5,
+                  "y": 525.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "b2209362-5ea6-4ae2-8348-4dea4736402d": {
+              "id": "b2209362-5ea6-4ae2-8348-4dea4736402d",
+              "type": "default",
+              "selected": false,
+              "source": "5e39ba47-16e1-466a-b7b9-158db1887f06",
+              "sourcePort": "7636f052-17e1-4ca1-a818-45ad93d18c1a",
+              "target": "485a85ff-345d-4ba6-b111-656779ebed3f",
+              "targetPort": "c6dd7a59-08cf-4d45-93f7-2f3f6498d51c",
+              "points": [
+                {
+                  "id": "aabc8613-0db3-4fa7-879f-a8d7bc57d789",
+                  "type": "point",
+                  "x": 2007.5,
+                  "y": 525.5
+                },
+                {
+                  "id": "9eafcb55-24c6-4fb2-ad3b-c1befc625891",
+                  "type": "point",
+                  "x": 1694.5,
+                  "y": 635.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "a0814ba0-956e-4206-a0ed-d580437e911c": {
+              "id": "a0814ba0-956e-4206-a0ed-d580437e911c",
+              "type": "default",
+              "selected": false,
+              "source": "485a85ff-345d-4ba6-b111-656779ebed3f",
+              "sourcePort": "f75ae3ed-46b1-499f-82ae-91a564dbf9f3",
+              "target": "ecc9d8d3-16f1-4ce6-b8e9-3e750e3fac93",
+              "targetPort": "92fb1ffe-c030-4f9e-bd2f-bbf91da641a4",
+              "points": [
+                {
+                  "id": "cc30a0f8-42fb-48c7-834e-9c5879834641",
+                  "type": "point",
+                  "x": 2007.5,
+                  "y": 635.5
+                },
+                {
+                  "id": "dd4550e5-ed80-40da-90fa-9c6599e910cc",
+                  "type": "point",
+                  "x": 1694.5,
+                  "y": 745.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "0cf07526-a655-4fcf-92a5-7b9dd8c6760d": {
+              "id": "0cf07526-a655-4fcf-92a5-7b9dd8c6760d",
+              "type": "default",
+              "selected": false,
+              "source": "c182c95b-1b60-48ad-982f-898226406398",
+              "sourcePort": "8b5d1ec1-ef9f-498f-99be-7be29a776ea9",
+              "target": "afdc0eee-3a7a-4a40-8c9d-6855bc6f89dd",
+              "targetPort": "401aaada-c07e-4b60-900b-e69acfe74e39",
+              "points": [
+                {
+                  "id": "5bf97f22-1619-4b98-bb87-ea758ba727ef",
+                  "type": "point",
+                  "x": 607.5,
+                  "y": 119.5
+                },
+                {
+                  "id": "5344b321-27d6-4fe2-bc67-f62086cd9b05",
+                  "type": "point",
+                  "x": 1694.5,
+                  "y": 85.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "aea8e42e-c1f4-4b14-866c-23a155174c73": {
+              "id": "aea8e42e-c1f4-4b14-866c-23a155174c73",
+              "type": "default",
+              "selected": false,
+              "source": "a47dd9a5-ab34-4d6a-bdf5-6601795cc0e5",
+              "sourcePort": "26662d3c-2963-49ea-8935-83a5856090c3",
+              "target": "4b678266-f68d-485c-b0be-6c64b151834c",
+              "targetPort": "257050bc-ca10-4511-8724-9e5043d5d9d5",
+              "points": [
+                {
+                  "id": "a0120fd4-3355-43ac-bb4f-67e1c9809d74",
+                  "type": "point",
+                  "x": 2557.5,
+                  "y": 85.5
+                },
+                {
+                  "id": "cb180dc6-fadf-4e15-bb4d-7b670c511c30",
+                  "type": "point",
+                  "x": 2244.5,
+                  "y": 195.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "81b4d29c-ce68-438c-a960-df5365e169b1": {
+              "id": "81b4d29c-ce68-438c-a960-df5365e169b1",
+              "type": "default",
+              "selected": false,
+              "source": "4b678266-f68d-485c-b0be-6c64b151834c",
+              "sourcePort": "a996a2b0-7c90-4b63-9146-a3501d6d8800",
+              "target": "70c3725d-99ed-48cd-b8a5-4a8b89704c2a",
+              "targetPort": "3f61233a-ada0-45a6-88f0-68fa39fc0fe8",
+              "points": [
+                {
+                  "id": "05ccef03-ccab-4d36-8fb2-da693bd7ee71",
+                  "type": "point",
+                  "x": 2557.5,
+                  "y": 195.5
+                },
+                {
+                  "id": "95a912ac-dd13-491a-967c-76a642f05369",
+                  "type": "point",
+                  "x": 2244.5,
+                  "y": 305.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "8a92d484-ef0a-4b32-8d0c-d2bc51d00339": {
+              "id": "8a92d484-ef0a-4b32-8d0c-d2bc51d00339",
+              "type": "default",
+              "selected": false,
+              "source": "c182c95b-1b60-48ad-982f-898226406398",
+              "sourcePort": "b171bff1-7515-431b-b205-734db01ab94e",
+              "target": "a47dd9a5-ab34-4d6a-bdf5-6601795cc0e5",
+              "targetPort": "cf6115a2-9aca-4c5c-b7e5-119d3fca38ff",
+              "points": [
+                {
+                  "id": "1b1ed44e-77e5-4ad3-bc9a-159fe1f97bef",
+                  "type": "point",
+                  "x": 607.5,
+                  "y": 136.5
+                },
+                {
+                  "id": "e7081cf8-bbed-4774-a1a3-0c06a9f279dc",
+                  "type": "point",
+                  "x": 2244.5,
+                  "y": 85.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "b88f021b-ebed-4cf1-abba-ebe61a15da74": {
+              "id": "b88f021b-ebed-4cf1-abba-ebe61a15da74",
+              "type": "default",
+              "selected": false,
+              "source": "7737f6e9-b8f3-4986-8d72-08b178c40f2d",
+              "sourcePort": "b63f1560-f116-4095-b5be-bcc2227c919d",
+              "target": "a378ca39-a204-4341-8341-7b16544c1149",
+              "targetPort": "90524742-d536-4464-8dec-6f4412081578",
+              "points": [
+                {
+                  "id": "0ad3f855-4b63-4b7b-9f95-ce0bf72ae27e",
+                  "type": "point",
+                  "x": 3107.5,
+                  "y": 85.5
+                },
+                {
+                  "id": "126332f0-6a5a-41bb-a8c9-26cb497ac181",
+                  "type": "point",
+                  "x": 2794.5,
+                  "y": 195.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            },
+            "b3a43334-2356-4bd0-9e29-6ce922502f01": {
+              "id": "b3a43334-2356-4bd0-9e29-6ce922502f01",
+              "type": "default",
+              "selected": false,
+              "source": "c182c95b-1b60-48ad-982f-898226406398",
+              "sourcePort": "981c810c-a143-44d1-bcea-e17acfa67aa2",
+              "target": "7737f6e9-b8f3-4986-8d72-08b178c40f2d",
+              "targetPort": "47e3cf84-8428-49cd-89f1-6d200bfb1a08",
+              "points": [
+                {
+                  "id": "41e7dbf3-df5e-4f39-9703-da94147afd7d",
+                  "type": "point",
+                  "x": 607.5,
+                  "y": 153.5
+                },
+                {
+                  "id": "a8bc65c3-4709-40b6-abca-21878bd3c91b",
+                  "type": "point",
+                  "x": 2794.5,
+                  "y": 85.5
+                }
+              ],
+              "labels": [],
+              "width": 3,
+              "color": "gray",
+              "curvyness": 50,
+              "selectedColor": "rgb(0,192,255)"
+            }
+          }
+        },
+        {
+          "id": "b53afaa8-3912-4555-affe-ae1af589bf26",
+          "type": "diagram-nodes",
+          "isSvg": false,
+          "transformed": true,
+          "models": {
+            "542e6dee-1236-4661-a011-4da27fd63277": {
+              "id": "542e6dee-1236-4661-a011-4da27fd63277",
+              "type": "start",
+              "selected": false,
+              "x": 50,
+              "y": 50,
+              "ports": [
+                {
+                  "id": "b72e51f6-db16-432e-82c9-a2a858b781a3",
+                  "type": "default",
+                  "x": 350,
+                  "y": 78,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "542e6dee-1236-4661-a011-4da27fd63277",
+                  "links": [
+                    "d4f6df25-2613-47dd-abd0-f515dc03d243"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Start",
+              "color": "#16db26e6",
+              "portsInOrder": [],
+              "portsOutOrder": [
+                "b72e51f6-db16-432e-82c9-a2a858b781a3"
+              ]
+            },
+            "c182c95b-1b60-48ad-982f-898226406398": {
+              "id": "c182c95b-1b60-48ad-982f-898226406398",
+              "type": "random",
+              "selected": false,
+              "x": 300,
+              "y": 50,
+              "ports": [
+                {
+                  "id": "9459ec31-706f-423f-a8dc-5b16296d6b4c",
+                  "type": "default",
+                  "x": 287,
+                  "y": 78,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "c182c95b-1b60-48ad-982f-898226406398",
+                  "links": [
+                    "d4f6df25-2613-47dd-abd0-f515dc03d243"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "901a884d-b37c-4bd3-aa7e-8f5551a9b72f",
+                  "type": "default",
+                  "x": 600,
+                  "y": 78,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "c182c95b-1b60-48ad-982f-898226406398",
+                  "links": [
+                    "1c7c41ad-0891-4697-88d3-e54ce63515fc"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                },
+                {
+                  "id": "25801b5f-85d3-44a7-b8ba-3cf10ebbc2ed",
+                  "type": "default",
+                  "x": 600,
+                  "y": 95,
+                  "name": "out-1797800000001",
+                  "alignment": "right",
+                  "parentNode": "c182c95b-1b60-48ad-982f-898226406398",
+                  "links": [
+                    "0c543553-4f8c-4aaf-899a-c079cad8b84e"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                },
+                {
+                  "id": "8b5d1ec1-ef9f-498f-99be-7be29a776ea9",
+                  "type": "default",
+                  "x": 600,
+                  "y": 112,
+                  "name": "out-1797800000002",
+                  "alignment": "right",
+                  "parentNode": "c182c95b-1b60-48ad-982f-898226406398",
+                  "links": [
+                    "0cf07526-a655-4fcf-92a5-7b9dd8c6760d"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                },
+                {
+                  "id": "b171bff1-7515-431b-b205-734db01ab94e",
+                  "type": "default",
+                  "x": 600,
+                  "y": 129,
+                  "name": "out-1797800000003",
+                  "alignment": "right",
+                  "parentNode": "c182c95b-1b60-48ad-982f-898226406398",
+                  "links": [
+                    "8a92d484-ef0a-4b32-8d0c-d2bc51d00339"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                },
+                {
+                  "id": "981c810c-a143-44d1-bcea-e17acfa67aa2",
+                  "type": "default",
+                  "x": 600,
+                  "y": 146,
+                  "name": "out-1797800000004",
+                  "alignment": "right",
+                  "parentNode": "c182c95b-1b60-48ad-982f-898226406398",
+                  "links": [
+                    "b3a43334-2356-4bd0-9e29-6ce922502f01"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Random",
+              "color": "#bdce26e6",
+              "portsInOrder": [
+                "9459ec31-706f-423f-a8dc-5b16296d6b4c"
+              ],
+              "portsOutOrder": [
+                "901a884d-b37c-4bd3-aa7e-8f5551a9b72f",
+                "25801b5f-85d3-44a7-b8ba-3cf10ebbc2ed",
+                "8b5d1ec1-ef9f-498f-99be-7be29a776ea9",
+                "b171bff1-7515-431b-b205-734db01ab94e",
+                "981c810c-a143-44d1-bcea-e17acfa67aa2"
+              ]
+            },
+            "4b9ebf76-1617-40f7-ba21-5b7672ef2d9e": {
+              "id": "4b9ebf76-1617-40f7-ba21-5b7672ef2d9e",
+              "type": "dialogue",
+              "selected": false,
+              "x": 600,
+              "y": 50,
+              "ports": [
+                {
+                  "id": "e88a528d-aa0f-4696-a083-4be464d93ed4",
+                  "type": "default",
+                  "x": 587,
+                  "y": 78,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "4b9ebf76-1617-40f7-ba21-5b7672ef2d9e",
+                  "links": [
+                    "1c7c41ad-0891-4697-88d3-e54ce63515fc"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "53a17834-fc73-4359-9c12-037279887afd",
+                  "type": "default",
+                  "x": 900,
+                  "y": 78,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "4b9ebf76-1617-40f7-ba21-5b7672ef2d9e",
+                  "links": [
+                    "14218044-74fb-4c51-bbac-274edcb7cead"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Bentnoze",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "e88a528d-aa0f-4696-a083-4be464d93ed4"
+              ],
+              "portsOutOrder": [
+                "53a17834-fc73-4359-9c12-037279887afd"
+              ],
+              "text": "Shut up Grubfoot!"
+            },
+            "436f2d31-eb31-49b8-8772-99dea2a6602a": {
+              "id": "436f2d31-eb31-49b8-8772-99dea2a6602a",
+              "type": "dialogue",
+              "selected": false,
+              "x": 600,
+              "y": 160,
+              "ports": [
+                {
+                  "id": "1f78b140-b0cd-4965-a027-f925b0c85e8a",
+                  "type": "default",
+                  "x": 587,
+                  "y": 188,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "436f2d31-eb31-49b8-8772-99dea2a6602a",
+                  "links": [
+                    "14218044-74fb-4c51-bbac-274edcb7cead"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "8914087b-56f5-47c5-a22d-c5da2cb68682",
+                  "type": "default",
+                  "x": 900,
+                  "y": 188,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "436f2d31-eb31-49b8-8772-99dea2a6602a",
+                  "links": [
+                    "71b085d5-7564-4b2c-97e9-8f68a7950ad3"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Grubfoot",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "1f78b140-b0cd-4965-a027-f925b0c85e8a"
+              ],
+              "portsOutOrder": [
+                "8914087b-56f5-47c5-a22d-c5da2cb68682"
+              ],
+              "text": "But me not say anything!"
+            },
+            "8275fef6-eeae-4afb-b13e-44af6483c197": {
+              "id": "8275fef6-eeae-4afb-b13e-44af6483c197",
+              "type": "dialogue",
+              "selected": false,
+              "x": 600,
+              "y": 270,
+              "ports": [
+                {
+                  "id": "cdf4be5d-2421-455c-9341-266a48f65343",
+                  "type": "default",
+                  "x": 587,
+                  "y": 298,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "8275fef6-eeae-4afb-b13e-44af6483c197",
+                  "links": [
+                    "71b085d5-7564-4b2c-97e9-8f68a7950ad3"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "0c25b71c-74f2-4c1c-b53f-f6dd690f29dd",
+                  "type": "default",
+                  "x": 900,
+                  "y": 298,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "8275fef6-eeae-4afb-b13e-44af6483c197",
+                  "links": [
+                    "cb3e51cc-efce-4f2c-9edf-ca745a6f514e"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Wartface",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "cdf4be5d-2421-455c-9341-266a48f65343"
+              ],
+              "portsOutOrder": [
+                "0c25b71c-74f2-4c1c-b53f-f6dd690f29dd"
+              ],
+              "text": "Shut up Grubfoot!"
+            },
+            "5c6876a3-e8b0-4dbf-ba1a-54966189130f": {
+              "id": "5c6876a3-e8b0-4dbf-ba1a-54966189130f",
+              "type": "dialogue",
+              "selected": false,
+              "x": 600,
+              "y": 380,
+              "ports": [
+                {
+                  "id": "3e04ebab-9581-476f-acff-1a0d55ea6613",
+                  "type": "default",
+                  "x": 587,
+                  "y": 408,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "5c6876a3-e8b0-4dbf-ba1a-54966189130f",
+                  "links": [
+                    "cb3e51cc-efce-4f2c-9edf-ca745a6f514e"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "b0d04b43-ad4c-41aa-ac2b-d893b79f841d",
+                  "type": "default",
+                  "x": 900,
+                  "y": 408,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "5c6876a3-e8b0-4dbf-ba1a-54966189130f",
+                  "links": [
+                    "e94137d4-5b98-469d-a551-3d6a1938d894"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Bentnoze",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "3e04ebab-9581-476f-acff-1a0d55ea6613"
+              ],
+              "portsOutOrder": [
+                "b0d04b43-ad4c-41aa-ac2b-d893b79f841d"
+              ],
+              "text": "Shut up Wartface!"
+            },
+            "8258036f-5daa-4692-9351-5610fca00dee": {
+              "id": "8258036f-5daa-4692-9351-5610fca00dee",
+              "type": "dialogue",
+              "selected": false,
+              "x": 600,
+              "y": 490,
+              "ports": [
+                {
+                  "id": "6f174f9d-b5ce-42e4-ade2-247ec6173d43",
+                  "type": "default",
+                  "x": 587,
+                  "y": 518,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "8258036f-5daa-4692-9351-5610fca00dee",
+                  "links": [
+                    "e94137d4-5b98-469d-a551-3d6a1938d894"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "8de6d4c1-3117-4c9e-80fd-3eec36181c50",
+                  "type": "default",
+                  "x": 900,
+                  "y": 518,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "8258036f-5daa-4692-9351-5610fca00dee",
+                  "links": [
+                    "c111560b-0de1-4dc8-9bc2-b7ac612425ba"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Wartface",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "6f174f9d-b5ce-42e4-ade2-247ec6173d43"
+              ],
+              "portsOutOrder": [
+                "8de6d4c1-3117-4c9e-80fd-3eec36181c50"
+              ],
+              "text": "Shut up Bentnoze!"
+            },
+            "7b7744e2-205b-47f9-bb16-7c3a125ec859": {
+              "id": "7b7744e2-205b-47f9-bb16-7c3a125ec859",
+              "type": "dialogue",
+              "selected": false,
+              "x": 600,
+              "y": 600,
+              "ports": [
+                {
+                  "id": "ee8ef124-85cf-4304-bad3-a4cab8d0e69b",
+                  "type": "default",
+                  "x": 587,
+                  "y": 628,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "7b7744e2-205b-47f9-bb16-7c3a125ec859",
+                  "links": [
+                    "c111560b-0de1-4dc8-9bc2-b7ac612425ba"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "1754fab5-85b1-447b-b1a9-c1c597a71acd",
+                  "type": "default",
+                  "x": 900,
+                  "y": 628,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "7b7744e2-205b-47f9-bb16-7c3a125ec859",
+                  "links": [
+                    "a7b893cc-271d-4d80-b589-205413cc8fd7"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "Grubfoot",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "ee8ef124-85cf-4304-bad3-a4cab8d0e69b"
+              ],
+              "portsOutOrder": [
+                "1754fab5-85b1-447b-b1a9-c1c597a71acd"
+              ],
+              "text": "Shut up generals!"
+            },
+            "67f7a05c-4cde-4640-be73-c4d545a35cdd": {
+              "id": "67f7a05c-4cde-4640-be73-c4d545a35cdd",
+              "type": "dialogue",
+              "selected": false,
+              "x": 600,
+              "y": 710,
+              "ports": [
+                {
+                  "id": "fe1e6eb7-f2f1-476c-a15c-54c0abe7080e",
+                  "type": "default",
+                  "x": 587,
+                  "y": 738,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "67f7a05c-4cde-4640-be73-c4d545a35cdd",
+                  "links": [
+                    "a7b893cc-271d-4d80-b589-205413cc8fd7"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "1522c5f7-0fd5-4937-b86e-fced105e1141",
+                  "type": "default",
+                  "x": 900,
+                  "y": 738,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "67f7a05c-4cde-4640-be73-c4d545a35cdd",
+                  "links": [
+                    "3e670499-f659-4ea6-9303-5adc2baa2f4d"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Bentnoze",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "fe1e6eb7-f2f1-476c-a15c-54c0abe7080e"
+              ],
+              "portsOutOrder": [
+                "1522c5f7-0fd5-4937-b86e-fced105e1141"
+              ],
+              "text": "Shut up Grubfoot!"
+            },
+            "76421a25-28e1-475e-b9de-53d07c514729": {
+              "id": "76421a25-28e1-475e-b9de-53d07c514729",
+              "type": "dialogue",
+              "selected": false,
+              "x": 600,
+              "y": 820,
+              "ports": [
+                {
+                  "id": "964bc5d2-4167-40e6-8c03-0a4052929b42",
+                  "type": "default",
+                  "x": 587,
+                  "y": 848,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "76421a25-28e1-475e-b9de-53d07c514729",
+                  "links": [
+                    "3e670499-f659-4ea6-9303-5adc2baa2f4d"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "c12f9bd3-ff38-451b-8135-c10804f0900c",
+                  "type": "default",
+                  "x": 900,
+                  "y": 848,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "76421a25-28e1-475e-b9de-53d07c514729",
+                  "links": [
+                    "55232c33-4b42-4b3c-98a7-d24f7da7c016"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Wartface",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "964bc5d2-4167-40e6-8c03-0a4052929b42"
+              ],
+              "portsOutOrder": [
+                "c12f9bd3-ff38-451b-8135-c10804f0900c"
+              ],
+              "text": "Shut up Grubfoot!"
+            },
+            "7e047736-f645-4cb0-84be-d66a8da56b18": {
+              "id": "7e047736-f645-4cb0-84be-d66a8da56b18",
+              "type": "dialogue",
+              "selected": false,
+              "x": 600,
+              "y": 930,
+              "ports": [
+                {
+                  "id": "784cf67d-7e2a-4de4-af0f-079bb390f11f",
+                  "type": "default",
+                  "x": 587,
+                  "y": 958,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "7e047736-f645-4cb0-84be-d66a8da56b18",
+                  "links": [
+                    "55232c33-4b42-4b3c-98a7-d24f7da7c016"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "74d5edf8-51dd-4bfd-aa76-b3b99d9c6a47",
+                  "type": "default",
+                  "x": 900,
+                  "y": 958,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "7e047736-f645-4cb0-84be-d66a8da56b18",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "<player>",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "784cf67d-7e2a-4de4-af0f-079bb390f11f"
+              ],
+              "portsOutOrder": [
+                "74d5edf8-51dd-4bfd-aa76-b3b99d9c6a47"
+              ],
+              "text": "Shut up goblins!"
+            },
+            "1a9f3f9d-c539-4f65-9985-76ca6bb99301": {
+              "id": "1a9f3f9d-c539-4f65-9985-76ca6bb99301",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1150,
+              "y": 50,
+              "ports": [
+                {
+                  "id": "7b949ba5-0490-470e-a9ef-1ea5d1fb2817",
+                  "type": "default",
+                  "x": 1137,
+                  "y": 78,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "1a9f3f9d-c539-4f65-9985-76ca6bb99301",
+                  "links": [
+                    "0c543553-4f8c-4aaf-899a-c079cad8b84e"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "0f0b9e8e-b784-4ff7-8ab3-2409989ed8cd",
+                  "type": "default",
+                  "x": 1450,
+                  "y": 78,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "1a9f3f9d-c539-4f65-9985-76ca6bb99301",
+                  "links": [
+                    "fcb93c11-928e-4cc0-8ecc-b2a579163165"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Bentnoze",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "7b949ba5-0490-470e-a9ef-1ea5d1fb2817"
+              ],
+              "portsOutOrder": [
+                "0f0b9e8e-b784-4ff7-8ab3-2409989ed8cd"
+              ],
+              "text": "What we do now Wartface?"
+            },
+            "e1556801-c974-4d27-a43f-e7a25072e516": {
+              "id": "e1556801-c974-4d27-a43f-e7a25072e516",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1150,
+              "y": 160,
+              "ports": [
+                {
+                  "id": "4692c2b3-c912-48ea-9d98-f3caa2c43910",
+                  "type": "default",
+                  "x": 1137,
+                  "y": 188,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "e1556801-c974-4d27-a43f-e7a25072e516",
+                  "links": [
+                    "fcb93c11-928e-4cc0-8ecc-b2a579163165"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "aa33a982-64d2-4bb2-8e3a-62d573184845",
+                  "type": "default",
+                  "x": 1450,
+                  "y": 188,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "e1556801-c974-4d27-a43f-e7a25072e516",
+                  "links": [
+                    "e3670420-7238-4475-b852-3f758cac6716"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Wartface",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "4692c2b3-c912-48ea-9d98-f3caa2c43910"
+              ],
+              "portsOutOrder": [
+                "aa33a982-64d2-4bb2-8e3a-62d573184845"
+              ],
+              "text": "Me dunno... maybe we change armour colour again."
+            },
+            "71013a33-3fdd-4e95-8531-d6cc1dbc455d": {
+              "id": "71013a33-3fdd-4e95-8531-d6cc1dbc455d",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1150,
+              "y": 270,
+              "ports": [
+                {
+                  "id": "7750fdf2-fef3-4ac0-a22f-0dbbb0af8cc1",
+                  "type": "default",
+                  "x": 1137,
+                  "y": 298,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "71013a33-3fdd-4e95-8531-d6cc1dbc455d",
+                  "links": [
+                    "e3670420-7238-4475-b852-3f758cac6716"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "8379e218-456a-467c-8085-7260d1d41a71",
+                  "type": "default",
+                  "x": 1450,
+                  "y": 298,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "71013a33-3fdd-4e95-8531-d6cc1dbc455d",
+                  "links": [
+                    "7a81d837-8775-40af-8127-cf640aa33c2b"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Bentnoze",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "7750fdf2-fef3-4ac0-a22f-0dbbb0af8cc1"
+              ],
+              "portsOutOrder": [
+                "8379e218-456a-467c-8085-7260d1d41a71"
+              ],
+              "text": "Human, what colour you think best?"
+            },
+            "4bc79733-39e5-4867-8503-41b93292b782": {
+              "id": "4bc79733-39e5-4867-8503-41b93292b782",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1150,
+              "y": 380,
+              "ports": [
+                {
+                  "id": "d2b87456-926d-4899-9e21-da7a63ef49a8",
+                  "type": "default",
+                  "x": 1137,
+                  "y": 408,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "4bc79733-39e5-4867-8503-41b93292b782",
+                  "links": [
+                    "7a81d837-8775-40af-8127-cf640aa33c2b"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "dce1e747-023f-4035-8acf-ec0db6881d83",
+                  "type": "default",
+                  "x": 1450,
+                  "y": 408,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "4bc79733-39e5-4867-8503-41b93292b782",
+                  "links": [
+                    "0a4dd4da-9ea5-4161-a159-d1dd14ae87c8"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "<player>",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "d2b87456-926d-4899-9e21-da7a63ef49a8"
+              ],
+              "portsOutOrder": [
+                "dce1e747-023f-4035-8acf-ec0db6881d83"
+              ],
+              "text": "What about brown?"
+            },
+            "8580e6e0-b4f3-4e8a-ac5f-5c001bde73e3": {
+              "id": "8580e6e0-b4f3-4e8a-ac5f-5c001bde73e3",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1150,
+              "y": 490,
+              "ports": [
+                {
+                  "id": "dfb4f5c3-9d77-46e8-8979-43392020ae22",
+                  "type": "default",
+                  "x": 1137,
+                  "y": 518,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "8580e6e0-b4f3-4e8a-ac5f-5c001bde73e3",
+                  "links": [
+                    "0a4dd4da-9ea5-4161-a159-d1dd14ae87c8"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "1452a0da-92a0-4168-9119-0b4dc47c7883",
+                  "type": "default",
+                  "x": 1450,
+                  "y": 518,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "8580e6e0-b4f3-4e8a-ac5f-5c001bde73e3",
+                  "links": [
+                    "038589ce-0727-454a-9eef-248211ee29e9"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Wartface",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "dfb4f5c3-9d77-46e8-8979-43392020ae22"
+              ],
+              "portsOutOrder": [
+                "1452a0da-92a0-4168-9119-0b4dc47c7883"
+              ],
+              "text": "Yeah brown is nice."
+            },
+            "c78bd31f-6f1b-466d-8a43-197742eb516d": {
+              "id": "c78bd31f-6f1b-466d-8a43-197742eb516d",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1150,
+              "y": 600,
+              "ports": [
+                {
+                  "id": "ec7773f7-621b-4806-990b-b6e524f15c28",
+                  "type": "default",
+                  "x": 1137,
+                  "y": 628,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "c78bd31f-6f1b-466d-8a43-197742eb516d",
+                  "links": [
+                    "038589ce-0727-454a-9eef-248211ee29e9"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "4b090960-c6b2-4c9e-897f-45a8c64e7d1a",
+                  "type": "default",
+                  "x": 1450,
+                  "y": 628,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "c78bd31f-6f1b-466d-8a43-197742eb516d",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Bentnoze",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "ec7773f7-621b-4806-990b-b6e524f15c28"
+              ],
+              "portsOutOrder": [
+                "4b090960-c6b2-4c9e-897f-45a8c64e7d1a"
+              ],
+              "text": "Thanks human."
+            },
+            "afdc0eee-3a7a-4a40-8c9d-6855bc6f89dd": {
+              "id": "afdc0eee-3a7a-4a40-8c9d-6855bc6f89dd",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1700,
+              "y": 50,
+              "ports": [
+                {
+                  "id": "401aaada-c07e-4b60-900b-e69acfe74e39",
+                  "type": "default",
+                  "x": 1687,
+                  "y": 78,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "afdc0eee-3a7a-4a40-8c9d-6855bc6f89dd",
+                  "links": [
+                    "0cf07526-a655-4fcf-92a5-7b9dd8c6760d"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "5a96922b-f297-492f-aff0-b4524fb92e03",
+                  "type": "default",
+                  "x": 2000,
+                  "y": 78,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "afdc0eee-3a7a-4a40-8c9d-6855bc6f89dd",
+                  "links": [
+                    "877e83fe-0d86-4ba6-8780-2c2c0d85d761"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Bentnoze",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "401aaada-c07e-4b60-900b-e69acfe74e39"
+              ],
+              "portsOutOrder": [
+                "5a96922b-f297-492f-aff0-b4524fb92e03"
+              ],
+              "text": "Our soldiers need better weapons. We give them all\nwarhammers!"
+            },
+            "eb139100-0980-44ae-bb34-e063b98a2330": {
+              "id": "eb139100-0980-44ae-bb34-e063b98a2330",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1700,
+              "y": 160,
+              "ports": [
+                {
+                  "id": "dcd66e24-871a-402b-9a59-d291a3a11685",
+                  "type": "default",
+                  "x": 1687,
+                  "y": 188,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "eb139100-0980-44ae-bb34-e063b98a2330",
+                  "links": [
+                    "877e83fe-0d86-4ba6-8780-2c2c0d85d761"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "88a0881c-df85-4ffa-b5db-e8a559c846f4",
+                  "type": "default",
+                  "x": 2000,
+                  "y": 188,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "eb139100-0980-44ae-bb34-e063b98a2330",
+                  "links": [
+                    "fffccd5a-0212-4d86-a5ac-1ea32ea5cacd"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Wartface",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "dcd66e24-871a-402b-9a59-d291a3a11685"
+              ],
+              "portsOutOrder": [
+                "88a0881c-df85-4ffa-b5db-e8a559c846f4"
+              ],
+              "text": "No no give them battleaxes!"
+            },
+            "b2b047d2-f11d-464d-a9ac-07188a38d214": {
+              "id": "b2b047d2-f11d-464d-a9ac-07188a38d214",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1700,
+              "y": 270,
+              "ports": [
+                {
+                  "id": "729d3535-9ca7-4039-9149-c0353144f0a8",
+                  "type": "default",
+                  "x": 1687,
+                  "y": 298,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "b2b047d2-f11d-464d-a9ac-07188a38d214",
+                  "links": [
+                    "fffccd5a-0212-4d86-a5ac-1ea32ea5cacd"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "2751b7b6-1970-47e0-8df6-5c62ca26ae01",
+                  "type": "default",
+                  "x": 2000,
+                  "y": 298,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "b2b047d2-f11d-464d-a9ac-07188a38d214",
+                  "links": [
+                    "678d5a65-4785-478b-bf51-d6d519faedc2"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Bentnoze",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "729d3535-9ca7-4039-9149-c0353144f0a8"
+              ],
+              "portsOutOrder": [
+                "2751b7b6-1970-47e0-8df6-5c62ca26ae01"
+              ],
+              "text": "Axes stupid! They things you cut wood with!"
+            },
+            "ee542a11-aa99-4183-9ea8-c9d2a4decc19": {
+              "id": "ee542a11-aa99-4183-9ea8-c9d2a4decc19",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1700,
+              "y": 380,
+              "ports": [
+                {
+                  "id": "0f2e0895-9316-4f7a-875a-563302167178",
+                  "type": "default",
+                  "x": 1687,
+                  "y": 408,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "ee542a11-aa99-4183-9ea8-c9d2a4decc19",
+                  "links": [
+                    "678d5a65-4785-478b-bf51-d6d519faedc2"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "03b3a55b-a44d-4f53-82c6-5d6958eda666",
+                  "type": "default",
+                  "x": 2000,
+                  "y": 408,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "ee542a11-aa99-4183-9ea8-c9d2a4decc19",
+                  "links": [
+                    "9df54d91-f3de-433b-b0fb-03f73a3e9012"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Wartface",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "0f2e0895-9316-4f7a-875a-563302167178"
+              ],
+              "portsOutOrder": [
+                "03b3a55b-a44d-4f53-82c6-5d6958eda666"
+              ],
+              "text": "But hammers things you put nails in wood with! At\nleast axes sharp!"
+            },
+            "5e39ba47-16e1-466a-b7b9-158db1887f06": {
+              "id": "5e39ba47-16e1-466a-b7b9-158db1887f06",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1700,
+              "y": 490,
+              "ports": [
+                {
+                  "id": "fd0f1b3a-e972-42ee-8fbf-80993a403f79",
+                  "type": "default",
+                  "x": 1687,
+                  "y": 518,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "5e39ba47-16e1-466a-b7b9-158db1887f06",
+                  "links": [
+                    "9df54d91-f3de-433b-b0fb-03f73a3e9012"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "7636f052-17e1-4ca1-a818-45ad93d18c1a",
+                  "type": "default",
+                  "x": 2000,
+                  "y": 518,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "5e39ba47-16e1-466a-b7b9-158db1887f06",
+                  "links": [
+                    "b2209362-5ea6-4ae2-8348-4dea4736402d"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Bentnoze",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "fd0f1b3a-e972-42ee-8fbf-80993a403f79"
+              ],
+              "portsOutOrder": [
+                "7636f052-17e1-4ca1-a818-45ad93d18c1a"
+              ],
+              "text": "You not need sharp when you have strong goblin\nswinging big lump of iron!"
+            },
+            "485a85ff-345d-4ba6-b111-656779ebed3f": {
+              "id": "485a85ff-345d-4ba6-b111-656779ebed3f",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1700,
+              "y": 600,
+              "ports": [
+                {
+                  "id": "c6dd7a59-08cf-4d45-93f7-2f3f6498d51c",
+                  "type": "default",
+                  "x": 1687,
+                  "y": 628,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "485a85ff-345d-4ba6-b111-656779ebed3f",
+                  "links": [
+                    "b2209362-5ea6-4ae2-8348-4dea4736402d"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "f75ae3ed-46b1-499f-82ae-91a564dbf9f3",
+                  "type": "default",
+                  "x": 2000,
+                  "y": 628,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "485a85ff-345d-4ba6-b111-656779ebed3f",
+                  "links": [
+                    "a0814ba0-956e-4206-a0ed-d580437e911c"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "<player>",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "c6dd7a59-08cf-4d45-93f7-2f3f6498d51c"
+              ],
+              "portsOutOrder": [
+                "f75ae3ed-46b1-499f-82ae-91a564dbf9f3"
+              ],
+              "text": "Do you want me to..."
+            },
+            "ecc9d8d3-16f1-4ce6-b8e9-3e750e3fac93": {
+              "id": "ecc9d8d3-16f1-4ce6-b8e9-3e750e3fac93",
+              "type": "dialogue",
+              "selected": false,
+              "x": 1700,
+              "y": 710,
+              "ports": [
+                {
+                  "id": "92fb1ffe-c030-4f9e-bd2f-bbf91da641a4",
+                  "type": "default",
+                  "x": 1687,
+                  "y": 738,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "ecc9d8d3-16f1-4ce6-b8e9-3e750e3fac93",
+                  "links": [
+                    "a0814ba0-956e-4206-a0ed-d580437e911c"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "d7f1750d-c618-43f7-925b-d1922fd10ac3",
+                  "type": "default",
+                  "x": 2000,
+                  "y": 738,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "ecc9d8d3-16f1-4ce6-b8e9-3e750e3fac93",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Wartface",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "92fb1ffe-c030-4f9e-bd2f-bbf91da641a4"
+              ],
+              "portsOutOrder": [
+                "d7f1750d-c618-43f7-925b-d1922fd10ac3"
+              ],
+              "text": "Shut up human, we sort this one out ourselves!"
+            },
+            "a47dd9a5-ab34-4d6a-bdf5-6601795cc0e5": {
+              "id": "a47dd9a5-ab34-4d6a-bdf5-6601795cc0e5",
+              "type": "dialogue",
+              "selected": false,
+              "x": 2250,
+              "y": 50,
+              "ports": [
+                {
+                  "id": "cf6115a2-9aca-4c5c-b7e5-119d3fca38ff",
+                  "type": "default",
+                  "x": 2237,
+                  "y": 78,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "a47dd9a5-ab34-4d6a-bdf5-6601795cc0e5",
+                  "links": [
+                    "8a92d484-ef0a-4b32-8d0c-d2bc51d00339"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "26662d3c-2963-49ea-8935-83a5856090c3",
+                  "type": "default",
+                  "x": 2550,
+                  "y": 78,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "a47dd9a5-ab34-4d6a-bdf5-6601795cc0e5",
+                  "links": [
+                    "aea8e42e-c1f4-4b14-866c-23a155174c73"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Wartface",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "cf6115a2-9aca-4c5c-b7e5-119d3fca38ff"
+              ],
+              "portsOutOrder": [
+                "26662d3c-2963-49ea-8935-83a5856090c3"
+              ],
+              "text": "Me tell Mudknuckles make worm stew for dinner."
+            },
+            "4b678266-f68d-485c-b0be-6c64b151834c": {
+              "id": "4b678266-f68d-485c-b0be-6c64b151834c",
+              "type": "dialogue",
+              "selected": false,
+              "x": 2250,
+              "y": 160,
+              "ports": [
+                {
+                  "id": "257050bc-ca10-4511-8724-9e5043d5d9d5",
+                  "type": "default",
+                  "x": 2237,
+                  "y": 188,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "4b678266-f68d-485c-b0be-6c64b151834c",
+                  "links": [
+                    "aea8e42e-c1f4-4b14-866c-23a155174c73"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "a996a2b0-7c90-4b63-9146-a3501d6d8800",
+                  "type": "default",
+                  "x": 2550,
+                  "y": 188,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "4b678266-f68d-485c-b0be-6c64b151834c",
+                  "links": [
+                    "81b4d29c-ce68-438c-a960-df5365e169b1"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Bentnoze",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "257050bc-ca10-4511-8724-9e5043d5d9d5"
+              ],
+              "portsOutOrder": [
+                "a996a2b0-7c90-4b63-9146-a3501d6d8800"
+              ],
+              "text": "Me not like worm stew! Tell him make beetle pie!"
+            },
+            "70c3725d-99ed-48cd-b8a5-4a8b89704c2a": {
+              "id": "70c3725d-99ed-48cd-b8a5-4a8b89704c2a",
+              "type": "dialogue",
+              "selected": false,
+              "x": 2250,
+              "y": 270,
+              "ports": [
+                {
+                  "id": "3f61233a-ada0-45a6-88f0-68fa39fc0fe8",
+                  "type": "default",
+                  "x": 2237,
+                  "y": 298,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "70c3725d-99ed-48cd-b8a5-4a8b89704c2a",
+                  "links": [
+                    "81b4d29c-ce68-438c-a960-df5365e169b1"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "d65ba3e6-4978-4db8-8310-f226e3a0b022",
+                  "type": "default",
+                  "x": 2550,
+                  "y": 298,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "70c3725d-99ed-48cd-b8a5-4a8b89704c2a",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Wartface",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "3f61233a-ada0-45a6-88f0-68fa39fc0fe8"
+              ],
+              "portsOutOrder": [
+                "d65ba3e6-4978-4db8-8310-f226e3a0b022"
+              ],
+              "text": "Beetle pie give you wind! You smell bad enough\nalready!"
+            },
+            "7737f6e9-b8f3-4986-8d72-08b178c40f2d": {
+              "id": "7737f6e9-b8f3-4986-8d72-08b178c40f2d",
+              "type": "dialogue",
+              "selected": false,
+              "x": 2800,
+              "y": 50,
+              "ports": [
+                {
+                  "id": "47e3cf84-8428-49cd-89f1-6d200bfb1a08",
+                  "type": "default",
+                  "x": 2787,
+                  "y": 78,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "7737f6e9-b8f3-4986-8d72-08b178c40f2d",
+                  "links": [
+                    "b3a43334-2356-4bd0-9e29-6ce922502f01"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "b63f1560-f116-4095-b5be-bcc2227c919d",
+                  "type": "default",
+                  "x": 3100,
+                  "y": 78,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "7737f6e9-b8f3-4986-8d72-08b178c40f2d",
+                  "links": [
+                    "b88f021b-ebed-4cf1-abba-ebe61a15da74"
+                  ],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Wartface",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "47e3cf84-8428-49cd-89f1-6d200bfb1a08"
+              ],
+              "portsOutOrder": [
+                "b63f1560-f116-4095-b5be-bcc2227c919d"
+              ],
+              "text": "Now you've solved our argument, we gotta think of\nsomething else to do."
+            },
+            "a378ca39-a204-4341-8341-7b16544c1149": {
+              "id": "a378ca39-a204-4341-8341-7b16544c1149",
+              "type": "dialogue",
+              "selected": false,
+              "x": 2800,
+              "y": 160,
+              "ports": [
+                {
+                  "id": "90524742-d536-4464-8dec-6f4412081578",
+                  "type": "default",
+                  "x": 2787,
+                  "y": 188,
+                  "name": "in-1797800000000 ",
+                  "alignment": "left",
+                  "parentNode": "a378ca39-a204-4341-8341-7b16544c1149",
+                  "links": [
+                    "b88f021b-ebed-4cf1-abba-ebe61a15da74"
+                  ],
+                  "in": true,
+                  "label": "❯"
+                },
+                {
+                  "id": "0089473f-84a8-4ce4-b8b3-0f1581f7b869",
+                  "type": "default",
+                  "x": 3100,
+                  "y": 188,
+                  "name": "out-1797800000000",
+                  "alignment": "right",
+                  "parentNode": "a378ca39-a204-4341-8341-7b16544c1149",
+                  "links": [],
+                  "in": false,
+                  "label": "❯"
+                }
+              ],
+              "title": "General Bentnoze",
+              "color": "#dd341ee6",
+              "portsInOrder": [
+                "90524742-d536-4464-8dec-6f4412081578"
+              ],
+              "portsOutOrder": [
+                "0089473f-84a8-4ce4-b8b3-0f1581f7b869"
+              ],
+              "text": "Yep, we bored now."
+            }
+          }
+        }
+      ]
+    }
+  }
 }
