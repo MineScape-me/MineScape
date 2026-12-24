@@ -72,7 +72,6 @@
           ],
           "locations": [
             "-1145.35, 66.00, -236.84, -45.00, 0.00",
-            "671.50, 67.00, -186.50, 135.00, 0.00",
             "180.75, 63.00, 91.05, 53.13, 0.00"
           ],
           "traits": [
@@ -106,7 +105,73 @@
             ]
           },
           "entityType": "PLAYER",
-          "equipment": {}
+          "equipment": {
+            "HAND": "GARDENING_TROWEL"
+          }
+        },
+        "60bcc1fb-7895-48a7-b458-a21d6118d1a3": {
+          "id": "60bcc1fb-7895-48a7-b458-a21d6118d1a3",
+          "type": "npc",
+          "selected": false,
+          "x": 137,
+          "y": 185,
+          "ports": [
+            {
+              "id": "da019839-35ad-4d4e-b7b6-b66a084580c6",
+              "type": "default",
+              "x": 440.234375,
+              "y": 213,
+              "name": "out-1798000000003",
+              "alignment": "right",
+              "parentNode": "60bcc1fb-7895-48a7-b458-a21d6118d1a3",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&aMaster Farmer",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "da019839-35ad-4d4e-b7b6-b66a084580c6"
+          ],
+          "locations": [
+            "671.50, 67.00, -186.50, 135.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "FARMER"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "thievingtrait",
+              "args": {
+                "thievingTableID": "MASTER_FARMER"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "HAND": "SPADE"
+          }
         }
       }
     }
