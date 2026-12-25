@@ -1,0 +1,127 @@
+{
+  "id": "46c92061-4619-5f02-8f5c-62e6716a1bf3",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "d42e1126-2b5b-55c9-8369-d1ffefe3291f",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "9b959088-d002-5171-9500-0224307d85b1": {
+          "id": "9b959088-d002-5171-9500-0224307d85b1",
+          "type": "default",
+          "selected": false,
+          "source": "5ee4f44b-4a52-5979-83e0-8012513124ca",
+          "sourcePort": "3dd80c29-392a-5749-b1c7-8c2742dbe2c5",
+          "target": "375c83dd-807a-5b55-bbb4-de18e5a8d35e",
+          "targetPort": "e2c50234-edbd-5d8d-aeaf-ee4429cc812f",
+          "points": [
+            {
+              "id": "b2c3d39c-4615-53a9-b1ad-470680e24aaa",
+              "type": "point",
+              "x": 520,
+              "y": 81
+            },
+            {
+              "id": "1d40ed3c-cfeb-55fa-a62d-6a227c310bf1",
+              "type": "point",
+              "x": 587,
+              "y": 191
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "ab136c2a-e724-5430-8a9a-aff1ecc4b568",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "5ee4f44b-4a52-5979-83e0-8012513124ca": {
+          "id": "5ee4f44b-4a52-5979-83e0-8012513124ca",
+          "type": "start",
+          "selected": false,
+          "x": 100,
+          "y": 50,
+          "ports": [
+            {
+              "id": "3dd80c29-392a-5749-b1c7-8c2742dbe2c5",
+              "type": "default",
+              "x": 520,
+              "y": 81,
+              "name": "out-1798300000001",
+              "alignment": "right",
+              "parentNode": "5ee4f44b-4a52-5979-83e0-8012513124ca",
+              "links": [
+                "9b959088-d002-5171-9500-0224307d85b1"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "3dd80c29-392a-5749-b1c7-8c2742dbe2c5"
+          ]
+        },
+        "375c83dd-807a-5b55-bbb4-de18e5a8d35e": {
+          "id": "375c83dd-807a-5b55-bbb4-de18e5a8d35e",
+          "type": "dialogue",
+          "selected": false,
+          "x": 600,
+          "y": 160,
+          "ports": [
+            {
+              "id": "e2c50234-edbd-5d8d-aeaf-ee4429cc812f",
+              "type": "default",
+              "x": 587,
+              "y": 191,
+              "name": "in-1798300000002 ",
+              "alignment": "left",
+              "parentNode": "375c83dd-807a-5b55-bbb4-de18e5a8d35e",
+              "links": [
+                "9b959088-d002-5171-9500-0224307d85b1"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "2e2a8b32-851f-5f38-a7e4-c1a427d8475b",
+              "type": "default",
+              "x": 1020,
+              "y": 191,
+              "name": "out-1798300000003",
+              "alignment": "right",
+              "parentNode": "375c83dd-807a-5b55-bbb4-de18e5a8d35e",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Shantay Guard",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "e2c50234-edbd-5d8d-aeaf-ee4429cc812f"
+          ],
+          "portsOutOrder": [
+            "2e2a8b32-851f-5f38-a7e4-c1a427d8475b"
+          ],
+          "text": "Go talk to Shantay. I'm on duty and I don't have\ntime to talk to the likes of you!"
+        }
+      }
+    }
+  ],
+  "trees": {}
+}
