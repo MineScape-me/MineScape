@@ -1327,6 +1327,34 @@
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
         },
+        "1b95582a-c3ad-5568-abcd-90e8fcaf7a3a": {
+          "id": "1b95582a-c3ad-5568-abcd-90e8fcaf7a3a",
+          "type": "default",
+          "selected": false,
+          "source": "b9690d75-4bc8-50fe-b95e-c91f58a07d0f",
+          "sourcePort": "2fa5486e-60bd-5b1c-8a93-1aaec955adb1",
+          "target": "0610625f-7561-5ddb-b0a7-bba50b91a1f5",
+          "targetPort": "54da1688-2995-5b55-a450-9e315435fa79",
+          "points": [
+            {
+              "id": "444a408c-0fad-5961-aadf-77c32fcebe1e",
+              "type": "point",
+              "x": 1020,
+              "y": 4371
+            },
+            {
+              "id": "b5fa79b9-ff6e-5177-882b-558302c552b2",
+              "type": "point",
+              "x": 587,
+              "y": 8881
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
         "856e92a8-6a7b-5a77-bb3c-89d8a12c831d": {
           "id": "856e92a8-6a7b-5a77-bb3c-89d8a12c831d",
           "type": "default",
@@ -4801,7 +4829,9 @@
               "name": "out-1798300000090",
               "alignment": "right",
               "parentNode": "b9690d75-4bc8-50fe-b95e-c91f58a07d0f",
-              "links": [],
+              "links": [
+                "1b95582a-c3ad-5568-abcd-90e8fcaf7a3a"
+              ],
               "in": false,
               "label": "❯"
             }
@@ -7111,6 +7141,59 @@
             "args": [
               [
                 "This door is locked."
+              ]
+            ]
+          }
+        },
+        "0610625f-7561-5ddb-b0a7-bba50b91a1f5": {
+          "id": "0610625f-7561-5ddb-b0a7-bba50b91a1f5",
+          "type": "action",
+          "selected": false,
+          "x": 600,
+          "y": 8850,
+          "ports": [
+            {
+              "id": "54da1688-2995-5b55-a450-9e315435fa79",
+              "type": "default",
+              "x": 587,
+              "y": 8881,
+              "name": "in-1798300000180 ",
+              "alignment": "left",
+              "parentNode": "0610625f-7561-5ddb-b0a7-bba50b91a1f5",
+              "links": [
+                "1b95582a-c3ad-5568-abcd-90e8fcaf7a3a"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "4f60520d-11fd-5c00-8e26-782782fad6db",
+              "type": "default",
+              "x": 1020,
+              "y": 8881,
+              "name": "out-1798300000181",
+              "alignment": "right",
+              "parentNode": "0610625f-7561-5ddb-b0a7-bba50b91a1f5",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "54da1688-2995-5b55-a450-9e315435fa79"
+          ],
+          "portsOutOrder": [
+            "4f60520d-11fd-5c00-8e26-782782fad6db"
+          ],
+          "actions": {
+            "actions": [
+              "message"
+            ],
+            "args": [
+              [
+                "You need to be a member to buy a Shantay Pass."
               ]
             ]
           }
