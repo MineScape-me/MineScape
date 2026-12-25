@@ -1,0 +1,210 @@
+{
+  "id": "758c2439-d5d1-5686-b031-77a9345ffdf4",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "be7b20d7-29ef-5024-abee-ff00a6553377",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "4b37805f-a42d-50f7-b50d-45416de7d3ad": {
+          "id": "4b37805f-a42d-50f7-b50d-45416de7d3ad",
+          "type": "default",
+          "selected": false,
+          "source": "39e6b7b9-b781-505f-af4e-834359f37f97",
+          "sourcePort": "938b8ea7-5347-55ee-8c3e-188057372106",
+          "target": "78488041-f950-5709-9ae5-8f61a74e2d72",
+          "targetPort": "2d03243e-1942-5900-aa1e-f4a5c018060d",
+          "points": [
+            {
+              "id": "d48282cf-1140-5a19-9ad6-1c15809d764f",
+              "type": "point",
+              "x": 483,
+              "y": 88
+            },
+            {
+              "id": "e18001fd-d02b-5a7f-b4f9-b5d005ab09bb",
+              "type": "point",
+              "x": 387,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "87368de6-bb74-5206-9c4f-c9c1a7693c19": {
+          "id": "87368de6-bb74-5206-9c4f-c9c1a7693c19",
+          "type": "default",
+          "selected": false,
+          "source": "78488041-f950-5709-9ae5-8f61a74e2d72",
+          "sourcePort": "9b057f6a-6dba-5a6a-b8b3-f446ab08e7c5",
+          "target": "8968b3ef-ece3-5321-9db4-9d9d2e271fdd",
+          "targetPort": "5c8763a7-4031-561d-aafa-a4230712d03c",
+          "points": [
+            {
+              "id": "36e026dc-5e97-569e-a402-e1ad43d7b193",
+              "type": "point",
+              "x": 833,
+              "y": 88
+            },
+            {
+              "id": "c5fcb1f8-c15d-5c10-9481-050e0a5e8939",
+              "type": "point",
+              "x": 887,
+              "y": 88
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "0a5ad7f1-4d2b-50bb-b6ac-7825f1407f17",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "39e6b7b9-b781-505f-af4e-834359f37f97": {
+          "id": "39e6b7b9-b781-505f-af4e-834359f37f97",
+          "type": "start",
+          "selected": false,
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "938b8ea7-5347-55ee-8c3e-188057372106",
+              "type": "default",
+              "x": 50,
+              "y": 50,
+              "name": "out-1798200000001",
+              "alignment": "right",
+              "parentNode": "39e6b7b9-b781-505f-af4e-834359f37f97",
+              "links": [
+                "4b37805f-a42d-50f7-b50d-45416de7d3ad"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "938b8ea7-5347-55ee-8c3e-188057372106"
+          ]
+        },
+        "78488041-f950-5709-9ae5-8f61a74e2d72": {
+          "id": "78488041-f950-5709-9ae5-8f61a74e2d72",
+          "type": "dialogue",
+          "selected": false,
+          "x": 400,
+          "y": 50,
+          "ports": [
+            {
+              "id": "2d03243e-1942-5900-aa1e-f4a5c018060d",
+              "type": "default",
+              "x": 400,
+              "y": 50,
+              "name": "in-1798200000002 ",
+              "alignment": "left",
+              "parentNode": "78488041-f950-5709-9ae5-8f61a74e2d72",
+              "links": [
+                "4b37805f-a42d-50f7-b50d-45416de7d3ad"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "9b057f6a-6dba-5a6a-b8b3-f446ab08e7c5",
+              "type": "default",
+              "x": 400,
+              "y": 50,
+              "name": "out-1798200000003",
+              "alignment": "right",
+              "parentNode": "78488041-f950-5709-9ae5-8f61a74e2d72",
+              "links": [
+                "87368de6-bb74-5206-9c4f-c9c1a7693c19"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "2d03243e-1942-5900-aa1e-f4a5c018060d"
+          ],
+          "portsOutOrder": [
+            "9b057f6a-6dba-5a6a-b8b3-f446ab08e7c5"
+          ],
+          "text": "Who's a good doggy!"
+        },
+        "8968b3ef-ece3-5321-9db4-9d9d2e271fdd": {
+          "id": "8968b3ef-ece3-5321-9db4-9d9d2e271fdd",
+          "type": "action",
+          "selected": false,
+          "x": 900,
+          "y": 50,
+          "ports": [
+            {
+              "id": "5c8763a7-4031-561d-aafa-a4230712d03c",
+              "type": "default",
+              "x": 900,
+              "y": 50,
+              "name": "in-1798200000004 ",
+              "alignment": "left",
+              "parentNode": "8968b3ef-ece3-5321-9db4-9d9d2e271fdd",
+              "links": [
+                "87368de6-bb74-5206-9c4f-c9c1a7693c19"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "b4182d2f-99e5-5e09-ae74-2ddfa471ba25",
+              "type": "default",
+              "x": 900,
+              "y": 50,
+              "name": "out-1798200000005",
+              "alignment": "right",
+              "parentNode": "8968b3ef-ece3-5321-9db4-9d9d2e271fdd",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "5c8763a7-4031-561d-aafa-a4230712d03c"
+          ],
+          "portsOutOrder": [
+            "b4182d2f-99e5-5e09-ae74-2ddfa471ba25"
+          ],
+          "actions": {
+            "actions": [
+              "message"
+            ],
+            "args": [
+              [
+                "The dog licks your hands while you stroke him."
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "trees": {}
+}
