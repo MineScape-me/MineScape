@@ -605,8 +605,8 @@
           "selected": false,
           "source": "04b09c3e-53ec-42ed-85a4-ba99829d1209",
           "sourcePort": "239da202-913c-446c-bca1-f2f89b26d13c",
-          "target": "77c9b217-7830-435c-bd45-1d2b12b2b387",
-          "targetPort": "17cd9b5f-d431-4f86-8481-f8ba833c71ba",
+          "target": "6cb907a4-00ac-4e5f-8d8e-86643f0f2b97",
+          "targetPort": "4a71d367-dbf2-410a-9f6d-6c1564150c4c",
           "points": [
             {
               "id": "5e0bec05-c3fc-4d21-8ea8-944a7083f950",
@@ -618,7 +618,7 @@
               "id": "77330bc6-8eb8-4679-980e-f53b43a40693",
               "type": "point",
               "x": 587,
-              "y": 1551
+              "y": 1831
             }
           ],
           "labels": [],
@@ -703,6 +703,62 @@
               "type": "point",
               "x": 587,
               "y": 1761
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "79f53427-879e-4466-a3d1-907f26c4d73d": {
+          "id": "79f53427-879e-4466-a3d1-907f26c4d73d",
+          "type": "default",
+          "selected": false,
+          "source": "6cb907a4-00ac-4e5f-8d8e-86643f0f2b97",
+          "sourcePort": "95032a3a-1c32-4b2d-b9ef-144184845985",
+          "target": "a952815f-81d3-4d0b-9a80-6056a0b4d9dc",
+          "targetPort": "6e6f3ba0-4969-4460-8874-54c4dbc52808",
+          "points": [
+            {
+              "id": "01cc7efd-2057-4699-b8f1-1b3161f3ad42",
+              "type": "point",
+              "x": 1033,
+              "y": 1831
+            },
+            {
+              "id": "70e03f5e-7da9-4162-a9cf-4fecdf7e6ec0",
+              "type": "point",
+              "x": 587,
+              "y": 1901
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "9e5c57e6-5539-428b-a70f-0a42b3333078": {
+          "id": "9e5c57e6-5539-428b-a70f-0a42b3333078",
+          "type": "default",
+          "selected": false,
+          "source": "a952815f-81d3-4d0b-9a80-6056a0b4d9dc",
+          "sourcePort": "61bcd53f-2c31-4edb-987c-80c9c45df3bd",
+          "target": "77c9b217-7830-435c-bd45-1d2b12b2b387",
+          "targetPort": "17cd9b5f-d431-4f86-8481-f8ba833c71ba",
+          "points": [
+            {
+              "id": "3d4a104c-b075-4815-846c-4b3e7fda9804",
+              "type": "point",
+              "x": 1033,
+              "y": 1901
+            },
+            {
+              "id": "910ce4bd-d8d3-4466-bb62-a3370bf50be1",
+              "type": "point",
+              "x": 587,
+              "y": 1551
             }
           ],
           "labels": [],
@@ -1927,7 +1983,7 @@
               "alignment": "left",
               "parentNode": "77c9b217-7830-435c-bd45-1d2b12b2b387",
               "links": [
-                "0f09af84-8c8d-4d2e-b8d0-8456154fd28e"
+                "9e5c57e6-5539-428b-a70f-0a42b3333078"
               ],
               "in": true,
               "label": "❯"
@@ -2108,6 +2164,98 @@
               ]
             ]
           }
+        },
+        "6cb907a4-00ac-4e5f-8d8e-86643f0f2b97": {
+          "id": "6cb907a4-00ac-4e5f-8d8e-86643f0f2b97",
+          "type": "dialogue",
+          "selected": false,
+          "x": 600,
+          "y": 1800,
+          "ports": [
+            {
+              "id": "4a71d367-dbf2-410a-9f6d-6c1564150c4c",
+              "type": "default",
+              "x": 587,
+              "y": 1831,
+              "name": "in-1797910000056 ",
+              "alignment": "left",
+              "parentNode": "6cb907a4-00ac-4e5f-8d8e-86643f0f2b97",
+              "links": [
+                "0f09af84-8c8d-4d2e-b8d0-8456154fd28e"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "95032a3a-1c32-4b2d-b9ef-144184845985",
+              "type": "default",
+              "x": 1033,
+              "y": 1831,
+              "name": "out-1797910000057",
+              "alignment": "right",
+              "parentNode": "6cb907a4-00ac-4e5f-8d8e-86643f0f2b97",
+              "links": [
+                "79f53427-879e-4466-a3d1-907f26c4d73d"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "4a71d367-dbf2-410a-9f6d-6c1564150c4c"
+          ],
+          "portsOutOrder": [
+            "95032a3a-1c32-4b2d-b9ef-144184845985"
+          ],
+          "text": "I'd like to access my bank, please."
+        },
+        "a952815f-81d3-4d0b-9a80-6056a0b4d9dc": {
+          "id": "a952815f-81d3-4d0b-9a80-6056a0b4d9dc",
+          "type": "dialogue",
+          "selected": false,
+          "x": 600,
+          "y": 1870,
+          "ports": [
+            {
+              "id": "6e6f3ba0-4969-4460-8874-54c4dbc52808",
+              "type": "default",
+              "x": 587,
+              "y": 1901,
+              "name": "in-1797910000058 ",
+              "alignment": "left",
+              "parentNode": "a952815f-81d3-4d0b-9a80-6056a0b4d9dc",
+              "links": [
+                "79f53427-879e-4466-a3d1-907f26c4d73d"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "61bcd53f-2c31-4edb-987c-80c9c45df3bd",
+              "type": "default",
+              "x": 1033,
+              "y": 1901,
+              "name": "out-1797910000059",
+              "alignment": "right",
+              "parentNode": "a952815f-81d3-4d0b-9a80-6056a0b4d9dc",
+              "links": [
+                "9e5c57e6-5539-428b-a70f-0a42b3333078"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Fadli",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "6e6f3ba0-4969-4460-8874-54c4dbc52808"
+          ],
+          "portsOutOrder": [
+            "61bcd53f-2c31-4edb-987c-80c9c45df3bd"
+          ],
+          "text": "Sure."
         }
       }
     }
