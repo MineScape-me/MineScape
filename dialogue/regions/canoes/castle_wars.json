@@ -1,0 +1,271 @@
+{
+  "id": "7140a698-ff59-5ddc-84c0-4182e3c27d54",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "a45f4752-f62b-5580-b6ba-133179ddbfed",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "9745851e-cd3f-5017-9d28-a22255875e4d": {
+          "id": "9745851e-cd3f-5017-9d28-a22255875e4d",
+          "type": "default",
+          "selected": false,
+          "source": "923e4c83-85ca-58a1-96b8-7430b0b9af1d",
+          "sourcePort": "325b36d4-1fa0-5fe0-9200-332ec2029f4e",
+          "target": "3da7ea33-4b59-5689-97a2-4a723cf92003",
+          "targetPort": "160390e9-9fc8-5cce-87a0-30435ef9f152",
+          "points": [
+            {
+              "id": "95342538-f731-5754-ace1-d5b8f47304e0",
+              "type": "point",
+              "x": 125.796875,
+              "y": 57
+            },
+            {
+              "id": "06e668ba-46f9-59fa-aa0d-4c060422fa6e",
+              "type": "point",
+              "x": 387,
+              "y": 57
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "504e4fa8-35b0-5e20-9bec-facb29320d72",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "923e4c83-85ca-58a1-96b8-7430b0b9af1d": {
+          "id": "923e4c83-85ca-58a1-96b8-7430b0b9af1d",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "325b36d4-1fa0-5fe0-9200-332ec2029f4e",
+              "type": "default",
+              "x": 125.796875,
+              "y": 57,
+              "name": "out-1798272000000",
+              "alignment": "right",
+              "parentNode": "923e4c83-85ca-58a1-96b8-7430b0b9af1d",
+              "links": [
+                "9745851e-cd3f-5017-9d28-a22255875e4d"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "325b36d4-1fa0-5fe0-9200-332ec2029f4e"
+          ],
+          "selected": false
+        },
+        "3da7ea33-4b59-5689-97a2-4a723cf92003": {
+          "id": "3da7ea33-4b59-5689-97a2-4a723cf92003",
+          "type": "action",
+          "selected": false,
+          "x": 400,
+          "y": 26,
+          "ports": [
+            {
+              "id": "160390e9-9fc8-5cce-87a0-30435ef9f152",
+              "type": "default",
+              "x": 387,
+              "y": 57,
+              "name": "in-1798272000001 ",
+              "alignment": "left",
+              "parentNode": "3da7ea33-4b59-5689-97a2-4a723cf92003",
+              "links": [
+                "9745851e-cd3f-5017-9d28-a22255875e4d"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "b3d965e3-6150-525f-ac32-23706abc8ee5",
+              "type": "default",
+              "x": 760,
+              "y": 57,
+              "name": "out-1798272000001",
+              "alignment": "right",
+              "parentNode": "3da7ea33-4b59-5689-97a2-4a723cf92003",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "160390e9-9fc8-5cce-87a0-30435ef9f152"
+          ],
+          "portsOutOrder": [
+            "b3d965e3-6150-525f-ac32-23706abc8ee5"
+          ],
+          "actions": {
+            "actions": [
+              "canoe"
+            ],
+            "args": [
+              [
+                "CASTLE_WARS",
+                "-1747.5, 62, 454.5, 90"
+              ]
+            ]
+          }
+        },
+        "9943b668-c51b-517a-bf58-13843b2cf00b": {
+          "id": "9943b668-c51b-517a-bf58-13843b2cf00b",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "88426c94-941c-5f13-82f2-84cbefb77942",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1798272000010",
+              "alignment": "right",
+              "parentNode": "9943b668-c51b-517a-bf58-13843b2cf00b",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "88426c94-941c-5f13-82f2-84cbefb77942"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1745, 63, 450, 0, 0",
+            "-1742, 73, 453, 0, 0"
+          ],
+          "notes": "Castle Wars canoe station: its tree",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "00635b00-c7f3-5ad4-869f-2db649f80087": {
+          "id": "00635b00-c7f3-5ad4-869f-2db649f80087",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 410,
+          "ports": [
+            {
+              "id": "5f4ea36e-ce1b-5c15-bd33-44ec29648f01",
+              "type": "default",
+              "x": 480,
+              "y": 441,
+              "name": "out-1798272000011",
+              "alignment": "right",
+              "parentNode": "00635b00-c7f3-5ad4-869f-2db649f80087",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "5f4ea36e-ce1b-5c15-bd33-44ec29648f01"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1750, 63, 450, 0, 0",
+            "-1745, 69, 452, 0, 0"
+          ],
+          "notes": "Castle Wars canoe station: the fallen log, its supports and the barriers round them, which a click meets first",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "c12aa8e2-628f-5373-9e0b-88c401880858": {
+          "id": "c12aa8e2-628f-5373-9e0b-88c401880858",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 660,
+          "ports": [
+            {
+              "id": "41c5ca7b-1e0b-513a-807a-d87495be9055",
+              "type": "default",
+              "x": 480,
+              "y": 691,
+              "name": "out-1798272000012",
+              "alignment": "right",
+              "parentNode": "c12aa8e2-628f-5373-9e0b-88c401880858",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "41c5ca7b-1e0b-513a-807a-d87495be9055"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1744, 62, 451, 0, 0",
+            "-1744, 62, 451, 0, 0"
+          ],
+          "notes": "Castle Wars canoe station: the tree's root in the ground",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

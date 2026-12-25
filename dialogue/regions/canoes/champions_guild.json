@@ -1,0 +1,226 @@
+{
+  "id": "23be8ea0-e609-556d-a2e8-a7317a5f2d4f",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "5316cae6-bf78-5271-a143-7016d4237035",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "bf0e57ba-c675-51b8-8769-2669e4bf2657": {
+          "id": "bf0e57ba-c675-51b8-8769-2669e4bf2657",
+          "type": "default",
+          "selected": false,
+          "source": "e22a4942-9008-5127-9c82-752fff6b6d79",
+          "sourcePort": "c94805a6-01a2-5854-ad2b-961ea70165e8",
+          "target": "2de1fa95-4fdf-52a8-a9ec-ed81cff091a2",
+          "targetPort": "f29dcb1d-aab1-5433-8f09-1caa72d13976",
+          "points": [
+            {
+              "id": "a709eeb2-1a1a-5b22-a02b-49bab46eaf8d",
+              "type": "point",
+              "x": 125.796875,
+              "y": 57
+            },
+            {
+              "id": "bca13a34-2955-5076-aedb-293025aee039",
+              "type": "point",
+              "x": 387,
+              "y": 57
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "3c1d69e6-231f-5d15-8138-68fb16b16bb7",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "e22a4942-9008-5127-9c82-752fff6b6d79": {
+          "id": "e22a4942-9008-5127-9c82-752fff6b6d79",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "c94805a6-01a2-5854-ad2b-961ea70165e8",
+              "type": "default",
+              "x": 125.796875,
+              "y": 57,
+              "name": "out-1798272000000",
+              "alignment": "right",
+              "parentNode": "e22a4942-9008-5127-9c82-752fff6b6d79",
+              "links": [
+                "bf0e57ba-c675-51b8-8769-2669e4bf2657"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "c94805a6-01a2-5854-ad2b-961ea70165e8"
+          ],
+          "selected": false
+        },
+        "2de1fa95-4fdf-52a8-a9ec-ed81cff091a2": {
+          "id": "2de1fa95-4fdf-52a8-a9ec-ed81cff091a2",
+          "type": "action",
+          "selected": false,
+          "x": 400,
+          "y": 26,
+          "ports": [
+            {
+              "id": "f29dcb1d-aab1-5433-8f09-1caa72d13976",
+              "type": "default",
+              "x": 387,
+              "y": 57,
+              "name": "in-1798272000001 ",
+              "alignment": "left",
+              "parentNode": "2de1fa95-4fdf-52a8-a9ec-ed81cff091a2",
+              "links": [
+                "bf0e57ba-c675-51b8-8769-2669e4bf2657"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "1deb956f-c7bb-5073-9811-62b5c8497dee",
+              "type": "default",
+              "x": 760,
+              "y": 57,
+              "name": "out-1798272000001",
+              "alignment": "right",
+              "parentNode": "2de1fa95-4fdf-52a8-a9ec-ed81cff091a2",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "f29dcb1d-aab1-5433-8f09-1caa72d13976"
+          ],
+          "portsOutOrder": [
+            "1deb956f-c7bb-5073-9811-62b5c8497dee"
+          ],
+          "actions": {
+            "actions": [
+              "canoe"
+            ],
+            "args": [
+              [
+                "CHAMPIONS_GUILD",
+                "556.5, 62, -172.5, 90"
+              ]
+            ]
+          }
+        },
+        "f1cd02da-77b1-5ea0-85a7-15bf00c4815d": {
+          "id": "f1cd02da-77b1-5ea0-85a7-15bf00c4815d",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "f579ff85-ca5c-5f2a-a172-de2825045343",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1798272000010",
+              "alignment": "right",
+              "parentNode": "f1cd02da-77b1-5ea0-85a7-15bf00c4815d",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "f579ff85-ca5c-5f2a-a172-de2825045343"
+          ],
+          "locationType": "area",
+          "locations": [
+            "559, 63, -179, 0, 0",
+            "562, 73, -176, 0, 0"
+          ],
+          "notes": "Champions' Guild canoe station: its tree",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "efaf729a-36ed-59bd-b25e-96acf3d42f7b": {
+          "id": "efaf729a-36ed-59bd-b25e-96acf3d42f7b",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 410,
+          "ports": [
+            {
+              "id": "4c300644-9088-5f8d-9436-5d8977ca2dac",
+              "type": "default",
+              "x": 480,
+              "y": 441,
+              "name": "out-1798272000011",
+              "alignment": "right",
+              "parentNode": "efaf729a-36ed-59bd-b25e-96acf3d42f7b",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "4c300644-9088-5f8d-9436-5d8977ca2dac"
+          ],
+          "locationType": "area",
+          "locations": [
+            "554, 63, -178, 0, 0",
+            "559, 69, -176, 0, 0"
+          ],
+          "notes": "Champions' Guild canoe station: the fallen log, its supports and the barriers round them, which a click meets first",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

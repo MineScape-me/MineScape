@@ -1,0 +1,271 @@
+{
+  "id": "0b28c695-061d-5ae7-9026-826e8f7364b4",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "d72a6ff6-c1dc-5741-86db-d338280b6157",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "8c8a406b-2755-526f-9504-0b9f0d537f3d": {
+          "id": "8c8a406b-2755-526f-9504-0b9f0d537f3d",
+          "type": "default",
+          "selected": false,
+          "source": "830f7b26-529e-52ce-839a-8958b0a410b9",
+          "sourcePort": "0a4bf224-fec6-504c-8167-c82ac9d28dff",
+          "target": "881fe93b-0fa5-53aa-8c28-4ff36bdb2092",
+          "targetPort": "b40668ca-759b-502d-96e1-5af960830f2b",
+          "points": [
+            {
+              "id": "9a26d565-3bd5-530f-9ba1-7969e9cbf950",
+              "type": "point",
+              "x": 125.796875,
+              "y": 57
+            },
+            {
+              "id": "f8c8d5b8-1d6b-5d18-8c38-ad5af2bfa074",
+              "type": "point",
+              "x": 387,
+              "y": 57
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "4caa4579-dc51-56a9-9d9e-9dc36b850d45",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "830f7b26-529e-52ce-839a-8958b0a410b9": {
+          "id": "830f7b26-529e-52ce-839a-8958b0a410b9",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "0a4bf224-fec6-504c-8167-c82ac9d28dff",
+              "type": "default",
+              "x": 125.796875,
+              "y": 57,
+              "name": "out-1798272000000",
+              "alignment": "right",
+              "parentNode": "830f7b26-529e-52ce-839a-8958b0a410b9",
+              "links": [
+                "8c8a406b-2755-526f-9504-0b9f0d537f3d"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "0a4bf224-fec6-504c-8167-c82ac9d28dff"
+          ],
+          "selected": false
+        },
+        "881fe93b-0fa5-53aa-8c28-4ff36bdb2092": {
+          "id": "881fe93b-0fa5-53aa-8c28-4ff36bdb2092",
+          "type": "action",
+          "selected": false,
+          "x": 400,
+          "y": 26,
+          "ports": [
+            {
+              "id": "b40668ca-759b-502d-96e1-5af960830f2b",
+              "type": "default",
+              "x": 387,
+              "y": 57,
+              "name": "in-1798272000001 ",
+              "alignment": "left",
+              "parentNode": "881fe93b-0fa5-53aa-8c28-4ff36bdb2092",
+              "links": [
+                "8c8a406b-2755-526f-9504-0b9f0d537f3d"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "ee099838-f8a4-53b0-a331-6ad4140eb684",
+              "type": "default",
+              "x": 760,
+              "y": 57,
+              "name": "out-1798272000001",
+              "alignment": "right",
+              "parentNode": "881fe93b-0fa5-53aa-8c28-4ff36bdb2092",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "b40668ca-759b-502d-96e1-5af960830f2b"
+          ],
+          "portsOutOrder": [
+            "ee099838-f8a4-53b0-a331-6ad4140eb684"
+          ],
+          "actions": {
+            "actions": [
+              "canoe"
+            ],
+            "args": [
+              [
+                "TREE_GNOME_VILLAGE",
+                "-1605.5, 62, 265.5, 90"
+              ]
+            ]
+          }
+        },
+        "e8e492c3-8a0b-5c95-8430-ec17b52d982e": {
+          "id": "e8e492c3-8a0b-5c95-8430-ec17b52d982e",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "08a050f2-5a0d-5c62-a470-9f2bbd9738e7",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1798272000010",
+              "alignment": "right",
+              "parentNode": "e8e492c3-8a0b-5c95-8430-ec17b52d982e",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "08a050f2-5a0d-5c62-a470-9f2bbd9738e7"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1612, 63, 267, 0, 0",
+            "-1609, 73, 270, 0, 0"
+          ],
+          "notes": "Tree Gnome Village canoe station: its tree",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "b958a1b2-9a28-5715-bc71-26117f67cfe0": {
+          "id": "b958a1b2-9a28-5715-bc71-26117f67cfe0",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 410,
+          "ports": [
+            {
+              "id": "f513f364-9484-5963-8a95-c57ca9f80142",
+              "type": "default",
+              "x": 480,
+              "y": 441,
+              "name": "out-1798272000011",
+              "alignment": "right",
+              "parentNode": "b958a1b2-9a28-5715-bc71-26117f67cfe0",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "f513f364-9484-5963-8a95-c57ca9f80142"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1609, 63, 268, 0, 0",
+            "-1604, 69, 270, 0, 0"
+          ],
+          "notes": "Tree Gnome Village canoe station: the fallen log, its supports and the barriers round them, which a click meets first",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "99ac8d26-d311-5e57-9829-233d3cfdc706": {
+          "id": "99ac8d26-d311-5e57-9829-233d3cfdc706",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 660,
+          "ports": [
+            {
+              "id": "9932e247-ef76-5150-b24c-ee7baf1a943d",
+              "type": "default",
+              "x": 480,
+              "y": 691,
+              "name": "out-1798272000012",
+              "alignment": "right",
+              "parentNode": "99ac8d26-d311-5e57-9829-233d3cfdc706",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9932e247-ef76-5150-b24c-ee7baf1a943d"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1610, 62, 269, 0, 0",
+            "-1610, 62, 269, 0, 0"
+          ],
+          "notes": "Tree Gnome Village canoe station: the tree's root in the ground",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

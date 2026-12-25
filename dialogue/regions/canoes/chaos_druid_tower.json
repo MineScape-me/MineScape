@@ -1,0 +1,271 @@
+{
+  "id": "05e74183-914e-5569-9740-add50e29858a",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "9e59db87-eb43-5ab4-9b5c-0284dc4374a7",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "878d0ae8-a676-56fb-8baa-187df9e5363c": {
+          "id": "878d0ae8-a676-56fb-8baa-187df9e5363c",
+          "type": "default",
+          "selected": false,
+          "source": "b850cb3c-f75a-598a-9f3d-ac3e51b56da6",
+          "sourcePort": "f66aff52-b00d-5bca-9baf-98dde96fe985",
+          "target": "fb82c67f-c6a5-5903-9dc9-c4014c07f10c",
+          "targetPort": "d0231c3a-801d-50fd-b3b5-f629f9d3a9dd",
+          "points": [
+            {
+              "id": "b05f4dd2-48c4-5857-8709-ef33d94d08f3",
+              "type": "point",
+              "x": 125.796875,
+              "y": 57
+            },
+            {
+              "id": "327a823d-2dc7-578c-8e1c-5e8f01e50e40",
+              "type": "point",
+              "x": 387,
+              "y": 57
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "237e60f9-80da-5eaf-9da5-317295e20bce",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "b850cb3c-f75a-598a-9f3d-ac3e51b56da6": {
+          "id": "b850cb3c-f75a-598a-9f3d-ac3e51b56da6",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "f66aff52-b00d-5bca-9baf-98dde96fe985",
+              "type": "default",
+              "x": 125.796875,
+              "y": 57,
+              "name": "out-1798272000000",
+              "alignment": "right",
+              "parentNode": "b850cb3c-f75a-598a-9f3d-ac3e51b56da6",
+              "links": [
+                "878d0ae8-a676-56fb-8baa-187df9e5363c"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "f66aff52-b00d-5bca-9baf-98dde96fe985"
+          ],
+          "selected": false
+        },
+        "fb82c67f-c6a5-5903-9dc9-c4014c07f10c": {
+          "id": "fb82c67f-c6a5-5903-9dc9-c4014c07f10c",
+          "type": "action",
+          "selected": false,
+          "x": 400,
+          "y": 26,
+          "ports": [
+            {
+              "id": "d0231c3a-801d-50fd-b3b5-f629f9d3a9dd",
+              "type": "default",
+              "x": 387,
+              "y": 57,
+              "name": "in-1798272000001 ",
+              "alignment": "left",
+              "parentNode": "fb82c67f-c6a5-5903-9dc9-c4014c07f10c",
+              "links": [
+                "878d0ae8-a676-56fb-8baa-187df9e5363c"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "19e2ed72-71af-5e9d-ac6c-df86cac7e3ec",
+              "type": "default",
+              "x": 760,
+              "y": 57,
+              "name": "out-1798272000001",
+              "alignment": "right",
+              "parentNode": "fb82c67f-c6a5-5903-9dc9-c4014c07f10c",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "d0231c3a-801d-50fd-b3b5-f629f9d3a9dd"
+          ],
+          "portsOutOrder": [
+            "19e2ed72-71af-5e9d-ac6c-df86cac7e3ec"
+          ],
+          "actions": {
+            "actions": [
+              "canoe"
+            ],
+            "args": [
+              [
+                "CHAOS_DRUID_TOWER",
+                "-1345.5, 63, -229.5, 90"
+              ]
+            ]
+          }
+        },
+        "f25eabd9-bb42-5b7d-acf6-32e70e841ce9": {
+          "id": "f25eabd9-bb42-5b7d-acf6-32e70e841ce9",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "fa395c11-6189-541b-ac27-b2d8f93870bb",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1798272000010",
+              "alignment": "right",
+              "parentNode": "f25eabd9-bb42-5b7d-acf6-32e70e841ce9",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "fa395c11-6189-541b-ac27-b2d8f93870bb"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1352, 68, -227, 0, 0",
+            "-1349, 78, -224, 0, 0"
+          ],
+          "notes": "Chaos Druid Tower canoe station: its tree",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "f56747a3-9629-5f91-8e8c-dfd1c83eb9a8": {
+          "id": "f56747a3-9629-5f91-8e8c-dfd1c83eb9a8",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 410,
+          "ports": [
+            {
+              "id": "400fdadd-989c-53b8-bd8d-0ce904f339fb",
+              "type": "default",
+              "x": 480,
+              "y": 441,
+              "name": "out-1798272000011",
+              "alignment": "right",
+              "parentNode": "f56747a3-9629-5f91-8e8c-dfd1c83eb9a8",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "400fdadd-989c-53b8-bd8d-0ce904f339fb"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1349, 68, -226, 0, 0",
+            "-1344, 74, -224, 0, 0"
+          ],
+          "notes": "Chaos Druid Tower canoe station: the fallen log, its supports and the barriers round them, which a click meets first",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "399da217-eec8-53ac-86aa-4330cf06eab6": {
+          "id": "399da217-eec8-53ac-86aa-4330cf06eab6",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 660,
+          "ports": [
+            {
+              "id": "4ba4dc4b-2133-52f2-ac29-ddebaad5e150",
+              "type": "default",
+              "x": 480,
+              "y": 691,
+              "name": "out-1798272000012",
+              "alignment": "right",
+              "parentNode": "399da217-eec8-53ac-86aa-4330cf06eab6",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "4ba4dc4b-2133-52f2-ac29-ddebaad5e150"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1350, 67, -225, 0, 0",
+            "-1350, 67, -225, 0, 0"
+          ],
+          "notes": "Chaos Druid Tower canoe station: the tree's root in the ground",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
