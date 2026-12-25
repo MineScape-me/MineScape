@@ -2110,12 +2110,15 @@
             "baaf4dd9-7473-4f79-9ab5-4e04a6e606a5"
           ],
           "locations": [
-            "589.50, 82.00, -625.50, -0.88, 46.49"
+            "589.50, 82.00, -624.50, 0.00, 0.00"
           ],
           "traits": [
             {
-              "trait": "randomwalk",
-              "args": {}
+              "trait": "pathtrait",
+              "args": {
+                "points": "589.50, 82.00, -624.50; 595.50, 82.00, -624.50; 601.50, 82.00, -624.50; 595.50, 82.00, -624.50; 589.50, 82.00, -624.50; 583.50, 82.00, -624.50; 577.50, 82.00, -624.50; 583.50, 82.00, -624.50",
+                "wait": "4800"
+              }
             },
             {
               "trait": "skintrait",
@@ -2126,7 +2129,9 @@
             {
               "trait": "idletext",
               "args": {
-                "lines": "Make those dummies suffer!|Imagine it's your aunt!|You won't last 2 minutes in the real world!|Show some backbone!|Let's get some proper bloodlust here!|Bah, why do I bother with you lot?|Just hit the thing already!|Hit the dummy! Hit the dummy!|Useless! Utterly useless!|Hit the dummy before I come over there and hit you!"
+                "lines": "Make those dummies suffer!|Imagine it's your aunt!|You won't last 2 minutes in the real world!|Show some backbone!|Let's get some proper bloodlust here!|Bah, why do I bother with you lot?|Just hit the thing already!|Hit the dummy! Hit the dummy!|Useless! Utterly useless!|Hit the dummy before I come over there and hit you!",
+                "min": "35",
+                "max": "70"
               }
             }
           ],

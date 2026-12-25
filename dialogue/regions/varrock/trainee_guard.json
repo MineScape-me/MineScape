@@ -1,0 +1,296 @@
+{
+  "id": "6d469ef8-06ed-4c6b-9942-4dddfb7a1052",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "52fba544-d6d4-4d38-a5a3-f0d03db8000e",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {}
+    },
+    {
+      "id": "66d0f822-836e-4307-86c4-f447cc889f98",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "8097fb51-59b1-4d6d-bc46-56d0b402595d": {
+          "id": "8097fb51-59b1-4d6d-bc46-56d0b402595d",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "bcae19cc-ee0a-4327-8ad5-30526948e08c",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1780878210143",
+              "alignment": "right",
+              "parentNode": "8097fb51-59b1-4d6d-bc46-56d0b402595d",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "bcae19cc-ee0a-4327-8ad5-30526948e08c"
+          ]
+        },
+        "72e918d0-9889-487a-8e8b-1a8bb2d3b12d": {
+          "id": "72e918d0-9889-487a-8e8b-1a8bb2d3b12d",
+          "type": "npc",
+          "selected": false,
+          "x": 300,
+          "y": 50,
+          "ports": [
+            {
+              "id": "b5e51b34-f001-4c88-b28c-af39a4f44c5b",
+              "type": "default",
+              "x": 591,
+              "y": 78,
+              "name": "out-1780263707828-69439",
+              "alignment": "right",
+              "parentNode": "72e918d0-9889-487a-8e8b-1a8bb2d3b12d",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Trainee Guard",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "b5e51b34-f001-4c88-b28c-af39a4f44c5b"
+          ],
+          "locations": [
+            "577.50, 82.00, -622.50, 0.00, 0.00",
+            "601.50, 82.00, -622.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "TRAINEE_GUARD"
+              }
+            },
+            {
+              "trait": "swing",
+              "args": {
+                "ticks": "4"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "HAND": "IRON_SWORD",
+            "OFF_HAND": "IRON_SQ_SHIELD"
+          }
+        },
+        "b0f093bd-cda0-4730-a81f-508df701a581": {
+          "id": "b0f093bd-cda0-4730-a81f-508df701a581",
+          "type": "npc",
+          "selected": false,
+          "x": 300,
+          "y": 310,
+          "ports": [
+            {
+              "id": "fd4c9af6-8c82-4bfa-a404-5f33c11a9e74",
+              "type": "default",
+              "x": 591,
+              "y": 338,
+              "name": "out-1780263707828-69439",
+              "alignment": "right",
+              "parentNode": "b0f093bd-cda0-4730-a81f-508df701a581",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Trainee Guard",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "fd4c9af6-8c82-4bfa-a404-5f33c11a9e74"
+          ],
+          "locations": [
+            "583.50, 82.00, -622.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "GUARD_VARROCK_3"
+              }
+            },
+            {
+              "trait": "swing",
+              "args": {
+                "ticks": "4"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "HAND": "IRON_SWORD",
+            "OFF_HAND": "IRON_SQ_SHIELD"
+          }
+        },
+        "c89f54d7-396e-49b1-88fb-8b81a78cea88": {
+          "id": "c89f54d7-396e-49b1-88fb-8b81a78cea88",
+          "type": "npc",
+          "selected": false,
+          "x": 300,
+          "y": 570,
+          "ports": [
+            {
+              "id": "9a85fb53-d0ca-4e7d-a519-f85c9f44e68e",
+              "type": "default",
+              "x": 591,
+              "y": 598,
+              "name": "out-1780263707828-69439",
+              "alignment": "right",
+              "parentNode": "c89f54d7-396e-49b1-88fb-8b81a78cea88",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Trainee Guard",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9a85fb53-d0ca-4e7d-a519-f85c9f44e68e"
+          ],
+          "locations": [
+            "589.50, 82.00, -622.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "GUARD_VARROCK_4"
+              }
+            },
+            {
+              "trait": "swing",
+              "args": {
+                "ticks": "4"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "HAND": "IRON_SWORD",
+            "OFF_HAND": "IRON_SQ_SHIELD"
+          }
+        },
+        "8cf1c305-6b11-4c9f-999c-07249e189667": {
+          "id": "8cf1c305-6b11-4c9f-999c-07249e189667",
+          "type": "npc",
+          "selected": false,
+          "x": 300,
+          "y": 830,
+          "ports": [
+            {
+              "id": "1b50e888-aab1-4fc1-9751-b9e2b8e212a0",
+              "type": "default",
+              "x": 591,
+              "y": 858,
+              "name": "out-1780263707828-69439",
+              "alignment": "right",
+              "parentNode": "8cf1c305-6b11-4c9f-999c-07249e189667",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Trainee Guard",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "1b50e888-aab1-4fc1-9751-b9e2b8e212a0"
+          ],
+          "locations": [
+            "595.50, 82.00, -622.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "GUARD_VARROCK_5"
+              }
+            },
+            {
+              "trait": "swing",
+              "args": {
+                "ticks": "4"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "HAND": "IRON_SWORD",
+            "OFF_HAND": "IRON_SQ_SHIELD"
+          }
+        }
+      }
+    }
+  ],
+  "trees": {}
+}
