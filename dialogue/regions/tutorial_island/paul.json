@@ -213,8 +213,8 @@
           "selected": false,
           "source": "7e21718c-2053-4ec0-8937-40f1b47a2b60",
           "sourcePort": "f4e152e2-efa2-49d3-bb59-7c5aa2c49c48",
-          "target": "4f218a0f-95be-46d6-ba52-a892a8f92467",
-          "targetPort": "33ab7a50-7853-4c0b-af42-be8ef75ec511",
+          "target": "5a401b89-0d63-5157-b467-63996227805a",
+          "targetPort": "9f060aa7-3718-595e-84c1-d510a67b66f4",
           "points": [
             {
               "id": "df5d7124-00cd-48fa-a98d-2da5d2905867",
@@ -225,8 +225,8 @@
             {
               "id": "83ce3680-1fcd-4623-9545-1b4db855a0f8",
               "type": "point",
-              "x": -301.4999857769489,
-              "y": 970.5000223995924
+              "x": -310,
+              "y": 710
             }
           ],
           "labels": [],
@@ -535,6 +535,90 @@
               "type": "point",
               "x": 238.50001422305155,
               "y": 100.50002239959167
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "d0049af3-9b14-5c87-b633-c29422a3e784": {
+          "id": "d0049af3-9b14-5c87-b633-c29422a3e784",
+          "type": "default",
+          "selected": false,
+          "source": "5a401b89-0d63-5157-b467-63996227805a",
+          "sourcePort": "e10c00c8-f95d-5cdf-9174-ed2880e05916",
+          "target": "d0e088c8-2df7-51ea-acc8-1ec0dc5d6214",
+          "targetPort": "43774b85-bb3d-5888-b00f-298689830cfc",
+          "points": [
+            {
+              "id": "1da66d5e-bb0f-56c7-8f15-c644147a2fa6",
+              "type": "point",
+              "x": 103,
+              "y": 710
+            },
+            {
+              "id": "657e5f73-dd7e-5220-9297-3092f8bc82cb",
+              "type": "point",
+              "x": 120,
+              "y": 710
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "97f54518-b6a2-598e-9d6e-960c3163f6d1": {
+          "id": "97f54518-b6a2-598e-9d6e-960c3163f6d1",
+          "type": "default",
+          "selected": false,
+          "source": "d0e088c8-2df7-51ea-acc8-1ec0dc5d6214",
+          "sourcePort": "11cc1c75-3939-5e5a-9d26-c8f49b863fec",
+          "target": "8253cd1a-58d0-5c9d-be3e-4c98c3b154aa",
+          "targetPort": "a71d27f9-eec6-5124-be97-8586044af081",
+          "points": [
+            {
+              "id": "fa946c73-76bc-57ec-9301-0ba8b246b1aa",
+              "type": "point",
+              "x": 533,
+              "y": 710
+            },
+            {
+              "id": "af1571b7-f402-50e2-950b-0a7006eea94e",
+              "type": "point",
+              "x": 550,
+              "y": 710
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "9f1cf0aa-5ecf-58c5-aef3-ce61e2ed0543": {
+          "id": "9f1cf0aa-5ecf-58c5-aef3-ce61e2ed0543",
+          "type": "default",
+          "selected": false,
+          "source": "8253cd1a-58d0-5c9d-be3e-4c98c3b154aa",
+          "sourcePort": "43d84e24-dffd-5f50-b340-7145f825deba",
+          "target": "4f218a0f-95be-46d6-ba52-a892a8f92467",
+          "targetPort": "33ab7a50-7853-4c0b-af42-be8ef75ec511",
+          "points": [
+            {
+              "id": "35b86495-062c-566c-9b99-b8d2310b9c6f",
+              "type": "point",
+              "x": 963,
+              "y": 710
+            },
+            {
+              "id": "d65a5c17-1161-5428-8de1-71d79d9fa731",
+              "type": "point",
+              "x": -308.9999857769489,
+              "y": 963.0000223995924
             }
           ],
           "labels": [],
@@ -1094,7 +1178,7 @@
               "alignment": "left",
               "parentNode": "4f218a0f-95be-46d6-ba52-a892a8f92467",
               "links": [
-                "6b693035-c326-46aa-a092-f4bb722e29dd"
+                "9f1cf0aa-5ecf-58c5-aef3-ce61e2ed0543"
               ],
               "in": true,
               "label": "❯"
@@ -1313,7 +1397,7 @@
           "portsOutOrder": [
             "e5068ea9-8bf7-4b35-8d08-ef8133ce85ae"
           ],
-          "text": "While you're on Tutorial Island, you can switch freely\nbetween being a standard Iron Man, an Ultimate Iron\nMan, a Hardcore Iron Man or a normal player."
+          "text": "While you're on Tutorial Island, you can switch freely\nbetween being a standard Iron Man, an Ultimate Iron Man,\na Hardcore Iron Man, a Group Ironman, a Hardcore Group\nIronman or a normal player."
         },
         "119a5ad3-9066-4fb6-8b35-40300ea18332": {
           "id": "119a5ad3-9066-4fb6-8b35-40300ea18332",
@@ -1582,6 +1666,144 @@
           },
           "entityType": "PLAYER",
           "equipment": {}
+        },
+        "5a401b89-0d63-5157-b467-63996227805a": {
+          "id": "5a401b89-0d63-5157-b467-63996227805a",
+          "type": "dialogue",
+          "selected": false,
+          "x": -297,
+          "y": 679,
+          "ports": [
+            {
+              "id": "9f060aa7-3718-595e-84c1-d510a67b66f4",
+              "type": "default",
+              "x": -310,
+              "y": 710,
+              "name": "in-1798272100001 ",
+              "alignment": "left",
+              "parentNode": "5a401b89-0d63-5157-b467-63996227805a",
+              "links": [
+                "6b693035-c326-46aa-a092-f4bb722e29dd"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "e10c00c8-f95d-5cdf-9174-ed2880e05916",
+              "type": "default",
+              "x": 103,
+              "y": 710,
+              "name": "out-1798272100002",
+              "alignment": "right",
+              "parentNode": "5a401b89-0d63-5157-b467-63996227805a",
+              "links": [
+                "d0049af3-9b14-5c87-b633-c29422a3e784"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Paul",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "9f060aa7-3718-595e-84c1-d510a67b66f4"
+          ],
+          "portsOutOrder": [
+            "e10c00c8-f95d-5cdf-9174-ed2880e05916"
+          ],
+          "text": "If you have some friends, you could stand alone...\nTogether, as Group Ironmen. Group Ironmen have the same\nrestrictions as regular Ironmen except you can trade\nyour items with each other!"
+        },
+        "d0e088c8-2df7-51ea-acc8-1ec0dc5d6214": {
+          "id": "d0e088c8-2df7-51ea-acc8-1ec0dc5d6214",
+          "type": "dialogue",
+          "selected": false,
+          "x": 133,
+          "y": 679,
+          "ports": [
+            {
+              "id": "43774b85-bb3d-5888-b00f-298689830cfc",
+              "type": "default",
+              "x": 120,
+              "y": 710,
+              "name": "in-1798272100003 ",
+              "alignment": "left",
+              "parentNode": "d0e088c8-2df7-51ea-acc8-1ec0dc5d6214",
+              "links": [
+                "d0049af3-9b14-5c87-b633-c29422a3e784"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "11cc1c75-3939-5e5a-9d26-c8f49b863fec",
+              "type": "default",
+              "x": 533,
+              "y": 710,
+              "name": "out-1798272100004",
+              "alignment": "right",
+              "parentNode": "d0e088c8-2df7-51ea-acc8-1ec0dc5d6214",
+              "links": [
+                "97f54518-b6a2-598e-9d6e-960c3163f6d1"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Paul",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "43774b85-bb3d-5888-b00f-298689830cfc"
+          ],
+          "portsOutOrder": [
+            "11cc1c75-3939-5e5a-9d26-c8f49b863fec"
+          ],
+          "text": "If you are a daring bunch, you could even try Hardcore\nGroup Ironmen. With Hardcore Group Ironmen you have a\nset number of lives, when they reach zero, you will\nbecome regular Group Ironmen."
+        },
+        "8253cd1a-58d0-5c9d-be3e-4c98c3b154aa": {
+          "id": "8253cd1a-58d0-5c9d-be3e-4c98c3b154aa",
+          "type": "dialogue",
+          "selected": false,
+          "x": 563,
+          "y": 679,
+          "ports": [
+            {
+              "id": "a71d27f9-eec6-5124-be97-8586044af081",
+              "type": "default",
+              "x": 550,
+              "y": 710,
+              "name": "in-1798272100005 ",
+              "alignment": "left",
+              "parentNode": "8253cd1a-58d0-5c9d-be3e-4c98c3b154aa",
+              "links": [
+                "97f54518-b6a2-598e-9d6e-960c3163f6d1"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "43d84e24-dffd-5f50-b340-7145f825deba",
+              "type": "default",
+              "x": 963,
+              "y": 710,
+              "name": "out-1798272100006",
+              "alignment": "right",
+              "parentNode": "8253cd1a-58d0-5c9d-be3e-4c98c3b154aa",
+              "links": [
+                "9f1cf0aa-5ecf-58c5-aef3-ce61e2ed0543"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Paul",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "a71d27f9-eec6-5124-be97-8586044af081"
+          ],
+          "portsOutOrder": [
+            "43d84e24-dffd-5f50-b340-7145f825deba"
+          ],
+          "text": "If you ever decided to invite experienced players to\nyour group, you would become Unranked Group Ironmen,\nwhich are no longer shown on the Group Ironman hiscores."
         }
       }
     }

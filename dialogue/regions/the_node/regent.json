@@ -1,0 +1,104 @@
+{
+  "id": "d9c7123b-c513-5ebd-b2a8-26d5a91907d0",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "b8f33e99-bee3-51d2-86ce-0aae19d38764",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {}
+    },
+    {
+      "id": "0f52f020-5bbe-5ab1-a4f9-65a326cd70f0",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "5f92e191-ff27-5df6-b537-d98b887773a8": {
+          "id": "5f92e191-ff27-5df6-b537-d98b887773a8",
+          "type": "start",
+          "selected": false,
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "47b8d42f-d1fd-5548-a1fc-65c5228c8aea",
+              "type": "default",
+              "x": 480,
+              "y": 81,
+              "name": "out-1798272100001",
+              "alignment": "right",
+              "parentNode": "5f92e191-ff27-5df6-b537-d98b887773a8",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "47b8d42f-d1fd-5548-a1fc-65c5228c8aea"
+          ]
+        },
+        "288fb4d0-c22f-5e2b-aab5-a66a00791c8c": {
+          "id": "288fb4d0-c22f-5e2b-aab5-a66a00791c8c",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": 220,
+          "ports": [
+            {
+              "id": "2ab912e1-bde8-51bb-9235-c880d1f2f4b9",
+              "type": "default",
+              "x": 480,
+              "y": 251,
+              "name": "out-1798272100002",
+              "alignment": "right",
+              "parentNode": "288fb4d0-c22f-5e2b-aab5-a66a00791c8c",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Regent",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "2ab912e1-bde8-51bb-9235-c880d1f2f4b9"
+          ],
+          "locations": [
+            "264.50, 68.00, 785.50, -90.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "REGENT"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {}
+        }
+      }
+    }
+  ],
+  "trees": {}
+}
