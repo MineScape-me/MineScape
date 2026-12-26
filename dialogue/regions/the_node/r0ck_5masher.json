@@ -1,0 +1,116 @@
+{
+  "id": "cd063cba-cb13-55ed-97ec-ee0ee48ba3b6",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "69cb4361-a7c3-56f2-8468-96bb94b8642e",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {}
+    },
+    {
+      "id": "00448b89-a6b8-55ff-864b-d80dd4cb9cae",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "c054960b-046b-5eae-a61b-bc50dffe1122": {
+          "id": "c054960b-046b-5eae-a61b-bc50dffe1122",
+          "type": "start",
+          "selected": false,
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "98ce832a-fe9d-5d69-9f51-fdb728bea752",
+              "type": "default",
+              "x": 480,
+              "y": 81,
+              "name": "out-1798272100001",
+              "alignment": "right",
+              "parentNode": "c054960b-046b-5eae-a61b-bc50dffe1122",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "98ce832a-fe9d-5d69-9f51-fdb728bea752"
+          ]
+        },
+        "8c60e5bb-3ee9-55a9-b91e-0c8cf3f7ec3a": {
+          "id": "8c60e5bb-3ee9-55a9-b91e-0c8cf3f7ec3a",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": 220,
+          "ports": [
+            {
+              "id": "e19a3781-c3a0-5b93-83a2-a423f81309e9",
+              "type": "default",
+              "x": 480,
+              "y": 251,
+              "name": "out-1798272100002",
+              "alignment": "right",
+              "parentNode": "8c60e5bb-3ee9-55a9-b91e-0c8cf3f7ec3a",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "R0ck 5masher",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "e19a3781-c3a0-5b93-83a2-a423f81309e9"
+          ],
+          "locations": [
+            "266.50, 68.00, 820.50, 90.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "DEFAULT_FEMALE_TAN"
+              }
+            },
+            {
+              "trait": "pathtrait",
+              "args": {
+                "points": "266.50, 68.00, 820.50; 257.50, 68.00, 820.50; 250.50, 68.00, 818.50; 248.50, 68.00, 812.50; 248.50, 68.00, 786.50; 263.50, 68.00, 786.50; 248.50, 68.00, 786.50; 248.50, 68.00, 812.50; 250.50, 68.00, 818.50; 257.50, 68.00, 820.50",
+                "wait": "0"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "HAND": "IRON_PICKAXE",
+            "CHEST": "HARDCORE_GROUP_IRONMAN_PLATEBODY",
+            "LEGS": "HARDCORE_GROUP_IRONMAN_PLATELEGS",
+            "FEET": "IRON_BOOTS"
+          }
+        }
+      }
+    }
+  ],
+  "trees": {}
+}

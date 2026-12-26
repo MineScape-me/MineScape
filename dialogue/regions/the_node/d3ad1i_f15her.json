@@ -1,0 +1,440 @@
+{
+  "id": "bba3987f-fab0-5824-b201-5cb36a083a48",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "aa642866-f95f-533d-b763-d4b520a49eea",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "3e955c64-8511-5599-8ca7-33c6147df736": {
+          "id": "3e955c64-8511-5599-8ca7-33c6147df736",
+          "type": "default",
+          "selected": false,
+          "source": "8dcf57bd-1557-5e76-addc-14f8e6420260",
+          "sourcePort": "efe8ca3c-2fe1-5752-aeb8-8bacc0ad2a1d",
+          "target": "f81b133e-a5a6-5dd2-9633-63dd2812d12f",
+          "targetPort": "d1e15698-8353-541d-b3ae-8482ba1e5f5d",
+          "points": [
+            {
+              "id": "387903e4-0695-5e6c-91a5-1c7dc8e6c010",
+              "type": "point",
+              "x": 480,
+              "y": 81
+            },
+            {
+              "id": "d88740a2-cec0-589e-b698-48de610837f7",
+              "type": "point",
+              "x": 597,
+              "y": 81
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "86df997f-bc1c-54cb-bd98-6f746fa64edc": {
+          "id": "86df997f-bc1c-54cb-bd98-6f746fa64edc",
+          "type": "default",
+          "selected": false,
+          "source": "f81b133e-a5a6-5dd2-9633-63dd2812d12f",
+          "sourcePort": "6c81435b-93db-5720-aaec-bb7a4b2666d1",
+          "target": "f2b1ba11-8238-5e1c-a3ac-d3911ac19c60",
+          "targetPort": "f5aebdad-64cc-5ff3-b5dd-3f1ce24ba86d",
+          "points": [
+            {
+              "id": "ee89617f-9c32-504a-8066-b037dee798c7",
+              "type": "point",
+              "x": 1040,
+              "y": 81
+            },
+            {
+              "id": "a66e4ef0-9b2e-5fda-863f-e25f8d611774",
+              "type": "point",
+              "x": 1157,
+              "y": 81
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "9f96db53-cd23-5269-a852-b820e1c821b4": {
+          "id": "9f96db53-cd23-5269-a852-b820e1c821b4",
+          "type": "default",
+          "selected": false,
+          "source": "16eef793-b57d-52bf-aa7b-6e82e3ba8143",
+          "sourcePort": "57d73cd2-57ae-5526-9efc-449a27063409",
+          "target": "d31d74e0-0e70-5bab-8633-2f73981984ac",
+          "targetPort": "c035a399-fd64-597c-9f80-bb5721200f87",
+          "points": [
+            {
+              "id": "8e8b9741-81e1-5f26-b52b-8cb5863cb437",
+              "type": "point",
+              "x": 1600,
+              "y": 251
+            },
+            {
+              "id": "a9bbdd8a-63d2-5ee0-a32a-9ec7eb8f165a",
+              "type": "point",
+              "x": 1717,
+              "y": 81
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "bc3646b5-4344-56b4-abbe-4fa7f9516eb7": {
+          "id": "bc3646b5-4344-56b4-abbe-4fa7f9516eb7",
+          "type": "default",
+          "selected": false,
+          "source": "f81b133e-a5a6-5dd2-9633-63dd2812d12f",
+          "sourcePort": "893ce92f-4029-5342-8ea2-ce5f66db9ebd",
+          "target": "16eef793-b57d-52bf-aa7b-6e82e3ba8143",
+          "targetPort": "1ca27250-a5b3-56d6-9070-8475e09742f6",
+          "points": [
+            {
+              "id": "16aade65-6ecd-59c7-a407-84e95729f72b",
+              "type": "point",
+              "x": 1040,
+              "y": 98
+            },
+            {
+              "id": "5ecb5572-1426-5588-8a71-fcc2521f5d50",
+              "type": "point",
+              "x": 1157,
+              "y": 251
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "c3708bee-f12d-55a9-9d6f-2b8756338f34",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "8dcf57bd-1557-5e76-addc-14f8e6420260": {
+          "id": "8dcf57bd-1557-5e76-addc-14f8e6420260",
+          "type": "start",
+          "selected": false,
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "efe8ca3c-2fe1-5752-aeb8-8bacc0ad2a1d",
+              "type": "default",
+              "x": 480,
+              "y": 81,
+              "name": "out-1798272100001",
+              "alignment": "right",
+              "parentNode": "8dcf57bd-1557-5e76-addc-14f8e6420260",
+              "links": [
+                "3e955c64-8511-5599-8ca7-33c6147df736"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "efe8ca3c-2fe1-5752-aeb8-8bacc0ad2a1d"
+          ]
+        },
+        "0a8d3fac-00c2-54ee-84fd-e60e538a3921": {
+          "id": "0a8d3fac-00c2-54ee-84fd-e60e538a3921",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": 220,
+          "ports": [
+            {
+              "id": "541399b5-cab3-5cd9-917c-2f3e77384e1a",
+              "type": "default",
+              "x": 480,
+              "y": 251,
+              "name": "out-1798272100002",
+              "alignment": "right",
+              "parentNode": "0a8d3fac-00c2-54ee-84fd-e60e538a3921",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "D3ad1i F15her",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "541399b5-cab3-5cd9-917c-2f3e77384e1a"
+          ],
+          "locations": [
+            "290.50, 66.00, 718.50, -90.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "skintrait",
+              "args": {
+                "skin": "DEFAULT_MALE_TAN"
+              }
+            },
+            {
+              "trait": "idletext",
+              "args": {
+                "lines": "Cor blimey, This is a big one!|Fishing levels?|Oh no... It got away!|Is that a shark?|Here fishy fishies!"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "PLAYER",
+          "equipment": {
+            "HAND": "FISHING_ROD",
+            "CHEST": "HARDCORE_GROUP_IRONMAN_PLATEBODY",
+            "LEGS": "HARDCORE_GROUP_IRONMAN_PLATELEGS",
+            "FEET": "IRON_BOOTS"
+          }
+        },
+        "f81b133e-a5a6-5dd2-9633-63dd2812d12f": {
+          "id": "f81b133e-a5a6-5dd2-9633-63dd2812d12f",
+          "type": "condition",
+          "selected": false,
+          "x": 610,
+          "y": 50,
+          "ports": [
+            {
+              "id": "d1e15698-8353-541d-b3ae-8482ba1e5f5d",
+              "type": "default",
+              "x": 597,
+              "y": 81,
+              "name": "in-1798272100003 ",
+              "alignment": "left",
+              "parentNode": "f81b133e-a5a6-5dd2-9633-63dd2812d12f",
+              "links": [
+                "3e955c64-8511-5599-8ca7-33c6147df736"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "6c81435b-93db-5720-aaec-bb7a4b2666d1",
+              "type": "default",
+              "x": 1040,
+              "y": 81,
+              "name": "out-1798272100004",
+              "alignment": "right",
+              "parentNode": "f81b133e-a5a6-5dd2-9633-63dd2812d12f",
+              "links": [
+                "86df997f-bc1c-54cb-bd98-6f746fa64edc"
+              ],
+              "in": false,
+              "label": "true"
+            },
+            {
+              "id": "893ce92f-4029-5342-8ea2-ce5f66db9ebd",
+              "type": "default",
+              "x": 1040,
+              "y": 98,
+              "name": "out-1798272100005",
+              "alignment": "right",
+              "parentNode": "f81b133e-a5a6-5dd2-9633-63dd2812d12f",
+              "links": [
+                "bc3646b5-4344-56b4-abbe-4fa7f9516eb7"
+              ],
+              "in": false,
+              "label": "false"
+            }
+          ],
+          "title": "Condition",
+          "color": "#02630ae6",
+          "portsInOrder": [
+            "d1e15698-8353-541d-b3ae-8482ba1e5f5d"
+          ],
+          "portsOutOrder": [
+            "6c81435b-93db-5720-aaec-bb7a4b2666d1",
+            "893ce92f-4029-5342-8ea2-ce5f66db9ebd"
+          ],
+          "conditions": {
+            "conditions": [
+              "npcInteraction"
+            ],
+            "args": [
+              [
+                "SHIFT"
+              ]
+            ],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "f2b1ba11-8238-5e1c-a3ac-d3911ac19c60": {
+          "id": "f2b1ba11-8238-5e1c-a3ac-d3911ac19c60",
+          "type": "dialogue",
+          "selected": false,
+          "x": 1170,
+          "y": 50,
+          "ports": [
+            {
+              "id": "f5aebdad-64cc-5ff3-b5dd-3f1ce24ba86d",
+              "type": "default",
+              "x": 1157,
+              "y": 81,
+              "name": "in-1798272100006 ",
+              "alignment": "left",
+              "parentNode": "f2b1ba11-8238-5e1c-a3ac-d3911ac19c60",
+              "links": [
+                "86df997f-bc1c-54cb-bd98-6f746fa64edc"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "8e85d919-f809-5bf6-b9df-b8085f1614d3",
+              "type": "default",
+              "x": 1600,
+              "y": 81,
+              "name": "out-1798272100007",
+              "alignment": "right",
+              "parentNode": "f2b1ba11-8238-5e1c-a3ac-d3911ac19c60",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "D3ad1i F15her",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "f5aebdad-64cc-5ff3-b5dd-3f1ce24ba86d"
+          ],
+          "portsOutOrder": [
+            "8e85d919-f809-5bf6-b9df-b8085f1614d3"
+          ],
+          "text": "You can only trade with people in your group."
+        },
+        "16eef793-b57d-52bf-aa7b-6e82e3ba8143": {
+          "id": "16eef793-b57d-52bf-aa7b-6e82e3ba8143",
+          "type": "dialogue",
+          "selected": false,
+          "x": 1170,
+          "y": 220,
+          "ports": [
+            {
+              "id": "1ca27250-a5b3-56d6-9070-8475e09742f6",
+              "type": "default",
+              "x": 1157,
+              "y": 251,
+              "name": "in-1798272100008 ",
+              "alignment": "left",
+              "parentNode": "16eef793-b57d-52bf-aa7b-6e82e3ba8143",
+              "links": [
+                "bc3646b5-4344-56b4-abbe-4fa7f9516eb7"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "57d73cd2-57ae-5526-9efc-449a27063409",
+              "type": "default",
+              "x": 1600,
+              "y": 251,
+              "name": "out-1798272100009",
+              "alignment": "right",
+              "parentNode": "16eef793-b57d-52bf-aa7b-6e82e3ba8143",
+              "links": [
+                "9f96db53-cd23-5269-a852-b820e1c821b4"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "<player>",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "1ca27250-a5b3-56d6-9070-8475e09742f6"
+          ],
+          "portsOutOrder": [
+            "57d73cd2-57ae-5526-9efc-449a27063409"
+          ],
+          "text": "How's the fishing going?"
+        },
+        "d31d74e0-0e70-5bab-8633-2f73981984ac": {
+          "id": "d31d74e0-0e70-5bab-8633-2f73981984ac",
+          "type": "dialogue",
+          "selected": false,
+          "x": 1730,
+          "y": 50,
+          "ports": [
+            {
+              "id": "c035a399-fd64-597c-9f80-bb5721200f87",
+              "type": "default",
+              "x": 1717,
+              "y": 81,
+              "name": "in-1798272100010 ",
+              "alignment": "left",
+              "parentNode": "d31d74e0-0e70-5bab-8633-2f73981984ac",
+              "links": [
+                "9f96db53-cd23-5269-a852-b820e1c821b4"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "4a036e11-fe92-5b73-934a-76bbbc09d689",
+              "type": "default",
+              "x": 2160,
+              "y": 81,
+              "name": "out-1798272100011",
+              "alignment": "right",
+              "parentNode": "d31d74e0-0e70-5bab-8633-2f73981984ac",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "D3ad1i F15her",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "c035a399-fd64-597c-9f80-bb5721200f87"
+          ],
+          "portsOutOrder": [
+            "4a036e11-fe92-5b73-934a-76bbbc09d689"
+          ],
+          "text": "It's going well, got a bunch of fish stocked up for the\ngroup. Now I just need someone to cook them."
+        }
+      }
+    }
+  ],
+  "trees": {}
+}
