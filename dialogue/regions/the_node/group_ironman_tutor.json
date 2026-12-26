@@ -907,6 +907,90 @@
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
         },
+        "17c5ffa6-a1d0-5c36-891a-10f68fff0701": {
+          "id": "17c5ffa6-a1d0-5c36-891a-10f68fff0701",
+          "type": "default",
+          "selected": false,
+          "source": "c83b900b-55ec-5d70-ab56-5dbaa3ac224f",
+          "sourcePort": "18690fef-5a8b-5ef7-b940-bf23d96a2e7a",
+          "target": "459bce3f-218b-51c2-b0e5-491296618b3f",
+          "targetPort": "0373a7b8-7fa5-511d-9877-95b9ae922ec5",
+          "points": [
+            {
+              "id": "955b9427-8c72-5950-ad92-cd80878f0bbc",
+              "type": "point",
+              "x": 4960,
+              "y": 251
+            },
+            {
+              "id": "bc1820f6-9604-5788-8d1a-516b7573823c",
+              "type": "point",
+              "x": 5077,
+              "y": 421
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "1cd65ebb-8fe1-5ca0-be51-e08af8d5557b": {
+          "id": "1cd65ebb-8fe1-5ca0-be51-e08af8d5557b",
+          "type": "default",
+          "selected": false,
+          "source": "459bce3f-218b-51c2-b0e5-491296618b3f",
+          "sourcePort": "84e57156-4a27-5ec3-a651-90911f515318",
+          "target": "6e1b1a04-fe90-5f19-b8fd-8dee493afced",
+          "targetPort": "1fe9c808-72e6-5756-801d-fd5e801c70fc",
+          "points": [
+            {
+              "id": "e9e39022-d390-5a35-b93f-75e994816653",
+              "type": "point",
+              "x": 5520,
+              "y": 421
+            },
+            {
+              "id": "3f247bea-a53e-5d65-ad28-56d0bfabe290",
+              "type": "point",
+              "x": 5637,
+              "y": 591
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "95a401a1-c06a-5eab-be9a-e382fbec44d8": {
+          "id": "95a401a1-c06a-5eab-be9a-e382fbec44d8",
+          "type": "default",
+          "selected": false,
+          "source": "6e1b1a04-fe90-5f19-b8fd-8dee493afced",
+          "sourcePort": "8c02a243-e731-57de-b913-ffc243125a91",
+          "target": "014ef04b-907b-5add-9631-1f2619b04bc7",
+          "targetPort": "e027a78c-90c5-53da-a9c3-e95109c1aa8d",
+          "points": [
+            {
+              "id": "3c811a88-5a8b-538b-9032-68d3190a38d8",
+              "type": "point",
+              "x": 6080,
+              "y": 591
+            },
+            {
+              "id": "0f25e555-c0ce-5501-b9b1-b71128db05ab",
+              "type": "point",
+              "x": 6197,
+              "y": 591
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
         "e7cd92aa-0cff-5685-8f99-c06540fd3401": {
           "id": "e7cd92aa-0cff-5685-8f99-c06540fd3401",
           "type": "default",
@@ -935,23 +1019,23 @@
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
         },
-        "dd31f476-e455-5a7a-9923-ebb00e3dbf21": {
-          "id": "dd31f476-e455-5a7a-9923-ebb00e3dbf21",
+        "9d9183ba-5fe7-5321-90f0-97ef8f4de28f": {
+          "id": "9d9183ba-5fe7-5321-90f0-97ef8f4de28f",
           "type": "default",
           "selected": false,
-          "source": "c83b900b-55ec-5d70-ab56-5dbaa3ac224f",
-          "sourcePort": "18690fef-5a8b-5ef7-b940-bf23d96a2e7a",
+          "source": "014ef04b-907b-5add-9631-1f2619b04bc7",
+          "sourcePort": "04da63cf-e377-5b3d-8587-55bd6eac892c",
           "target": "3e7dc66d-2c41-5e7f-a969-fcb0b5edf5c6",
           "targetPort": "8b3d1e3c-8de7-53d4-95c9-4c9295c2fc34",
           "points": [
             {
-              "id": "45f4631d-8af2-52be-80e9-9c7a74b6869a",
+              "id": "2be4ae2b-06bd-5bdf-be58-d4e1756c94fb",
               "type": "point",
-              "x": 4960,
-              "y": 251
+              "x": 6640,
+              "y": 591
             },
             {
-              "id": "7aed7acf-1193-5f7b-8080-318b4a4fe69a",
+              "id": "0e5ae9b6-53a2-598c-af2a-1a84b9cdc408",
               "type": "point",
               "x": 2277,
               "y": 81
@@ -1491,7 +1575,7 @@
               "links": [
                 "268c9f8b-d791-5ae7-96ca-e9891b78a202",
                 "ea88669d-29fa-542d-9524-4f39b3ce03cc",
-                "dd31f476-e455-5a7a-9923-ebb00e3dbf21",
+                "9d9183ba-5fe7-5321-90f0-97ef8f4de28f",
                 "201a055b-f759-5dd6-8e19-1a74d07531d4"
               ],
               "in": true,
@@ -2766,7 +2850,7 @@
           "portsOutOrder": [
             "a6605188-3340-58ac-8cf0-27e581cb2342"
           ],
-          "text": "You can leave your group by talking to me about group\nmanagement."
+          "text": "You can leave your group by talking to me about group\nmanagement. However, know that there will then be a 7\nday grace period before it takes effect. In this time\nyou can come back to cancel the request if you've"
         },
         "b552775c-2bac-5570-ba21-d2fc96bc4279": {
           "id": "b552775c-2bac-5570-ba21-d2fc96bc4279",
@@ -2812,7 +2896,7 @@
           "portsOutOrder": [
             "7f325745-67f1-520f-858c-5fce958f1de5"
           ],
-          "text": "You could also be kicked from the group. Only the leader\nof a group can kick other people."
+          "text": "changed your mind."
         },
         "c83b900b-55ec-5d70-ab56-5dbaa3ac224f": {
           "id": "c83b900b-55ec-5d70-ab56-5dbaa3ac224f",
@@ -2844,7 +2928,7 @@
               "alignment": "right",
               "parentNode": "c83b900b-55ec-5d70-ab56-5dbaa3ac224f",
               "links": [
-                "dd31f476-e455-5a7a-9923-ebb00e3dbf21"
+                "17c5ffa6-a1d0-5c36-891a-10f68fff0701"
               ],
               "in": false,
               "label": "❯"
@@ -2857,6 +2941,144 @@
           ],
           "portsOutOrder": [
             "18690fef-5a8b-5ef7-b940-bf23d96a2e7a"
+          ],
+          "text": "You could also be kicked from the group. If you are\nkicked from the group, you also have a 7 day grace\nperiod before you are removed. Only the leader of a\ngroup can kick other people. The leader must talk to me"
+        },
+        "459bce3f-218b-51c2-b0e5-491296618b3f": {
+          "id": "459bce3f-218b-51c2-b0e5-491296618b3f",
+          "type": "dialogue",
+          "selected": false,
+          "x": 5090,
+          "y": 390,
+          "ports": [
+            {
+              "id": "0373a7b8-7fa5-511d-9877-95b9ae922ec5",
+              "type": "default",
+              "x": 5077,
+              "y": 421,
+              "name": "in-1798272100069 ",
+              "alignment": "left",
+              "parentNode": "459bce3f-218b-51c2-b0e5-491296618b3f",
+              "links": [
+                "17c5ffa6-a1d0-5c36-891a-10f68fff0701"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "84e57156-4a27-5ec3-a651-90911f515318",
+              "type": "default",
+              "x": 5520,
+              "y": 421,
+              "name": "out-1798272100070",
+              "alignment": "right",
+              "parentNode": "459bce3f-218b-51c2-b0e5-491296618b3f",
+              "links": [
+                "1cd65ebb-8fe1-5ca0-be51-e08af8d5557b"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Group Iron tutor",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "0373a7b8-7fa5-511d-9877-95b9ae922ec5"
+          ],
+          "portsOutOrder": [
+            "84e57156-4a27-5ec3-a651-90911f515318"
+          ],
+          "text": "in person about group management so I can confirm that\nthey're really the leader before I let them kick anyone."
+        },
+        "6e1b1a04-fe90-5f19-b8fd-8dee493afced": {
+          "id": "6e1b1a04-fe90-5f19-b8fd-8dee493afced",
+          "type": "dialogue",
+          "selected": false,
+          "x": 5650,
+          "y": 560,
+          "ports": [
+            {
+              "id": "1fe9c808-72e6-5756-801d-fd5e801c70fc",
+              "type": "default",
+              "x": 5637,
+              "y": 591,
+              "name": "in-1798272100071 ",
+              "alignment": "left",
+              "parentNode": "6e1b1a04-fe90-5f19-b8fd-8dee493afced",
+              "links": [
+                "1cd65ebb-8fe1-5ca0-be51-e08af8d5557b"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "8c02a243-e731-57de-b913-ffc243125a91",
+              "type": "default",
+              "x": 6080,
+              "y": 591,
+              "name": "out-1798272100072",
+              "alignment": "right",
+              "parentNode": "6e1b1a04-fe90-5f19-b8fd-8dee493afced",
+              "links": [
+                "95a401a1-c06a-5eab-be9a-e382fbec44d8"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Group Iron tutor",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "1fe9c808-72e6-5756-801d-fd5e801c70fc"
+          ],
+          "portsOutOrder": [
+            "8c02a243-e731-57de-b913-ffc243125a91"
+          ],
+          "text": "The leader can come back to me at any point during those\n7 days to cancel the request if they have changed their\nminds about kicking someone."
+        },
+        "014ef04b-907b-5add-9631-1f2619b04bc7": {
+          "id": "014ef04b-907b-5add-9631-1f2619b04bc7",
+          "type": "dialogue",
+          "selected": false,
+          "x": 6210,
+          "y": 560,
+          "ports": [
+            {
+              "id": "e027a78c-90c5-53da-a9c3-e95109c1aa8d",
+              "type": "default",
+              "x": 6197,
+              "y": 591,
+              "name": "in-1798272100073 ",
+              "alignment": "left",
+              "parentNode": "014ef04b-907b-5add-9631-1f2619b04bc7",
+              "links": [
+                "95a401a1-c06a-5eab-be9a-e382fbec44d8"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "04da63cf-e377-5b3d-8587-55bd6eac892c",
+              "type": "default",
+              "x": 6640,
+              "y": 591,
+              "name": "out-1798272100074",
+              "alignment": "right",
+              "parentNode": "014ef04b-907b-5add-9631-1f2619b04bc7",
+              "links": [
+                "9d9183ba-5fe7-5321-90f0-97ef8f4de28f"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Group Iron tutor",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "e027a78c-90c5-53da-a9c3-e95109c1aa8d"
+          ],
+          "portsOutOrder": [
+            "04da63cf-e377-5b3d-8587-55bd6eac892c"
           ],
           "text": "Can I help you with anything else?"
         },
@@ -2872,7 +3094,7 @@
               "type": "default",
               "x": 2837,
               "y": 591,
-              "name": "in-1798272100069 ",
+              "name": "in-1798272100075 ",
               "alignment": "left",
               "parentNode": "58751adb-8634-5f4e-9c0a-5a4d01e1b784",
               "links": [
@@ -2886,7 +3108,7 @@
               "type": "default",
               "x": 3280,
               "y": 591,
-              "name": "out-1798272100070",
+              "name": "out-1798272100076",
               "alignment": "right",
               "parentNode": "58751adb-8634-5f4e-9c0a-5a4d01e1b784",
               "links": [
@@ -2918,7 +3140,7 @@
               "type": "default",
               "x": 3397,
               "y": 421,
-              "name": "in-1798272100071 ",
+              "name": "in-1798272100077 ",
               "alignment": "left",
               "parentNode": "18ac50af-9b60-5a71-b66a-1a008a6b73b5",
               "links": [
@@ -2932,7 +3154,7 @@
               "type": "default",
               "x": 3840,
               "y": 421,
-              "name": "out-1798272100072",
+              "name": "out-1798272100078",
               "alignment": "right",
               "parentNode": "18ac50af-9b60-5a71-b66a-1a008a6b73b5",
               "links": [
@@ -2946,7 +3168,7 @@
               "type": "default",
               "x": 3840,
               "y": 438,
-              "name": "out-1798272100073",
+              "name": "out-1798272100079",
               "alignment": "right",
               "parentNode": "18ac50af-9b60-5a71-b66a-1a008a6b73b5",
               "links": [
@@ -2994,7 +3216,7 @@
               "type": "default",
               "x": 3957,
               "y": 421,
-              "name": "in-1798272100074 ",
+              "name": "in-1798272100080 ",
               "alignment": "left",
               "parentNode": "82090008-800b-57c9-a9b2-93fd523e6ae2",
               "links": [
@@ -3008,7 +3230,7 @@
               "type": "default",
               "x": 4400,
               "y": 421,
-              "name": "out-1798272100075",
+              "name": "out-1798272100081",
               "alignment": "right",
               "parentNode": "82090008-800b-57c9-a9b2-93fd523e6ae2",
               "links": [
@@ -3040,7 +3262,7 @@
               "type": "default",
               "x": 4517,
               "y": 421,
-              "name": "in-1798272100076 ",
+              "name": "in-1798272100082 ",
               "alignment": "left",
               "parentNode": "d3728fc7-1597-58fb-916a-77ab2f349727",
               "links": [
@@ -3054,7 +3276,7 @@
               "type": "default",
               "x": 4960,
               "y": 421,
-              "name": "out-1798272100077",
+              "name": "out-1798272100083",
               "alignment": "right",
               "parentNode": "d3728fc7-1597-58fb-916a-77ab2f349727",
               "links": [
@@ -3086,7 +3308,7 @@
               "type": "default",
               "x": 3957,
               "y": 591,
-              "name": "in-1798272100078 ",
+              "name": "in-1798272100084 ",
               "alignment": "left",
               "parentNode": "926a1221-c209-533f-842f-be45570b84d5",
               "links": [
@@ -3100,7 +3322,7 @@
               "type": "default",
               "x": 4400,
               "y": 591,
-              "name": "out-1798272100079",
+              "name": "out-1798272100085",
               "alignment": "right",
               "parentNode": "926a1221-c209-533f-842f-be45570b84d5",
               "links": [],
@@ -3139,7 +3361,7 @@
               "type": "default",
               "x": 2837,
               "y": 761,
-              "name": "in-1798272100080 ",
+              "name": "in-1798272100086 ",
               "alignment": "left",
               "parentNode": "b4492f60-8015-524c-88cb-c142046095dc",
               "links": [
@@ -3153,7 +3375,7 @@
               "type": "default",
               "x": 3280,
               "y": 761,
-              "name": "out-1798272100081",
+              "name": "out-1798272100087",
               "alignment": "right",
               "parentNode": "b4492f60-8015-524c-88cb-c142046095dc",
               "links": [],
