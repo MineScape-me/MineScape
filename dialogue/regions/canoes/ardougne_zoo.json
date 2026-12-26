@@ -1,0 +1,271 @@
+{
+  "id": "f820ad34-587c-5726-9a65-dbc941e5a9c4",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "d1f0b992-d2c5-5758-bb5f-2e14f9bcebc7",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "a0b97826-5479-52fc-a2a9-ac85b43ed4ac": {
+          "id": "a0b97826-5479-52fc-a2a9-ac85b43ed4ac",
+          "type": "default",
+          "selected": false,
+          "source": "83a3c6e2-67e1-5181-a588-1efc2b974b21",
+          "sourcePort": "b7619792-fa7f-5ff4-aaa5-a418d67e2898",
+          "target": "f2f9f330-9bcc-559c-91c7-d74a2b07aae1",
+          "targetPort": "b7f9ad15-c805-542c-adcd-9407781910d6",
+          "points": [
+            {
+              "id": "afa72f9f-14c2-5283-8ccb-dda2257aee0c",
+              "type": "point",
+              "x": 125.796875,
+              "y": 57
+            },
+            {
+              "id": "d75e30ba-98ab-50a0-b720-56136ed81801",
+              "type": "point",
+              "x": 387,
+              "y": 57
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "2ddd8a13-d793-5872-93d4-47d13130c57f",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "83a3c6e2-67e1-5181-a588-1efc2b974b21": {
+          "id": "83a3c6e2-67e1-5181-a588-1efc2b974b21",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "b7619792-fa7f-5ff4-aaa5-a418d67e2898",
+              "type": "default",
+              "x": 125.796875,
+              "y": 57,
+              "name": "out-1798272000000",
+              "alignment": "right",
+              "parentNode": "83a3c6e2-67e1-5181-a588-1efc2b974b21",
+              "links": [
+                "a0b97826-5479-52fc-a2a9-ac85b43ed4ac"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "b7619792-fa7f-5ff4-aaa5-a418d67e2898"
+          ],
+          "selected": false
+        },
+        "f2f9f330-9bcc-559c-91c7-d74a2b07aae1": {
+          "id": "f2f9f330-9bcc-559c-91c7-d74a2b07aae1",
+          "type": "action",
+          "selected": false,
+          "x": 400,
+          "y": 26,
+          "ports": [
+            {
+              "id": "b7f9ad15-c805-542c-adcd-9407781910d6",
+              "type": "default",
+              "x": 387,
+              "y": 57,
+              "name": "in-1798272000001 ",
+              "alignment": "left",
+              "parentNode": "f2f9f330-9bcc-559c-91c7-d74a2b07aae1",
+              "links": [
+                "a0b97826-5479-52fc-a2a9-ac85b43ed4ac"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "40f1935d-bf70-5c94-b28b-64f8a3ac6ab0",
+              "type": "default",
+              "x": 760,
+              "y": 57,
+              "name": "out-1798272000001",
+              "alignment": "right",
+              "parentNode": "f2f9f330-9bcc-559c-91c7-d74a2b07aae1",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "b7f9ad15-c805-542c-adcd-9407781910d6"
+          ],
+          "portsOutOrder": [
+            "40f1935d-bf70-5c94-b28b-64f8a3ac6ab0"
+          ],
+          "actions": {
+            "actions": [
+              "canoe"
+            ],
+            "args": [
+              [
+                "ARDOUGNE_ZOO",
+                "-1327.5, 63, 79.5, 90"
+              ]
+            ]
+          }
+        },
+        "60795f7e-97c0-5dc9-b751-c05b815bf158": {
+          "id": "60795f7e-97c0-5dc9-b751-c05b815bf158",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "8c5bc41e-65e6-54fe-9413-fa4892f4cf24",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1798272000010",
+              "alignment": "right",
+              "parentNode": "60795f7e-97c0-5dc9-b751-c05b815bf158",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "8c5bc41e-65e6-54fe-9413-fa4892f4cf24"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1334, 68, 72, 0, 0",
+            "-1331, 78, 75, 0, 0"
+          ],
+          "notes": "Ardougne Zoo / The Clocktower canoe station: its tree",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "fae3acb4-160b-51f1-9581-831164b8d624": {
+          "id": "fae3acb4-160b-51f1-9581-831164b8d624",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 410,
+          "ports": [
+            {
+              "id": "50266b59-a456-5914-bbb8-42ca2cfff55b",
+              "type": "default",
+              "x": 480,
+              "y": 441,
+              "name": "out-1798272000011",
+              "alignment": "right",
+              "parentNode": "fae3acb4-160b-51f1-9581-831164b8d624",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "50266b59-a456-5914-bbb8-42ca2cfff55b"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1331, 68, 72, 0, 0",
+            "-1326, 74, 74, 0, 0"
+          ],
+          "notes": "Ardougne Zoo / The Clocktower canoe station: the fallen log, its supports and the barriers round them, which a click meets first",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "1ab5dffd-f395-5bd3-ba5e-50cc99f93c36": {
+          "id": "1ab5dffd-f395-5bd3-ba5e-50cc99f93c36",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 660,
+          "ports": [
+            {
+              "id": "e66340ff-d1d2-5de6-bf5a-a8454a090173",
+              "type": "default",
+              "x": 480,
+              "y": 691,
+              "name": "out-1798272000012",
+              "alignment": "right",
+              "parentNode": "1ab5dffd-f395-5bd3-ba5e-50cc99f93c36",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "e66340ff-d1d2-5de6-bf5a-a8454a090173"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1332, 67, 73, 0, 0",
+            "-1332, 67, 73, 0, 0"
+          ],
+          "notes": "Ardougne Zoo / The Clocktower canoe station: the tree's root in the ground",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

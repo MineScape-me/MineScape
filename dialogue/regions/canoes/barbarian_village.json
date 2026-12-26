@@ -1,0 +1,226 @@
+{
+  "id": "c1f263d3-eaf5-5ebb-a767-6d3444f88af7",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "8c0626ba-e2f3-5acb-9978-2bbadf8e1246",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "5272603e-eb35-57f0-9886-1928e544addc": {
+          "id": "5272603e-eb35-57f0-9886-1928e544addc",
+          "type": "default",
+          "selected": false,
+          "source": "3076423e-f6e9-53a7-a514-8396049e80a0",
+          "sourcePort": "c74a6714-c64a-54f9-9481-227f08c27abe",
+          "target": "6d7619d2-c922-5256-a6d8-97e916505623",
+          "targetPort": "392a0494-0369-58b0-bd13-7941f2212363",
+          "points": [
+            {
+              "id": "19db6313-7b93-55be-87a5-a3d3a7a110ed",
+              "type": "point",
+              "x": 125.796875,
+              "y": 57
+            },
+            {
+              "id": "a2a098ba-438e-58ce-b6ab-96e863e1edfe",
+              "type": "point",
+              "x": 387,
+              "y": 57
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "b4298453-3e46-5879-b91d-77f1d5577f02",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "3076423e-f6e9-53a7-a514-8396049e80a0": {
+          "id": "3076423e-f6e9-53a7-a514-8396049e80a0",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "c74a6714-c64a-54f9-9481-227f08c27abe",
+              "type": "default",
+              "x": 125.796875,
+              "y": 57,
+              "name": "out-1798272000000",
+              "alignment": "right",
+              "parentNode": "3076423e-f6e9-53a7-a514-8396049e80a0",
+              "links": [
+                "5272603e-eb35-57f0-9886-1928e544addc"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "c74a6714-c64a-54f9-9481-227f08c27abe"
+          ],
+          "selected": false
+        },
+        "6d7619d2-c922-5256-a6d8-97e916505623": {
+          "id": "6d7619d2-c922-5256-a6d8-97e916505623",
+          "type": "action",
+          "selected": false,
+          "x": 400,
+          "y": 26,
+          "ports": [
+            {
+              "id": "392a0494-0369-58b0-bd13-7941f2212363",
+              "type": "default",
+              "x": 387,
+              "y": 57,
+              "name": "in-1798272000001 ",
+              "alignment": "left",
+              "parentNode": "6d7619d2-c922-5256-a6d8-97e916505623",
+              "links": [
+                "5272603e-eb35-57f0-9886-1928e544addc"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "2a6d522f-32f0-5ec3-8cc0-8854e7612874",
+              "type": "default",
+              "x": 760,
+              "y": 57,
+              "name": "out-1798272000001",
+              "alignment": "right",
+              "parentNode": "6d7619d2-c922-5256-a6d8-97e916505623",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "392a0494-0369-58b0-bd13-7941f2212363"
+          ],
+          "portsOutOrder": [
+            "2a6d522f-32f0-5ec3-8cc0-8854e7612874"
+          ],
+          "actions": {
+            "actions": [
+              "canoe"
+            ],
+            "args": [
+              [
+                "BARBARIAN_VILLAGE",
+                "278.5, 62, -383.5, 0"
+              ]
+            ]
+          }
+        },
+        "a8912de4-e0ec-5cdc-b978-5b4582e441fa": {
+          "id": "a8912de4-e0ec-5cdc-b978-5b4582e441fa",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "9c9b6841-1f3d-5b6b-991d-5ec41287ea7b",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1798272000010",
+              "alignment": "right",
+              "parentNode": "a8912de4-e0ec-5cdc-b978-5b4582e441fa",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "9c9b6841-1f3d-5b6b-991d-5ec41287ea7b"
+          ],
+          "locationType": "area",
+          "locations": [
+            "281, 63, -381, 0, 0",
+            "284, 73, -378, 0, 0"
+          ],
+          "notes": "Barbarian Village canoe station: its tree",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "4dff0f2e-666e-5690-8873-8b0902b9ec5c": {
+          "id": "4dff0f2e-666e-5690-8873-8b0902b9ec5c",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 410,
+          "ports": [
+            {
+              "id": "f30b1eab-f1f7-5ffc-9d5b-28bb253c1a89",
+              "type": "default",
+              "x": 480,
+              "y": 441,
+              "name": "out-1798272000011",
+              "alignment": "right",
+              "parentNode": "4dff0f2e-666e-5690-8873-8b0902b9ec5c",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "f30b1eab-f1f7-5ffc-9d5b-28bb253c1a89"
+          ],
+          "locationType": "area",
+          "locations": [
+            "281, 63, -386, 0, 0",
+            "283, 69, -381, 0, 0"
+          ],
+          "notes": "Barbarian Village canoe station: the fallen log, its supports and the barriers round them, which a click meets first",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "b75d65a8-0dff-5110-ad6b-04bea227b384",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "627115aa-dd65-595c-8864-bae0e5220460",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "4f7fa92d-11fc-5856-8a44-036443627dab": {
+          "id": "4f7fa92d-11fc-5856-8a44-036443627dab",
+          "type": "default",
+          "selected": false,
+          "source": "07217d9c-30b3-5dc1-b916-a2551d000d00",
+          "sourcePort": "7a2b3793-0aec-51a4-8036-829b006da78b",
+          "target": "1d358d92-b9f0-5485-b81d-8e0bebd567be",
+          "targetPort": "2905feb0-dccc-5891-a66f-4e071810bde4",
+          "points": [
+            {
+              "id": "06086a25-3454-5cf8-a595-f6f34444d57f",
+              "type": "point",
+              "x": 125.796875,
+              "y": 57
+            },
+            {
+              "id": "e55369f4-a327-5630-89ec-5d6021297394",
+              "type": "point",
+              "x": 387,
+              "y": 57
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "c6cf5f8e-75f9-5a6e-9ec1-929dadad57a4",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "07217d9c-30b3-5dc1-b916-a2551d000d00": {
+          "id": "07217d9c-30b3-5dc1-b916-a2551d000d00",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "7a2b3793-0aec-51a4-8036-829b006da78b",
+              "type": "default",
+              "x": 125.796875,
+              "y": 57,
+              "name": "out-1798272000000",
+              "alignment": "right",
+              "parentNode": "07217d9c-30b3-5dc1-b916-a2551d000d00",
+              "links": [
+                "4f7fa92d-11fc-5856-8a44-036443627dab"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "7a2b3793-0aec-51a4-8036-829b006da78b"
+          ],
+          "selected": false
+        },
+        "1d358d92-b9f0-5485-b81d-8e0bebd567be": {
+          "id": "1d358d92-b9f0-5485-b81d-8e0bebd567be",
+          "type": "action",
+          "selected": false,
+          "x": 400,
+          "y": 26,
+          "ports": [
+            {
+              "id": "2905feb0-dccc-5891-a66f-4e071810bde4",
+              "type": "default",
+              "x": 387,
+              "y": 57,
+              "name": "in-1798272000001 ",
+              "alignment": "left",
+              "parentNode": "1d358d92-b9f0-5485-b81d-8e0bebd567be",
+              "links": [
+                "4f7fa92d-11fc-5856-8a44-036443627dab"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "9410c408-1c01-530b-856f-3ec1d6f24db6",
+              "type": "default",
+              "x": 760,
+              "y": 57,
+              "name": "out-1798272000001",
+              "alignment": "right",
+              "parentNode": "1d358d92-b9f0-5485-b81d-8e0bebd567be",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "2905feb0-dccc-5891-a66f-4e071810bde4"
+          ],
+          "portsOutOrder": [
+            "9410c408-1c01-530b-856f-3ec1d6f24db6"
+          ],
+          "actions": {
+            "actions": [
+              "canoe"
+            ],
+            "args": [
+              [
+                "EDGEVILLE",
+                "338.5, 62, -683.5, 0"
+              ]
+            ]
+          }
+        },
+        "a77e04d2-5b0f-55e3-82dd-b13e29c3fa18": {
+          "id": "a77e04d2-5b0f-55e3-82dd-b13e29c3fa18",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "12589c59-5048-58ed-ba0b-b7115029ed24",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1798272000010",
+              "alignment": "right",
+              "parentNode": "a77e04d2-5b0f-55e3-82dd-b13e29c3fa18",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "12589c59-5048-58ed-ba0b-b7115029ed24"
+          ],
+          "locationType": "area",
+          "locations": [
+            "341, 63, -681, 0, 0",
+            "344, 73, -678, 0, 0"
+          ],
+          "notes": "Edgeville canoe station: its tree",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "b74503c5-95c2-5753-8274-49301c6244af": {
+          "id": "b74503c5-95c2-5753-8274-49301c6244af",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 410,
+          "ports": [
+            {
+              "id": "15599568-95b3-5853-b8c8-7a5eb9727ded",
+              "type": "default",
+              "x": 480,
+              "y": 441,
+              "name": "out-1798272000011",
+              "alignment": "right",
+              "parentNode": "b74503c5-95c2-5753-8274-49301c6244af",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "15599568-95b3-5853-b8c8-7a5eb9727ded"
+          ],
+          "locationType": "area",
+          "locations": [
+            "341, 63, -686, 0, 0",
+            "343, 69, -681, 0, 0"
+          ],
+          "notes": "Edgeville canoe station: the fallen log, its supports and the barriers round them, which a click meets first",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "a61b9d1f-8059-53e3-9373-f25246c071cf",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "19691c9a-5f41-5a47-a189-342930a3338b",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "84d763c5-62c2-58fc-8598-22b9fa49272b": {
+          "id": "84d763c5-62c2-58fc-8598-22b9fa49272b",
+          "type": "default",
+          "selected": false,
+          "source": "bef901c2-ed50-52ef-8b66-78a0182c0519",
+          "sourcePort": "813c1160-a75e-5a30-a5ff-9e5c3bf4c0b3",
+          "target": "f67a23cb-f944-5747-b1ce-11fb57debd91",
+          "targetPort": "66a03981-203f-5b0e-915d-46b0b6c504f3",
+          "points": [
+            {
+              "id": "4e887423-8709-5da9-ae5f-f883d575d1a1",
+              "type": "point",
+              "x": 125.796875,
+              "y": 57
+            },
+            {
+              "id": "cbc0022b-73db-546d-bd3f-9dad63d84fee",
+              "type": "point",
+              "x": 387,
+              "y": 57
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "1fe08948-1775-54cb-992b-8590bc6cb0dc",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "bef901c2-ed50-52ef-8b66-78a0182c0519": {
+          "id": "bef901c2-ed50-52ef-8b66-78a0182c0519",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "813c1160-a75e-5a30-a5ff-9e5c3bf4c0b3",
+              "type": "default",
+              "x": 125.796875,
+              "y": 57,
+              "name": "out-1798272000000",
+              "alignment": "right",
+              "parentNode": "bef901c2-ed50-52ef-8b66-78a0182c0519",
+              "links": [
+                "84d763c5-62c2-58fc-8598-22b9fa49272b"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "813c1160-a75e-5a30-a5ff-9e5c3bf4c0b3"
+          ],
+          "selected": false
+        },
+        "f67a23cb-f944-5747-b1ce-11fb57debd91": {
+          "id": "f67a23cb-f944-5747-b1ce-11fb57debd91",
+          "type": "action",
+          "selected": false,
+          "x": 400,
+          "y": 26,
+          "ports": [
+            {
+              "id": "66a03981-203f-5b0e-915d-46b0b6c504f3",
+              "type": "default",
+              "x": 387,
+              "y": 57,
+              "name": "in-1798272000001 ",
+              "alignment": "left",
+              "parentNode": "f67a23cb-f944-5747-b1ce-11fb57debd91",
+              "links": [
+                "84d763c5-62c2-58fc-8598-22b9fa49272b"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "9b714725-d806-5d6d-9b3e-5c8967911c5e",
+              "type": "default",
+              "x": 760,
+              "y": 57,
+              "name": "out-1798272000001",
+              "alignment": "right",
+              "parentNode": "f67a23cb-f944-5747-b1ce-11fb57debd91",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "66a03981-203f-5b0e-915d-46b0b6c504f3"
+          ],
+          "portsOutOrder": [
+            "9b714725-d806-5d6d-9b3e-5c8967911c5e"
+          ],
+          "actions": {
+            "actions": [
+              "canoe"
+            ],
+            "args": [
+              [
+                "LUMBRIDGE",
+                "673.5, 62, 140.5, 0"
+              ]
+            ]
+          }
+        },
+        "39b06ddb-549e-508c-8e0b-29e00d964f82": {
+          "id": "39b06ddb-549e-508c-8e0b-29e00d964f82",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "2d249de6-6754-5c4b-8e6a-b9d46fe5936a",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1798272000010",
+              "alignment": "right",
+              "parentNode": "39b06ddb-549e-508c-8e0b-29e00d964f82",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "2d249de6-6754-5c4b-8e6a-b9d46fe5936a"
+          ],
+          "locationType": "area",
+          "locations": [
+            "675, 63, 143, 0, 0",
+            "678, 73, 146, 0, 0"
+          ],
+          "notes": "Lumbridge canoe station: its tree",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "1fa7edcf-4f06-5c63-8c56-e5e61a12e25b": {
+          "id": "1fa7edcf-4f06-5c63-8c56-e5e61a12e25b",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 410,
+          "ports": [
+            {
+              "id": "25406d15-823d-5bf2-9a3b-cf86c5bfad9d",
+              "type": "default",
+              "x": 480,
+              "y": 441,
+              "name": "out-1798272000011",
+              "alignment": "right",
+              "parentNode": "1fa7edcf-4f06-5c63-8c56-e5e61a12e25b",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "25406d15-823d-5bf2-9a3b-cf86c5bfad9d"
+          ],
+          "locationType": "area",
+          "locations": [
+            "675, 63, 138, 0, 0",
+            "677, 69, 143, 0, 0"
+          ],
+          "notes": "Lumbridge canoe station: the fallen log, its supports and the barriers round them, which a click meets first",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": "05ce57c7-65cf-5325-8188-59b359e3223c",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "e9564cad-c858-5116-9e9f-c9a22b7126c9",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {
+        "7c086ece-cc5e-58ec-bdd2-81d2b387308d": {
+          "id": "7c086ece-cc5e-58ec-bdd2-81d2b387308d",
+          "type": "default",
+          "selected": false,
+          "source": "be1c5141-3b01-513a-acf4-1e57d2dfcf27",
+          "sourcePort": "0a6c5d9e-eb8d-5602-b133-3e05c9f9c809",
+          "target": "af38183c-7ed8-55e4-83f5-6b6e2f6617b8",
+          "targetPort": "338c2131-3bd5-5c4d-b9ad-3cb7368ba14e",
+          "points": [
+            {
+              "id": "f8f8b679-a3f7-5170-bea1-fd1ce140c5b1",
+              "type": "point",
+              "x": 125.796875,
+              "y": 57
+            },
+            {
+              "id": "85c83901-b324-56c2-8988-09eb2a75fd70",
+              "type": "point",
+              "x": 387,
+              "y": 57
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        }
+      }
+    },
+    {
+      "id": "b616322b-18a0-5719-aa73-1c391188b5fb",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "be1c5141-3b01-513a-acf4-1e57d2dfcf27": {
+          "id": "be1c5141-3b01-513a-acf4-1e57d2dfcf27",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "0a6c5d9e-eb8d-5602-b133-3e05c9f9c809",
+              "type": "default",
+              "x": 125.796875,
+              "y": 57,
+              "name": "out-1798272000000",
+              "alignment": "right",
+              "parentNode": "be1c5141-3b01-513a-acf4-1e57d2dfcf27",
+              "links": [
+                "7c086ece-cc5e-58ec-bdd2-81d2b387308d"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "0a6c5d9e-eb8d-5602-b133-3e05c9f9c809"
+          ],
+          "selected": false
+        },
+        "af38183c-7ed8-55e4-83f5-6b6e2f6617b8": {
+          "id": "af38183c-7ed8-55e4-83f5-6b6e2f6617b8",
+          "type": "action",
+          "selected": false,
+          "x": 400,
+          "y": 26,
+          "ports": [
+            {
+              "id": "338c2131-3bd5-5c4d-b9ad-3cb7368ba14e",
+              "type": "default",
+              "x": 387,
+              "y": 57,
+              "name": "in-1798272000001 ",
+              "alignment": "left",
+              "parentNode": "af38183c-7ed8-55e4-83f5-6b6e2f6617b8",
+              "links": [
+                "7c086ece-cc5e-58ec-bdd2-81d2b387308d"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "44856e23-7e63-50a1-ab3d-479d157f6488",
+              "type": "default",
+              "x": 760,
+              "y": 57,
+              "name": "out-1798272000001",
+              "alignment": "right",
+              "parentNode": "af38183c-7ed8-55e4-83f5-6b6e2f6617b8",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "338c2131-3bd5-5c4d-b9ad-3cb7368ba14e"
+          ],
+          "portsOutOrder": [
+            "44856e23-7e63-50a1-ab3d-479d157f6488"
+          ],
+          "actions": {
+            "actions": [
+              "canoe"
+            ],
+            "args": [
+              [
+                "COMBAT_TRAINING_CAMP",
+                "-1485.5, 63, -382.5, 90"
+              ]
+            ]
+          }
+        },
+        "9de98684-3fb9-52a9-a325-353a2719246d": {
+          "id": "9de98684-3fb9-52a9-a325-353a2719246d",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 160,
+          "ports": [
+            {
+              "id": "32302982-795b-52ba-ab9e-83f0541b1f96",
+              "type": "default",
+              "x": 480,
+              "y": 191,
+              "name": "out-1798272000010",
+              "alignment": "right",
+              "parentNode": "9de98684-3fb9-52a9-a325-353a2719246d",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "32302982-795b-52ba-ab9e-83f0541b1f96"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1483, 67, -379, 0, 0",
+            "-1480, 77, -376, 0, 0"
+          ],
+          "notes": "Combat Training Camp / Tree Gnome Stronghold canoe station: its tree",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "bb9ce167-6076-51b0-a841-0b31ff9a345b": {
+          "id": "bb9ce167-6076-51b0-a841-0b31ff9a345b",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 410,
+          "ports": [
+            {
+              "id": "65fd5911-6ed8-510c-8c42-56455524b4e1",
+              "type": "default",
+              "x": 480,
+              "y": 441,
+              "name": "out-1798272000011",
+              "alignment": "right",
+              "parentNode": "bb9ce167-6076-51b0-a841-0b31ff9a345b",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "65fd5911-6ed8-510c-8c42-56455524b4e1"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1488, 67, -378, 0, 0",
+            "-1483, 73, -376, 0, 0"
+          ],
+          "notes": "Combat Training Camp / Tree Gnome Stronghold canoe station: the fallen log, its supports and the barriers round them, which a click meets first",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        },
+        "7ca6b344-9bcb-504d-80cc-e48c069db6a0": {
+          "id": "7ca6b344-9bcb-504d-80cc-e48c069db6a0",
+          "type": "location",
+          "selected": false,
+          "x": 100,
+          "y": 660,
+          "ports": [
+            {
+              "id": "d0c54815-b8ae-5a93-a19f-391a0a156320",
+              "type": "default",
+              "x": 480,
+              "y": 691,
+              "name": "out-1798272000012",
+              "alignment": "right",
+              "parentNode": "7ca6b344-9bcb-504d-80cc-e48c069db6a0",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Location",
+          "color": "#3a7bdd",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "d0c54815-b8ae-5a93-a19f-391a0a156320"
+          ],
+          "locationType": "area",
+          "locations": [
+            "-1482, 66, -377, 0, 0",
+            "-1482, 66, -377, 0, 0"
+          ],
+          "notes": "Combat Training Camp / Tree Gnome Stronghold canoe station: the tree's root in the ground",
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
