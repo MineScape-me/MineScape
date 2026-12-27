@@ -379,16 +379,16 @@
           "id": "54a03196-b7fa-454d-87bd-15623fa8b178",
           "type": "default",
           "selected": false,
-          "source": "0a83de0e-1d8a-438f-a17b-cbfa08975a8b",
-          "sourcePort": "f6890502-7118-4570-a6dd-e88899f95500",
+          "source": "dacf49c2-09cd-4b72-86fb-9f15b2aa97a2",
+          "sourcePort": "99737496-0c98-4731-b42b-e7e9fa78d025",
           "target": "57b57892-496d-400c-a629-a5d47a8b0d5b",
           "targetPort": "e1fbcaf6-b60c-4d74-945f-8ba5e7fd26c7",
           "points": [
             {
               "id": "c237b0f7-71b4-4d91-8d88-2d521ee16894",
               "type": "point",
-              "x": 1353,
-              "y": 1068
+              "x": 1340,
+              "y": 1481
             },
             {
               "id": "5b82b55b-d373-42c4-bf2a-79777a0ddeaf",
@@ -598,6 +598,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "53de215e-f9c9-47ec-8d11-2e39f50e3864": {
+          "id": "53de215e-f9c9-47ec-8d11-2e39f50e3864",
+          "type": "default",
+          "selected": false,
+          "source": "0a83de0e-1d8a-438f-a17b-cbfa08975a8b",
+          "sourcePort": "f6890502-7118-4570-a6dd-e88899f95500",
+          "target": "dacf49c2-09cd-4b72-86fb-9f15b2aa97a2",
+          "targetPort": "7fe213ec-832e-480b-83a1-53df55c363da",
+          "points": [
+            {
+              "id": "eb851c8e-1205-445d-a39e-0b4f3eabcc92",
+              "type": "point",
+              "x": 1340,
+              "y": 1061
+            },
+            {
+              "id": "ca74f147-9049-4d04-9d6c-40892c4d48d2",
+              "type": "point",
+              "x": 907,
+              "y": 1481
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -735,7 +763,7 @@
           "portsOutOrder": [
             "61222d8f-ea7e-4fc6-a0f8-cb47d834f49e"
           ],
-          "text": "Hello Adventurer. Welcome to Mill Lane Mill. Can I help you?"
+          "text": "Hello Adventurer. Welcome to Mill Lane Mill. Can I\nhelp you?"
         },
         "ca66582a-a32f-4d81-aac8-572def811a85": {
           "id": "ca66582a-a32f-4d81-aac8-572def811a85",
@@ -970,7 +998,7 @@
           "portsOutOrder": [
             "aeecdcd0-9bc5-4708-ae4f-187e0f647a1d"
           ],
-          "text": "I'm Miss Millicent Miller the Miller of Mill Lane Mill. Our family have been milling flour for generations."
+          "text": "I'm Miss Millicent Miller the Miller of Mill Lane Mill.\nOur family have been milling flour for generations."
         },
         "f340bcac-6a05-4ebe-a705-87e3f86183ca": {
           "id": "f340bcac-6a05-4ebe-a705-87e3f86183ca",
@@ -1016,7 +1044,7 @@
           "portsOutOrder": [
             "872634f4-1e46-49bf-8dd3-c51230afdf83"
           ],
-          "text": "It's a good business to be in. People will always need flour."
+          "text": "It's a good business to be in. People will always need\nflour."
         },
         "3d4629d2-0f6a-41b3-addc-26837fabbdfe": {
           "id": "3d4629d2-0f6a-41b3-addc-26837fabbdfe",
@@ -1108,7 +1136,7 @@
           "portsOutOrder": [
             "34feab1f-1d6d-4539-8443-fb5ca8eb585c"
           ],
-          "text": "This is Mill Lane Mill. Millers of the finest flour in Gielinor, and home to the Miller family for many generations."
+          "text": "This is Mill Lane Mill. Millers of the finest flour in\nGielinor, and home to the Miller family for many\ngenerations."
         },
         "5edd3c2c-0170-4d6b-bda2-208ffcefd7bb": {
           "id": "5edd3c2c-0170-4d6b-bda2-208ffcefd7bb",
@@ -1248,7 +1276,7 @@
           "portsOutOrder": [
             "6e6851a1-a628-4a7d-ad58-01302b0708fc"
           ],
-          "text": "Making flour is pretty easy. First of all you need to get some grain. You can pick some from wheat fields. There is one just outside the Mill, but there are many others scattered across Gielinor. Feel free to pick wheat"
+          "text": "Making flour is pretty easy. First of all you need to\nget some grain. You can pick some from wheat fields.\nThere is one just outside the Mill, but there are many\nothers scattered across Gielinor."
         },
         "df1da6e2-e67c-497e-89a2-db4b6d6a08ab": {
           "id": "df1da6e2-e67c-497e-89a2-db4b6d6a08ab",
@@ -1294,7 +1322,7 @@
           "portsOutOrder": [
             "a4f10bb9-ed1d-4fc0-890e-80d63a41ea0f"
           ],
-          "text": "from our field! There always seems to be plenty of wheat there."
+          "text": "Feel free to pick wheat from our field! There always\nseems to be plenty of wheat there."
         },
         "0607001f-d395-4ac8-8cea-8a335d33a438": {
           "id": "0607001f-d395-4ac8-8cea-8a335d33a438",
@@ -1372,7 +1400,7 @@
               "alignment": "right",
               "parentNode": "0a83de0e-1d8a-438f-a17b-cbfa08975a8b",
               "links": [
-                "54a03196-b7fa-454d-87bd-15623fa8b178"
+                "53de215e-f9c9-47ec-8d11-2e39f50e3864"
               ],
               "in": false,
               "label": "❯"
@@ -1386,7 +1414,7 @@
           "portsOutOrder": [
             "f6890502-7118-4570-a6dd-e88899f95500"
           ],
-          "text": "Yes, or one of the other mills in Gielinor. They all work the same way. Just take your grain to the top floor of the mill (up two ladders, there are three floors including this one) and then place some grain into the hopper."
+          "text": "Yes, or one of the other mills in Gielinor. They all\nwork the same way."
         },
         "57b57892-496d-400c-a629-a5d47a8b0d5b": {
           "id": "57b57892-496d-400c-a629-a5d47a8b0d5b",
@@ -1432,7 +1460,7 @@
           "portsOutOrder": [
             "8a1aa380-ebb6-4d32-b6d0-b0d82962b922"
           ],
-          "text": "Then you need to start the grinding process by pulling the hopper lever. You can add more grain, but each time you add grain you have to pull the hopper lever again."
+          "text": "Then you need to start the grinding process by pulling\nthe hopper lever. You can add more grain, but each\ntime you add grain you have to pull the hopper lever\nagain."
         },
         "b28d733f-b334-4e12-ac6a-251ade888a72": {
           "id": "b28d733f-b334-4e12-ac6a-251ade888a72",
@@ -1524,7 +1552,7 @@
           "portsOutOrder": [
             "ef064bf0-f877-4fcb-b428-aa9089b7195f"
           ],
-          "text": "The flour appears in this room here, you'll need a pot to put the flour into. One pot will hold the flour made by one load of grain."
+          "text": "The flour appears in this room here, you'll need a pot\nto put the flour into. One pot will hold the flour made\nby one load of grain."
         },
         "eac197b1-ac33-45bb-b9d0-8935aee7d752": {
           "id": "eac197b1-ac33-45bb-b9d0-8935aee7d752",
@@ -1570,7 +1598,7 @@
           "portsOutOrder": [
             "d07dbb0e-9500-42b0-b4d7-efb8d26998ce"
           ],
-          "text": "And that's it! You now have some pots of finely ground flour of the highest quality. Ideal for making tasty cakes or delicious bread. I'm not a cook so you'll have to ask a cook to find out how to bake things."
+          "text": "And that's it! You now have some pots of finely ground\nflour of the highest quality. Ideal for making tasty cakes\nor delicious bread. I'm not a cook so you'll have to ask\na cook to find out how to bake things."
         },
         "d7c5b0f8-d510-4c41-8f6e-e3293bb88f5c": {
           "id": "d7c5b0f8-d510-4c41-8f6e-e3293bb88f5c",
@@ -1659,6 +1687,52 @@
             "a5350e55-cb51-477c-b015-5fabacf02c54"
           ],
           "text": "I'm fine, thanks."
+        },
+        "dacf49c2-09cd-4b72-86fb-9f15b2aa97a2": {
+          "id": "dacf49c2-09cd-4b72-86fb-9f15b2aa97a2",
+          "type": "dialogue",
+          "selected": false,
+          "x": 920,
+          "y": 1450,
+          "ports": [
+            {
+              "id": "7fe213ec-832e-480b-83a1-53df55c363da",
+              "type": "default",
+              "x": 907,
+              "y": 1481,
+              "name": "in-1798356912424 ",
+              "alignment": "left",
+              "parentNode": "dacf49c2-09cd-4b72-86fb-9f15b2aa97a2",
+              "links": [
+                "53de215e-f9c9-47ec-8d11-2e39f50e3864"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "99737496-0c98-4731-b42b-e7e9fa78d025",
+              "type": "default",
+              "x": 1340,
+              "y": 1481,
+              "name": "out-1798356912424",
+              "alignment": "right",
+              "parentNode": "dacf49c2-09cd-4b72-86fb-9f15b2aa97a2",
+              "links": [
+                "54a03196-b7fa-454d-87bd-15623fa8b178"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Millie Miller",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "7fe213ec-832e-480b-83a1-53df55c363da"
+          ],
+          "portsOutOrder": [
+            "99737496-0c98-4731-b42b-e7e9fa78d025"
+          ],
+          "text": "Just take your grain to the top floor of the mill (up two\nladders, there are three floors including this one) and\nthen place some grain into the hopper."
         }
       }
     }

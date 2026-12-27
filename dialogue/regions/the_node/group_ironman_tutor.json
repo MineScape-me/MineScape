@@ -211,16 +211,16 @@
           "id": "5d4c686c-6ba4-5f0b-8c66-3aa0b1f28479",
           "type": "default",
           "selected": false,
-          "source": "f8aa3df5-e25c-53cf-b030-5740d454b85c",
-          "sourcePort": "96dc67c9-258c-5680-a96b-17470578c85c",
+          "source": "adb22967-8e05-4ebc-a642-7706f51773b6",
+          "sourcePort": "adc03252-1bb6-4eda-bf01-6149a9aec0cc",
           "target": "753a8ab9-e783-56cf-8605-61ec3c662355",
           "targetPort": "e32af3ff-8738-5545-b7d5-7a2e3b73d563",
           "points": [
             {
               "id": "18338d87-b39a-5f97-bd87-fdc3c978cb5d",
               "type": "point",
-              "x": 4400,
-              "y": 81
+              "x": 4390,
+              "y": 151
             },
             {
               "id": "4d1b6084-1f6e-5833-aaa5-68469736dd73",
@@ -1242,6 +1242,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "aa4a4bd8-7ecb-4b6a-92da-e28ca9533a7c": {
+          "id": "aa4a4bd8-7ecb-4b6a-92da-e28ca9533a7c",
+          "type": "default",
+          "selected": false,
+          "source": "f8aa3df5-e25c-53cf-b030-5740d454b85c",
+          "sourcePort": "96dc67c9-258c-5680-a96b-17470578c85c",
+          "target": "adb22967-8e05-4ebc-a642-7706f51773b6",
+          "targetPort": "57722fbf-b517-4434-98fe-1c8cd076e7a1",
+          "points": [
+            {
+              "id": "e338816a-7f19-44f9-bdb5-0b84d1bb5fe2",
+              "type": "point",
+              "x": 4400,
+              "y": 81
+            },
+            {
+              "id": "328be6bd-b98c-4fd8-b481-699f8dfd8f5c",
+              "type": "point",
+              "x": 3957,
+              "y": 151
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -1555,7 +1583,7 @@
           "portsOutOrder": [
             "2073373a-ef54-5fad-bbd7-9d8a0ed606c0"
           ],
-          "text": "Hail, Group Iron Man! My name is Tony, and I'm here to\nteach you everything you need to know about Group Iron\nMen. What can I do for you?"
+          "text": "Hail, Group Iron Man! My name is Tony, and I'm\nhere to teach you everything you need to know about\nGroup Iron Men. What can I do for you?"
         },
         "3e7dc66d-2c41-5e7f-a969-fcb0b5edf5c6": {
           "id": "3e7dc66d-2c41-5e7f-a969-fcb0b5edf5c6",
@@ -1822,7 +1850,7 @@
           "portsOutOrder": [
             "107b9006-3934-5af1-9ac3-317df350b62d"
           ],
-          "text": "Group Iron Man is a game mode where you do everything as\na group. You can only trade items with players in your\ngroup, take their items and accept their help."
+          "text": "Group Iron Man is a game mode where you do\neverything as a group. You can only trade items with\nplayers in your group, take their items and accept their\nhelp."
         },
         "f8aa3df5-e25c-53cf-b030-5740d454b85c": {
           "id": "f8aa3df5-e25c-53cf-b030-5740d454b85c",
@@ -1854,7 +1882,7 @@
               "alignment": "right",
               "parentNode": "f8aa3df5-e25c-53cf-b030-5740d454b85c",
               "links": [
-                "5d4c686c-6ba4-5f0b-8c66-3aa0b1f28479"
+                "aa4a4bd8-7ecb-4b6a-92da-e28ca9533a7c"
               ],
               "in": false,
               "label": "❯"
@@ -1868,7 +1896,7 @@
           "portsOutOrder": [
             "96dc67c9-258c-5680-a96b-17470578c85c"
           ],
-          "text": "This means if your friend in the group has something you\nwant to borrow, you can - assuming you have Individual\nPrestige status or are a Hardcore Group Iron player! But\ndon't confuse Individual and Group Prestige."
+          "text": "This means if your friend in the group has something\nyou want to borrow, you can - assuming you have\nIndividual Prestige status or are a Hardcore Group\nIron player!"
         },
         "753a8ab9-e783-56cf-8605-61ec3c662355": {
           "id": "753a8ab9-e783-56cf-8605-61ec3c662355",
@@ -2245,7 +2273,7 @@
           "portsOutOrder": [
             "5e2cbbcf-e6fb-52e6-aa29-84fb8b5bb290"
           ],
-          "text": "The limits are gold and items worth up to 1,000,000\ncoins for the 1st week, 20,000,000 coins for the 2nd\nweek, 50,000,000 coins for the 3rd week and 100,000,000\ncoins for the 4th week."
+          "text": "The limits are gold and items worth up to 1,000,000\ncoins for the 1st week, 20,000,000 coins for the 2nd\nweek, 50,000,000 coins for the 3rd week and\n100,000,000 coins for the 4th week."
         },
         "09094a73-278b-5f1e-bf61-5700bd76b535": {
           "id": "09094a73-278b-5f1e-bf61-5700bd76b535",
@@ -3034,7 +3062,7 @@
           "portsOutOrder": [
             "8c02a243-e731-57de-b913-ffc243125a91"
           ],
-          "text": "The leader can come back to me at any point during those\n7 days to cancel the request if they have changed their\nminds about kicking someone."
+          "text": "The leader can come back to me at any point during\nthose 7 days to cancel the request if they have changed\ntheir minds about kicking someone."
         },
         "014ef04b-907b-5add-9631-1f2619b04bc7": {
           "id": "014ef04b-907b-5add-9631-1f2619b04bc7",
@@ -3248,7 +3276,7 @@
           "portsOutOrder": [
             "174fed28-8a9e-524a-b341-6c40a7c7e3fe"
           ],
-          "text": "Unfortunately, Group Iron players who are not new to the\nisland can't change their Group Iron mode."
+          "text": "Unfortunately, Group Iron players who are not new to\nthe island can't change their Group Iron mode."
         },
         "d3728fc7-1597-58fb-916a-77ab2f349727": {
           "id": "d3728fc7-1597-58fb-916a-77ab2f349727",
@@ -3392,6 +3420,52 @@
             "0f4b2686-8048-5975-8f1f-95e7fc70ad98"
           ],
           "text": "I'm fine, thanks."
+        },
+        "adb22967-8e05-4ebc-a642-7706f51773b6": {
+          "id": "adb22967-8e05-4ebc-a642-7706f51773b6",
+          "type": "dialogue",
+          "selected": false,
+          "x": 3970,
+          "y": 120,
+          "ports": [
+            {
+              "id": "57722fbf-b517-4434-98fe-1c8cd076e7a1",
+              "type": "default",
+              "x": 3957,
+              "y": 151,
+              "name": "in-1798356913005 ",
+              "alignment": "left",
+              "parentNode": "adb22967-8e05-4ebc-a642-7706f51773b6",
+              "links": [
+                "aa4a4bd8-7ecb-4b6a-92da-e28ca9533a7c"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "adc03252-1bb6-4eda-bf01-6149a9aec0cc",
+              "type": "default",
+              "x": 4390,
+              "y": 151,
+              "name": "out-1798356913005",
+              "alignment": "right",
+              "parentNode": "adb22967-8e05-4ebc-a642-7706f51773b6",
+              "links": [
+                "5d4c686c-6ba4-5f0b-8c66-3aa0b1f28479"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Group Iron tutor",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "57722fbf-b517-4434-98fe-1c8cd076e7a1"
+          ],
+          "portsOutOrder": [
+            "adc03252-1bb6-4eda-bf01-6149a9aec0cc"
+          ],
+          "text": "But don't confuse Individual and Group Prestige."
         }
       }
     }

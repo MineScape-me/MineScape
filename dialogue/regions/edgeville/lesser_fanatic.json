@@ -883,16 +883,16 @@
           "id": "a913c484-f935-43e4-a2da-d84ca2c46c4c",
           "type": "default",
           "selected": false,
-          "source": "d264aff5-aa28-4404-832b-7da4ced6535f",
-          "sourcePort": "00db5bbd-ed64-4c40-86bc-e8f611178db1",
+          "source": "e68aee2f-3a38-450a-9ed9-30d38399f0f1",
+          "sourcePort": "db56d9c0-bb7d-4e75-a14f-9bb3fb7eec09",
           "target": "0f81ff42-8277-4423-8f4c-abfb43a95e51",
           "targetPort": "0e4f11de-b803-4031-b7f8-29b5ec7f293c",
           "points": [
             {
               "id": "fce7adcf-38f0-423a-b6f2-191d41376d93",
               "type": "point",
-              "x": 2980,
-              "y": 2630
+              "x": 3020,
+              "y": 2701
             },
             {
               "id": "950697ca-433f-491f-88c7-11b22ba210ab",
@@ -1067,6 +1067,34 @@
               "type": "point",
               "x": 2587,
               "y": 3410
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
+        },
+        "3d91f61d-2385-485f-990b-6e774f1d959e": {
+          "id": "3d91f61d-2385-485f-990b-6e774f1d959e",
+          "type": "default",
+          "selected": false,
+          "source": "d264aff5-aa28-4404-832b-7da4ced6535f",
+          "sourcePort": "00db5bbd-ed64-4c40-86bc-e8f611178db1",
+          "target": "e68aee2f-3a38-450a-9ed9-30d38399f0f1",
+          "targetPort": "ca3f0674-90e2-4415-936b-f3a61cf4e435",
+          "points": [
+            {
+              "id": "ec470189-09f7-49ce-954d-23a12dc92c62",
+              "type": "point",
+              "x": 2980,
+              "y": 2630
+            },
+            {
+              "id": "5cb2f179-f67f-4b29-9239-6f81fce54e82",
+              "type": "point",
+              "x": 2587,
+              "y": 2701
             }
           ],
           "labels": [],
@@ -1980,7 +2008,7 @@
           "portsOutOrder": [
             "5ba81c69-63aa-4af6-858a-f02a1d59b789"
           ],
-          "text": "Well, there are four different Wilderness Swords,\nwhich match up with the four levels of difficulty.\nEach has the same rewards as the previous level and\nsome additional benefits too... which tier of rewards"
+          "text": "Well, there are four different Wilderness Swords, which\nmatch up with the four levels of difficulty."
         },
         "7b1a3307-bed1-4901-9c3c-581044331574": {
           "id": "7b1a3307-bed1-4901-9c3c-581044331574",
@@ -2026,7 +2054,7 @@
           "portsOutOrder": [
             "77a5f245-636c-4df7-a5e2-7931393fd7ac"
           ],
-          "text": "would you like to know more about?"
+          "text": "Each has the same rewards as the previous level and\nsome additional benefits too... which tier of rewards\nwould you like to know more about?"
         },
         "a0cfe561-6ae6-46f8-bc4c-edfa3d71d618": {
           "id": "a0cfe561-6ae6-46f8-bc4c-edfa3d71d618",
@@ -2626,7 +2654,7 @@
           "portsOutOrder": [
             "d9936f6c-8084-46f0-be20-d6618bdb9b2d"
           ],
-          "text": "In addition to the easy and medium benefits, the sword\ncan teleport you to the Fountain of Rune once per day,\nyou'll get 50% more lava shards when grinding scales\nand even cheaper access to the Resource Area. You can"
+          "text": "In addition to the easy and medium benefits, the sword\ncan teleport you to the Fountain of Rune once per\nday, you'll get 50% more lava shards when grinding\nscales and even cheaper access to the Resource Area."
         },
         "01c50280-30d4-491d-861e-f3aaff82ff98": {
           "id": "01c50280-30d4-491d-861e-f3aaff82ff98",
@@ -2672,7 +2700,7 @@
           "portsOutOrder": [
             "b6145b0e-af5e-4a20-9ba8-6c34d6e6ca04"
           ],
-          "text": "own 5 ecumenical keys, Lundail will give you 120 free\nrunes each day, and you'll get increased loot from the\nchests at the Rogues' Castle. You can also telegrab\nWine of Zamorak from spawns in the Wilderness in"
+          "text": "You can own 5 ecumenical keys, Lundail will give you\n120 free runes each day, and you'll get increased loot\nfrom the chests at the Rogues' Castle."
         },
         "d264aff5-aa28-4404-832b-7da4ced6535f": {
           "id": "d264aff5-aa28-4404-832b-7da4ced6535f",
@@ -2704,7 +2732,7 @@
               "alignment": "right",
               "parentNode": "d264aff5-aa28-4404-832b-7da4ced6535f",
               "links": [
-                "a913c484-f935-43e4-a2da-d84ca2c46c4c"
+                "3d91f61d-2385-485f-990b-6e774f1d959e"
               ],
               "in": false,
               "label": "❯"
@@ -2718,7 +2746,7 @@
           "portsOutOrder": [
             "00db5bbd-ed64-4c40-86bc-e8f611178db1"
           ],
-          "text": "banknote form, and control which Obelisk you want to\ntravel to. Also, I'll be willing to buy ecumenical\nkeys off you for 61,500 coins each. Finally, you can\naccess the lairs of Artio, Spindel and Calvar'ion,"
+          "text": "You can also telegrab Wine of Zamorak from spawns in\nthe Wilderness in banknote form, and control which\nObelisk you want to travel to. Also, I'll be willing to buy\necumenical keys off you for 61,500 coins each."
         },
         "0f81ff42-8277-4423-8f4c-abfb43a95e51": {
           "id": "0f81ff42-8277-4423-8f4c-abfb43a95e51",
@@ -2900,7 +2928,7 @@
           "portsOutOrder": [
             "56afcc4e-1187-4d33-b118-f3c21046c48f"
           ],
-          "text": "In addition to the previous tiers of rewards, access\nto the Resource Area is free and the sword will now\ngive you unlimited teleports to the Fountain of Rune.\nAll dragon bone drops in the Wilderness become noted"
+          "text": "In addition to the previous tiers of rewards, access to\nthe Resource Area is free and the sword will now give\nyou unlimited teleports to the Fountain of Rune."
         },
         "77734d4e-0c52-4051-a277-10764ad45d80": {
           "id": "77734d4e-0c52-4051-a277-10764ad45d80",
@@ -2946,7 +2974,7 @@
           "portsOutOrder": [
             "1afefd8b-f8d7-4542-b0fd-2f66e5aba765"
           ],
-          "text": "and Lundail will give you 200 free runes per day and\nthe rate at which you catch Dark Crabs is increased."
+          "text": "All dragon bone drops in the Wilderness become noted\nand Lundail will give you 200 free runes per day and\nthe rate at which you catch Dark Crabs is increased."
         },
         "71bdde8b-9c57-4f3f-b882-897a702bcf52": {
           "id": "71bdde8b-9c57-4f3f-b882-897a702bcf52",
@@ -2991,6 +3019,52 @@
             "d40c95a3-68e0-416b-bbe0-b6e3c7846c88"
           ],
           "text": "Thanks!"
+        },
+        "e68aee2f-3a38-450a-9ed9-30d38399f0f1": {
+          "id": "e68aee2f-3a38-450a-9ed9-30d38399f0f1",
+          "type": "dialogue",
+          "selected": false,
+          "x": 2600,
+          "y": 2670,
+          "ports": [
+            {
+              "id": "ca3f0674-90e2-4415-936b-f3a61cf4e435",
+              "type": "default",
+              "x": 2587,
+              "y": 2701,
+              "name": "in-1798356911684 ",
+              "alignment": "left",
+              "parentNode": "e68aee2f-3a38-450a-9ed9-30d38399f0f1",
+              "links": [
+                "3d91f61d-2385-485f-990b-6e774f1d959e"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "db56d9c0-bb7d-4e75-a14f-9bb3fb7eec09",
+              "type": "default",
+              "x": 3020,
+              "y": 2701,
+              "name": "out-1798356911684",
+              "alignment": "right",
+              "parentNode": "e68aee2f-3a38-450a-9ed9-30d38399f0f1",
+              "links": [
+                "a913c484-f935-43e4-a2da-d84ca2c46c4c"
+              ],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Lesser Fanatic",
+          "color": "#dd341ee6",
+          "portsInOrder": [
+            "ca3f0674-90e2-4415-936b-f3a61cf4e435"
+          ],
+          "portsOutOrder": [
+            "db56d9c0-bb7d-4e75-a14f-9bb3fb7eec09"
+          ],
+          "text": "Finally, you can access the lairs of Artio, Spindel and\nCalvar'ion,"
         }
       }
     }
