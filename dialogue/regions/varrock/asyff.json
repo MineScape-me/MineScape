@@ -486,6 +486,34 @@
           "color": "gray",
           "curvyness": 50,
           "selectedColor": "rgb(0,192,255)"
+        },
+        "baec8076-0aaf-4a94-ba2d-4f33c3b072e1": {
+          "id": "baec8076-0aaf-4a94-ba2d-4f33c3b072e1",
+          "type": "default",
+          "selected": false,
+          "source": "ba4f2dfc-ae1e-4a8c-8e3f-5e46dd750d5f",
+          "sourcePort": "6fab1c7c-3525-4bea-8e23-592b6184a964",
+          "target": "a8d42934-33e7-48a0-a81f-9b0cbf4e7af6",
+          "targetPort": "8b4486c5-99cb-481b-aeb5-8eea34854702",
+          "points": [
+            {
+              "id": "2bef1f6b-80b3-4714-9f97-c413aef2f88a",
+              "type": "point",
+              "x": 1191.015625,
+              "y": 701
+            },
+            {
+              "id": "3e113028-f427-42bb-adfa-23e7a2ac704c",
+              "type": "point",
+              "x": 804,
+              "y": 769
+            }
+          ],
+          "labels": [],
+          "width": 3,
+          "color": "gray",
+          "curvyness": 50,
+          "selectedColor": "rgb(0,192,255)"
         }
       }
     },
@@ -1032,7 +1060,9 @@
               "name": "out-1657344590751",
               "alignment": "right",
               "parentNode": "ba4f2dfc-ae1e-4a8c-8e3f-5e46dd750d5f",
-              "links": [],
+              "links": [
+                "baec8076-0aaf-4a94-ba2d-4f33c3b072e1"
+              ],
               "in": false,
               "label": "❯"
             }
@@ -1046,19 +1076,6 @@
             "6fab1c7c-3525-4bea-8e23-592b6184a964"
           ],
           "text": "Certainly. Take a look at my range of made-to-order\nitems. If you can supply the furs, I'll gladly make any\nof these for you."
-        },
-        "834dc22f-ecd1-41bc-ac41-e1d018cb96ed": {
-          "id": "834dc22f-ecd1-41bc-ac41-e1d018cb96ed",
-          "type": "note",
-          "selected": false,
-          "x": 804,
-          "y": 769,
-          "ports": [],
-          "title": "Note",
-          "color": "#19e0e7e6",
-          "portsInOrder": [],
-          "portsOutOrder": [],
-          "text": "Open hunter"
         },
         "524da809-867e-4bb4-8353-cb3fb6ba1b0d": {
           "id": "524da809-867e-4bb4-8353-cb3fb6ba1b0d",
@@ -1389,6 +1406,59 @@
           },
           "entityType": "PLAYER",
           "equipment": {}
+        },
+        "a8d42934-33e7-48a0-a81f-9b0cbf4e7af6": {
+          "id": "a8d42934-33e7-48a0-a81f-9b0cbf4e7af6",
+          "type": "action",
+          "selected": false,
+          "x": 804,
+          "y": 769,
+          "ports": [
+            {
+              "id": "8b4486c5-99cb-481b-aeb5-8eea34854702",
+              "type": "default",
+              "x": 804,
+              "y": 769,
+              "name": "in-1657344658867 ",
+              "alignment": "left",
+              "parentNode": "a8d42934-33e7-48a0-a81f-9b0cbf4e7af6",
+              "links": [
+                "baec8076-0aaf-4a94-ba2d-4f33c3b072e1"
+              ],
+              "in": true,
+              "label": "❯"
+            },
+            {
+              "id": "f37fe7b9-c6bd-4881-a0bc-3fd70e87a553",
+              "type": "default",
+              "x": 804,
+              "y": 769,
+              "name": "out-1657344658867",
+              "alignment": "right",
+              "parentNode": "a8d42934-33e7-48a0-a81f-9b0cbf4e7af6",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Action",
+          "color": "#3e077ee6",
+          "portsInOrder": [
+            "8b4486c5-99cb-481b-aeb5-8eea34854702"
+          ],
+          "portsOutOrder": [
+            "f37fe7b9-c6bd-4881-a0bc-3fd70e87a553"
+          ],
+          "actions": {
+            "actions": [
+              "openInventory"
+            ],
+            "args": [
+              [
+                "CUSTOM_FUR_CLOTHING"
+              ]
+            ]
+          }
         }
       }
     }
