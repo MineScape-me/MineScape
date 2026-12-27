@@ -1,0 +1,108 @@
+{
+  "id": "d550ce4e-2be2-4ba4-bc16-039e6be04133",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "b122da70-24ca-4438-a8c1-d35a59184f4f",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {}
+    },
+    {
+      "id": "89f2106e-db13-40eb-988d-a99ac090635a",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "7e1bf704-5cc6-44ea-bcdf-e78b53e497a2": {
+          "id": "7e1bf704-5cc6-44ea-bcdf-e78b53e497a2",
+          "type": "start",
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "7bfb46b9-b43b-41ec-b48c-84e9bd3c1001",
+              "type": "default",
+              "x": 98.578125,
+              "y": 55.5,
+              "name": "out-1780809487826",
+              "alignment": "right",
+              "parentNode": "7e1bf704-5cc6-44ea-bcdf-e78b53e497a2",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "7bfb46b9-b43b-41ec-b48c-84e9bd3c1001"
+          ]
+        },
+        "6005233b-6136-4556-9acc-4d5c93b01ca1": {
+          "id": "6005233b-6136-4556-9acc-4d5c93b01ca1",
+          "type": "npc",
+          "selected": false,
+          "x": 152,
+          "y": 32,
+          "ports": [
+            {
+              "id": "cc93ae21-ab6e-4628-b156-139eb178135e",
+              "type": "default",
+              "x": 464,
+              "y": 60,
+              "name": "out-1780263707958-47470",
+              "alignment": "right",
+              "parentNode": "6005233b-6136-4556-9acc-4d5c93b01ca1",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Ruby harvest",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "cc93ae21-ab6e-4628-b156-139eb178135e"
+          ],
+          "locations": [
+            "-70.50, 67.00, -349.50, 0.00, 0.00",
+            "-98.50, 67.00, -352.50, 0.00, 0.00",
+            "-72.50, 68.00, -358.50, 0.00, 0.00",
+            "-89.50, 68.00, -364.50, 0.00, 0.00",
+            "-79.50, 65.00, -371.50, 0.00, 0.00",
+            "-98.50, 68.00, -377.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {
+            "HEAD": "APPLE:121"
+          }
+        }
+      }
+    }
+  ],
+  "trees": {}
+}
