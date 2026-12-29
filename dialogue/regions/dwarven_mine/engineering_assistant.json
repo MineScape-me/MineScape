@@ -93,7 +93,59 @@
           },
           "entityType": "ARMOR_STAND",
           "equipment": {
-            "HEAD": "STONE_AXE:70"
+            "HEAD": "APPLE:124"
+          }
+        },
+        "c90ac9bb-905b-5aa5-9a6b-c42d9a296d13": {
+          "id": "c90ac9bb-905b-5aa5-9a6b-c42d9a296d13",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -500,
+          "ports": [
+            {
+              "id": "5b1e6cfb-f058-5c7a-b69f-905c7685d498",
+              "type": "default",
+              "x": 335,
+              "y": -472,
+              "name": "out-1797569968252-322191",
+              "alignment": "right",
+              "parentNode": "c90ac9bb-905b-5aa5-9a6b-c42d9a296d13",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Engineering assistant",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "5b1e6cfb-f058-5c7a-b69f-905c7685d498"
+          ],
+          "locations": [
+            "-4.50, 73.00, -491.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {
+            "HEAD": "APPLE:125"
           }
         }
       }
