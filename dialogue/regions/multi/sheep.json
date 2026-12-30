@@ -361,7 +361,9 @@
           "traits": [
             {
               "trait": "sheeptrait",
-              "args": {}
+              "args": {
+                "shorn": "true"
+              }
             },
             {
               "trait": "randomwalk",
@@ -390,7 +392,7 @@
           "equipment": {
             "HEAD": "IRON_AXE:151"
           },
-          "animated": "sheep"
+          "animated": "sheep_shorn"
         },
         "2c6ced7b-04bb-45a8-bcfc-a8dc85dece3b": {
           "id": "2c6ced7b-04bb-45a8-bcfc-a8dc85dece3b",
@@ -419,15 +421,10 @@
             "86da1086-1fc6-4f21-9d4c-cf2368b81c55"
           ],
           "locations": [
-            "671.50, 68.00, -177.50, 0.00, 0.00",
-            "664.50, 69.00, -184.50, 0.00, 0.00",
             "663.50, 68.00, -197.50, 0.00, 0.00",
-            "652.50, 68.00, -197.50, 0.00, 0.00",
-            "639.50, 67.00, -189.50, 0.00, 0.00",
             "646.50, 67.00, -180.50, 0.00, 0.00",
             "691.50, 68.00, -180.50, 0.00, 0.00",
             "690.50, 67.00, -202.50, 0.00, 0.00",
-            "710.50, 67.00, -216.50, 0.00, 0.00",
             "741.50, 66.00, -197.50, 0.00, 0.00"
           ],
           "notes": "Varrock South",
@@ -529,7 +526,77 @@
           "equipment": {
             "HEAD": "IRON_AXE:151"
           },
-          "animated": "sheep"
+          "animated": "sheep_monastery"
+        },
+        "15a8ac70-2ac0-586d-a680-4dcd2abc00ce": {
+          "id": "15a8ac70-2ac0-586d-a680-4dcd2abc00ce",
+          "type": "npc",
+          "selected": false,
+          "x": 595,
+          "y": -154,
+          "ports": [
+            {
+              "id": "06da77c2-61d2-59df-8dd8-8eb858d2922a",
+              "type": "default",
+              "x": 893.6875,
+              "y": -126,
+              "name": "out-1795472651392-834981",
+              "alignment": "right",
+              "parentNode": "15a8ac70-2ac0-586d-a680-4dcd2abc00ce",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "&eSheep",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "06da77c2-61d2-59df-8dd8-8eb858d2922a"
+          ],
+          "locations": [
+            "671.50, 68.00, -177.50, 0.00, 0.00",
+            "664.50, 69.00, -184.50, 0.00, 0.00",
+            "652.50, 68.00, -197.50, 0.00, 0.00",
+            "639.50, 67.00, -189.50, 0.00, 0.00",
+            "710.50, 67.00, -216.50, 0.00, 0.00"
+          ],
+          "notes": "Varrock South",
+          "traits": [
+            {
+              "trait": "sheeptrait",
+              "args": {
+                "shorn": "true"
+              }
+            },
+            {
+              "trait": "randomwalk",
+              "args": {}
+            },
+            {
+              "trait": "idletext",
+              "args": {
+                "lines": "Baa!"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {
+            "HEAD": "IRON_AXE:151"
+          },
+          "animated": "sheep_shorn"
         }
       }
     }
