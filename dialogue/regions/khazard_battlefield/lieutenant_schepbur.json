@@ -471,7 +471,7 @@
           "portsOutOrder": [
             "13ca13d5-3ebe-40fb-a0df-4f45a008c029"
           ],
-          "text": "This is just the beginning! Gnome breeders and trainers\nare already working to expand the number of units. \nSoon we'll have hundreds of these beauties, nay\nthousands! And they will not only carry mages and"
+          "text": "This is just the beginning! Gnome breeders and trainers\nare already working to expand the number of units.\nSoon we'll have hundreds of these beauties, nay\nthousands! And they will not only carry mages and"
         },
         "dc7d3e34-2d09-4eae-8a5b-8c2643f012f5": {
           "id": "dc7d3e34-2d09-4eae-8a5b-8c2643f012f5",
@@ -590,12 +590,14 @@
             "12ef22ea-5a3d-418b-95d9-116e2c3ad2c0"
           ],
           "locations": [
-            "-1498.50, 67.00, 219.50, 0.00, 0.00"
+            "-1496.50, 67.00, 220.50, 0.00, 0.00"
           ],
           "traits": [
             {
               "trait": "randomwalk",
-              "args": {}
+              "args": {
+                "reach": "2"
+              }
             }
           ],
           "conditions": {
