@@ -562,6 +562,58 @@
             "e24031f7-9a97-4beb-8f06-f1a00072ded9"
           ],
           "text": "Oooookayy...... I'll leave you to it then...."
+        },
+        "da228ec7-a1a2-4b62-9fdb-baf9077ff617": {
+          "id": "da228ec7-a1a2-4b62-9fdb-baf9077ff617",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -150,
+          "ports": [
+            {
+              "id": "12ef22ea-5a3d-418b-95d9-116e2c3ad2c0",
+              "type": "default",
+              "x": 348.0,
+              "y": -122.0,
+              "name": "out-1798848000000-10197",
+              "alignment": "right",
+              "parentNode": "da228ec7-a1a2-4b62-9fdb-baf9077ff617",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Lieutenant Schepbur",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "12ef22ea-5a3d-418b-95d9-116e2c3ad2c0"
+          ],
+          "locations": [
+            "-1498.50, 67.00, 219.50, 0.00, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "randomwalk",
+              "args": {}
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {
+            "HEAD": "IRON_AXE:197"
+          }
         }
       }
     }
