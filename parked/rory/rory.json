@@ -1,0 +1,108 @@
+{
+  "id": "3bb97709-228e-5067-9951-c9ca071599d8",
+  "offsetX": 0,
+  "offsetY": 0,
+  "zoom": 100,
+  "gridSize": 0,
+  "layers": [
+    {
+      "id": "d9ed2831-31ce-5a06-8bff-89d22de23b96",
+      "type": "diagram-links",
+      "isSvg": true,
+      "transformed": true,
+      "models": {}
+    },
+    {
+      "id": "93119bf1-e835-578c-bdc8-0141ba2bae66",
+      "type": "diagram-nodes",
+      "isSvg": false,
+      "transformed": true,
+      "models": {
+        "666c3d81-c245-5d13-b461-970e650ba33b": {
+          "id": "666c3d81-c245-5d13-b461-970e650ba33b",
+          "type": "start",
+          "selected": false,
+          "x": 50,
+          "y": 50,
+          "ports": [
+            {
+              "id": "aa4d317a-2639-59d4-90d1-96126f208677",
+              "type": "default",
+              "x": 470,
+              "y": 81,
+              "name": "out-1799000100000",
+              "alignment": "right",
+              "parentNode": "666c3d81-c245-5d13-b461-970e650ba33b",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Start",
+          "color": "#16db26e6",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "aa4d317a-2639-59d4-90d1-96126f208677"
+          ]
+        },
+        "81befef3-f575-5b76-85f4-da61776eab20": {
+          "id": "81befef3-f575-5b76-85f4-da61776eab20",
+          "type": "npc",
+          "selected": false,
+          "x": 50,
+          "y": -250,
+          "ports": [
+            {
+              "id": "3b709f50-2164-5cc2-bdac-f9224cb443eb",
+              "type": "default",
+              "x": 470,
+              "y": -219,
+              "name": "out-1799000100001",
+              "alignment": "right",
+              "parentNode": "81befef3-f575-5b76-85f4-da61776eab20",
+              "links": [],
+              "in": false,
+              "label": "❯"
+            }
+          ],
+          "title": "Rory",
+          "color": "#6e4b1e",
+          "portsInOrder": [],
+          "portsOutOrder": [
+            "3b709f50-2164-5cc2-bdac-f9224cb443eb"
+          ],
+          "locations": [
+            "-553.50, 45.00, -786.50, 42.86, 0.00"
+          ],
+          "traits": [
+            {
+              "trait": "idletext",
+              "args": {
+                "lines": "Muuum!|Rawr!|I'm hungry!",
+                "min": "50",
+                "max": "50"
+              }
+            }
+          ],
+          "conditions": {
+            "conditions": [
+              ""
+            ],
+            "args": [],
+            "ors": [
+              false
+            ],
+            "negates": [
+              false
+            ]
+          },
+          "entityType": "ARMOR_STAND",
+          "equipment": {
+            "HEAD": "MODEL_NOT_MADE_YET"
+          }
+        }
+      }
+    }
+  ],
+  "trees": {}
+}
